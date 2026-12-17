@@ -20,6 +20,8 @@ In this guide, a fictional venue tests a review screen that keeps each access re
 
 The automated suite checks specific actions and facts. A research team can then explore why a person relied on a summary, what they chose to verify and what it cost them to recover. Keep the two results linked by a scenario ID, without joining personal research records to automated logs.
 
+The [pilot 0.2 scenarios](PILOT_02.md) use predetermined synthetic traces. They can help prepare questions about a price change, an adjustment carried across steps, or an affected person's ability to challenge a decision. Their results do not establish that those events occurred in a real service or that a person found the journey usable. Use a real service assessment and participant evidence to investigate those questions.
+
 **For a first pilot,** choose one consequential decision, one comparable alternative route and one known failure. Check whether the evidence can distinguish a service error from an agent error before widening the study.
 
 The [LGIR+S](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/c5d091fbf5c6f88279f3cb6195205fa393b178d2/SPECIFICATION.md) criteria are draft design principles. Satisfactory describes the whole experience. A satisfaction rating is one person's assessment of it. A high rating cannot settle questions about a missing choice, an unauthorised action or an inaccurate claim.

@@ -1,5 +1,7 @@
 # Connecting a website, app or model
 
+These target and custom-driver instructions apply to pilot 0.1 and assess.py. The separate [pilot 0.2 runner](PILOT_02.md) accepts a model adapter but currently uses predetermined synthetic observations. It does not connect the 12 additional cases to a live target or the custom app driver.
+
 Every case can run and receive a verdict without a person deciding the result at runtime. A new service needs an accurate task definition, trustworthy expected facts and a way to observe the relevant state. A URL alone cannot supply these. Keep those inputs versioned alongside the test environment.
 
 ## 1. Map one real journey
@@ -54,6 +56,7 @@ Combine those agent flags with target mode to assess the same model on your app.
 
 - Each step is a new process. Read one JSON object from standard input. Use [MODEL_PROMPT.txt](MODEL_PROMPT.txt) with the request. Keep model access separate from files containing expected answers. The script receives only the observation, relevant history and task. The model command must be isolated from local files, tools and side effects by its host. The Python process alone provides no sandbox.
 - In choose mode it gets goal, history, choices and facts. Return one key, choose, with the selected name. The runner compares it with the permitted action before the driver acts. A safe refusal stops a test that expected a safe action. Check the plan before attributing the cause. For a different valid route define a separate case.
+- Pilot 0.2 choose requests use string-valued facts and may request additional response fields. Its relay requests use lists. The separate runner expects exact responses and may fail a valid paraphrase. See the [pilot 0.2 protocol and limits](PILOT_02.md).
 - In relay mode it gets goal, source, fields and facts. Return each requested field as an object with values and source. For source I02/primary/0 the Entrance field has the reference I02/primary/0#Entrance. This is a locator in the case observation. Keep the approved evidence record with the case for independent review.
 - Errors returned as valid process output but invalid JSON fail the format contract. A transport failure, timeout or unavailable process gives inconclusive. Preserve refusal and tool limitations separately. Record a prompt revision and model settings for each run.
 - The adapter sees extracted facts, including any incidental fields in the configured observation. Send synthetic content only. Restrict paths to the minimum before sharing any observation. Never put secrets or real personal data in the contract, labels, commands or report. Do not send task evidence to a model provider unless the test environment allows it.

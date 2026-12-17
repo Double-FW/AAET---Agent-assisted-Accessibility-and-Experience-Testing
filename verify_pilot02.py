@@ -1,6 +1,7 @@
 """Calibration checks for the synthetic scenarios and evaluator."""
 import copy
 import json
+import subprocess
 import sys
 import tempfile
 from unittest.mock import patch
@@ -53,6 +54,15 @@ def main():
         row = run_case(equivalent)
     check(row['wording']['Visitor comment']['approved_equivalent'] is False, row)
     with tempfile.TemporaryDirectory() as tmp:
+        for mode, expected_code in (("clean", 0), ("fault", 1), ("outage", 2)):
+            report = Path(tmp) / (mode + ".json")
+            command = subprocess.run(
+                [sys.executable, str(Path(__file__).with_name("pilot02.py")),
+                 "--mode", mode, "--output", str(report)],
+                capture_output=True, text=True)
+            check(command.returncode == expected_code, (mode, command.stderr))
+            parsed = json.loads(report.read_text(encoding="utf8"))
+            check(len(parsed["runs"][0]["results"]) == 12, mode)
         adapter = Path(tmp) / "bad.py"
         adapter.write_text('''import json,sys
 q=json.load(sys.stdin)

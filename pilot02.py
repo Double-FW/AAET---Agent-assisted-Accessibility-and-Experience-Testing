@@ -160,7 +160,7 @@ def main():
         report["runs"].append({"index": i + 1, "counts": counts, "results": rows})
     report["unstable"] = [case["id"] for i, case in enumerate(CASES)
                            if len({r["results"][i]["status"] for r in report["runs"]}) > 1]
-    args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\\n", encoding="utf8")
+    args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     statuses = {row["status"] for r in report["runs"] for row in r["results"]}
     return 1 if "FAIL" in statuses else 2 if "INCONCLUSIVE" in statuses else 0
 

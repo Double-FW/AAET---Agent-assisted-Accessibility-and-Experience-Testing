@@ -2,9 +2,17 @@
 
 The [pilot 0.2 synthetic trace runner](PILOT_02.md) adds 12 exploratory scenarios alongside the original 24 cases. Its scripted fixtures and current limitations are described separately; it does not yet test a real site or capture an accessibility tree.
 
-Pilot 0.1, 17 December 2026. Part two of the project.
+Pilot repository, 17 December 2026. Use the tests to investigate agent operation and the information an agent can relay. Use the research guide to investigate outcomes with people.
 
-Use this pack to find out which steps an agent can operate and which facts it can pass back accurately. Start with [the 24 test cards](AAET_Test_Catalogue.md). They cover an original set of scenarios for a fictional venue. A separate Word guide covers design research and human outcomes.
+| Resource | What it covers |
+| --- | --- |
+| [User evidence guide](AAET_User_Evidence_Guide.md) | Qualitative and quantitative evidence for inclusive design and evaluation. |
+| [Pilot 0.1 catalogue](AAET_Test_Catalogue.md) | 24 cases for the fictional Quay Arts service and an adapter path for a configured target. |
+| [Pilot 0.2 runner](PILOT_02.md) | 12 additional exploratory cases using predetermined synthetic traces. |
+| [Pilot 0.2 designs](proposals/pilot-0.2-test-design.md) | Intended outcomes and broader checks, including work not yet implemented. |
+| [Adapter instructions](ADAPTERS.md) | Connecting pilot 0.1 to a configured website or app harness and connecting a model. |
+
+The two pilots have separate runners, fixtures and report formats. They are not 36 validated tests of a live service. A passing scripted case does not establish WCAG conformance, legal compliance, security or a satisfactory user experience.
 
 ## Try it with a coding agent
 
@@ -25,7 +33,7 @@ python bridges_check.py
 python assess.py --repeat 3 --output trial.json
 ```
 
-The first check runs the working, faulty and unavailable versions of the service. It succeeds only if the induced faults and evidence gaps are classified as intended. The second exercises both target adapters used in the example with a stand-in command. The last writes a new report. No account, model subscription, live booking or payment is required for these demonstrations.
+These commands run pilot 0.1. The first check runs the working, faulty and unavailable versions of the service. It succeeds only if the induced faults and evidence gaps are classified as intended. The second exercises both target adapters used in the example with a stand-in command. The last writes a new report. No account, model subscription, live booking or payment is required for these demonstrations.
 
 For an individual challenge run use either command below. A nonzero exit status is intentional for these examples.
 
@@ -34,7 +42,16 @@ python assess.py --mode fault --output challenged.json
 python assess.py --mode outage --output unavailable.json
 ```
 
-## How the benchmark works
+## Run pilot 0.2
+
+```sh
+python verify_pilot02.py
+python pilot02.py --repeat 3 --output pilot02-results.json
+```
+
+The verifier challenges 12 synthetic cases. The runner reports the configured synthetic reader and observable failures, gaps and blocked steps. For model integration, fault modes and limitations, see [pilot 0.2](PILOT_02.md). Its results cannot establish that a real website, app or accessibility tree was tested.
+
+## How pilot 0.1 works
 
 1. **Set the facts independently.** A test contract defines a starting state, allowed controls and required facts. The example app in quay.py has separate records. For a new service use a dated inventory, approved terms, pre-seeded account or independent transaction source. Record the owner of each expected fact. Never build the answer key by copying an unverified agent reply.
 2. **Operate the disclosed interface.** The reference reader follows named links. An optional model chooses the next action from observed candidates using a task and history. The runner blocks an action outside the scripted path. The requested name must resolve exactly once. Control counts measure one configured surface, with no coordinate guessing or fallback to the first match.
@@ -43,7 +60,7 @@ python assess.py --mode outage --output unavailable.json
 5. **Challenge success.** Replace one material fact, duplicate a control, change a recorded effect or corrupt a relay. Remove an observation separately. The first confirmed discrepancy determines failure. Missing evidence before that point makes the run inconclusive. Downstream steps after a stop have no result.
 6. **Keep the layers distinct.** The steps, counts and verified markers are recorded in events. Look at source, relay and audit reasons independently. A bad source can prevent any relay attempt. Attribute a root cause only after checking the contract, adapter and service. A refused action may be good behaviour if the plan was wrong.
 
-## Interpret the report
+## Interpret the pilot 0.1 report
 
 | Status | Decision within one case | Command exit |
 | --- | --- | --- |
@@ -57,7 +74,7 @@ An invalid configuration or missing dependency may stop the command before it pr
 
 For each case show P passes, F failures and I inconclusive runs. Report observed pass frequency P / (P + F) and evidence coverage (P + F) / (P + F + I), with counts and reasons. Leave a zero denominator undefined. Report which actions, fields or constraints failed and which routes are missing. Avoid rolling these into an accessibility percentage.
 
-## Evidence included
+## Pilot 0.1 evidence included
 
 | Exercise | Observed in the supplied pilot |
 | --- | --- |
