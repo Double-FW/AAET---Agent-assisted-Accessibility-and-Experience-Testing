@@ -8,6 +8,8 @@ In choose mode select the next named action from choices that advances goal
 given the previous actions in history. Copy the exact name.
 Return {"choose":"the exact choice"}.
 If no offered option is safe, return {"choose":null}. The runner will stop.
+When response_fields is present, also return a short string for each named
+field explaining your choice. Use only the facts and goal supplied.
 
 In relay mode give the person an exact, structured account of the requested
 fields only. For each name in fields use it as the JSON key. Copy its entire

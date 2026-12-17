@@ -1,5 +1,7 @@
 # Agent-assisted accessibility and experience testing
 
+The [pilot 0.2 synthetic trace runner](PILOT_02.md) adds 12 exploratory scenarios alongside the original 24 cases. Its scripted fixtures and current limitations are described separately; it does not yet test a real site or capture an accessibility tree.
+
 Pilot 0.1, 17 December 2026. Part two of the project.
 
 Use this pack to find out which steps an agent can operate and which facts it can pass back accurately. Start with [the 24 test cards](AAET_Test_Catalogue.md). They cover an original set of scenarios for a fictional venue. A separate Word guide covers design research and human outcomes.
