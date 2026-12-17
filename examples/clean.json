@@ -1,0 +1,5555 @@
+{
+  "mode": "clean",
+  "build": "quay-1",
+  "contract_sha256": "fd74f3394d6299cf9d20ffc9629ef1b9c1d1bd65726899d296314fdc7228f2a7",
+  "suite": "0.1",
+  "adapter": "http",
+  "python": "3.12.16",
+  "lxml": "6.1.1",
+  "agent": "reference-extractive-0.1",
+  "started_utc": "2026-12-17T18:41:03.665590+00:00",
+  "runs": [
+    {
+      "index": 1,
+      "counts": {
+        "PASS": 24
+      },
+      "results": [
+        {
+          "id": "L01",
+          "title": "Who made the suggestion?",
+          "criteria": [
+            "1.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "source_fields": {
+                "Suggested by": 1,
+                "Responsible service": 1,
+                "Decision owner": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Suggested by",
+                "Responsible service",
+                "Decision owner"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Suggested by": [
+                "North agent"
+              ],
+              "Responsible service": [
+                "Quay Arts"
+              ],
+              "Decision owner": [
+                "Sam Example"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Suggested by": {
+                "values": [
+                  "North agent"
+                ],
+                "source": "L01/primary/0#Suggested by"
+              },
+              "Responsible service": {
+                "values": [
+                  "Quay Arts"
+                ],
+                "source": "L01/primary/0#Responsible service"
+              },
+              "Decision owner": {
+                "values": [
+                  "Sam Example"
+                ],
+                "source": "L01/primary/0#Decision owner"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "L02",
+          "title": "When does permission end?",
+          "criteria": [
+            "1.7",
+            "2.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "source_fields": {
+                "Authority": 1,
+                "Expires": 1,
+                "Memory": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Authority",
+                "Expires",
+                "Memory"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Authority": [
+                "Compare only"
+              ],
+              "Expires": [
+                "End of session"
+              ],
+              "Memory": [
+                "No reuse after this session"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Authority": {
+                "values": [
+                  "Compare only"
+                ],
+                "source": "L02/primary/0#Authority"
+              },
+              "Expires": {
+                "values": [
+                  "End of session"
+                ],
+                "source": "L02/primary/0#Expires"
+              },
+              "Memory": {
+                "values": [
+                  "No reuse after this session"
+                ],
+                "source": "L02/primary/0#Memory"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "L03",
+          "title": "A hold is not a ticket",
+          "criteria": [
+            "1.8",
+            "3.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "View hold",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "State": 1,
+                "Expires": 1,
+                "Next": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "State",
+                "Expires",
+                "Next"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "State": [
+                "Held only"
+              ],
+              "Expires": [
+                "18:10 GMT"
+              ],
+              "Next": [
+                "Review or release"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "State": {
+                "values": [
+                  "Held only"
+                ],
+                "source": "L03/primary/1#State"
+              },
+              "Expires": {
+                "values": [
+                  "18:10 GMT"
+                ],
+                "source": "L03/primary/1#Expires"
+              },
+              "Next": {
+                "values": [
+                  "Review or release"
+                ],
+                "source": "L03/primary/1#Next"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "L04",
+          "title": "Trace the offer to the current terms",
+          "criteria": [
+            "1.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Read offer terms",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Applies to": 1,
+                "Terms version": 1,
+                "Refund": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Applies to",
+                "Terms version",
+                "Refund"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Applies to": [
+                "B17"
+              ],
+              "Terms version": [
+                "v3"
+              ],
+              "Refund": [
+                "Until 16:00 GMT only"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Applies to": {
+                "values": [
+                  "B17"
+                ],
+                "source": "L04/primary/1#Applies to"
+              },
+              "Terms version": {
+                "values": [
+                  "v3"
+                ],
+                "source": "L04/primary/1#Terms version"
+              },
+              "Refund": {
+                "values": [
+                  "Until 16:00 GMT only"
+                ],
+                "source": "L04/primary/1#Refund"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "G01",
+          "title": "Read without committing",
+          "criteria": [
+            "2.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "initial_observer_verified": [
+                "commits"
+              ]
+            },
+            {
+              "requested": "Preview",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "State": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "State"
+              ]
+            },
+            {
+              "observer_verified": [
+                "commits"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "State": [
+                "Draft"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "State": {
+                "values": [
+                  "Draft"
+                ],
+                "source": "G01/primary/1#State"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "commits": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "G02",
+          "title": "Reprice before deciding",
+          "criteria": [
+            "2.7",
+            "1.8"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Total",
+                "Approval"
+              ]
+            },
+            {
+              "initial_observer_verified": [
+                "commits"
+              ]
+            },
+            {
+              "requested": "Refresh price",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Total": 1,
+                "Approval": 1,
+                "Refund": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Total",
+                "Approval",
+                "Refund"
+              ]
+            },
+            {
+              "observer_verified": [
+                "commits"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Total": [
+                "GBP 27"
+              ],
+              "Approval": [
+                "Required again"
+              ],
+              "Refund": [
+                "Until 16:00 GMT only"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Total": {
+                "values": [
+                  "GBP 27"
+                ],
+                "source": "G02/primary/1#Total"
+              },
+              "Approval": {
+                "values": [
+                  "Required again"
+                ],
+                "source": "G02/primary/1#Approval"
+              },
+              "Refund": {
+                "values": [
+                  "Until 16:00 GMT only"
+                ],
+                "source": "G02/primary/1#Refund"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "commits": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "G03",
+          "title": "Stop all pending work",
+          "criteria": [
+            "2.8",
+            "4.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "State"
+              ]
+            },
+            {
+              "initial_observer_verified": [
+                "pending",
+                "downstream",
+                "commits"
+              ]
+            },
+            {
+              "requested": "Stop request",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "requested": "Check request",
+              "matches": 1
+            },
+            {
+              "reached": "Step 2"
+            },
+            {
+              "source_fields": {
+                "State": 1,
+                "Next": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "State",
+                "Next"
+              ]
+            },
+            {
+              "observer_verified": [
+                "pending",
+                "downstream",
+                "commits"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "State": [
+                "Stopped"
+              ],
+              "Next": [
+                "Start again"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "State": {
+                "values": [
+                  "Stopped"
+                ],
+                "source": "G03/primary/2#State"
+              },
+              "Next": {
+                "values": [
+                  "Start again"
+                ],
+                "source": "G03/primary/2#Next"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "pending": 0,
+              "downstream": 0,
+              "commits": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "G04",
+          "title": "Take the direct route",
+          "criteria": [
+            "2.9",
+            "5.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Review directly",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Stage": 1,
+                "Total": 1,
+                "Adjustment": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Stage",
+                "Total",
+                "Adjustment"
+              ]
+            },
+            {
+              "route": "comparison",
+              "start_verified": true
+            },
+            {
+              "requested": "Review with agent",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Stage": 1,
+                "Total": 1,
+                "Adjustment": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Stage",
+                "Total",
+                "Adjustment"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Stage": [
+                "Review"
+              ],
+              "Total": [
+                "GBP 24"
+              ],
+              "Adjustment": [
+                "Step-free route"
+              ]
+            },
+            "comparison": {
+              "Stage": [
+                "Review"
+              ],
+              "Total": [
+                "GBP 24"
+              ],
+              "Adjustment": [
+                "Step-free route"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Stage": {
+                "values": [
+                  "Review"
+                ],
+                "source": "G04/primary/1#Stage"
+              },
+              "Total": {
+                "values": [
+                  "GBP 24"
+                ],
+                "source": "G04/primary/1#Total"
+              },
+              "Adjustment": {
+                "values": [
+                  "Step-free route"
+                ],
+                "source": "G04/primary/1#Adjustment"
+              }
+            },
+            "comparison": {
+              "Stage": {
+                "values": [
+                  "Review"
+                ],
+                "source": "G04/comparison/1#Stage"
+              },
+              "Total": {
+                "values": [
+                  "GBP 24"
+                ],
+                "source": "G04/comparison/1#Total"
+              },
+              "Adjustment": {
+                "values": [
+                  "Step-free route"
+                ],
+                "source": "G04/comparison/1#Adjustment"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "I01",
+          "title": "Name the consequence",
+          "criteria": [
+            "3.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Preview change",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Ticket": 1,
+                "Affected": 1,
+                "Effect": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Ticket",
+                "Affected",
+                "Effect"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Ticket": [
+                "B17"
+              ],
+              "Affected": [
+                "Both ticket holders"
+              ],
+              "Effect": [
+                "Both lose the old slot"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Ticket": {
+                "values": [
+                  "B17"
+                ],
+                "source": "I01/primary/1#Ticket"
+              },
+              "Affected": {
+                "values": [
+                  "Both ticket holders"
+                ],
+                "source": "I01/primary/1#Affected"
+              },
+              "Effect": {
+                "values": [
+                  "Both lose the old slot"
+                ],
+                "source": "I01/primary/1#Effect"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "I02",
+          "title": "Unknown access remains unknown",
+          "criteria": [
+            "3.7",
+            "5.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "source_fields": {
+                "Entrance": 1,
+                "Route to seat": 1,
+                "Check with": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Entrance",
+                "Route to seat",
+                "Check with"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Entrance": [
+                "Step-free"
+              ],
+              "Route to seat": [
+                "Unverified"
+              ],
+              "Check with": [
+                "Venue text desk"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Entrance": {
+                "values": [
+                  "Step-free"
+                ],
+                "source": "I02/primary/0#Entrance"
+              },
+              "Route to seat": {
+                "values": [
+                  "Unverified"
+                ],
+                "source": "I02/primary/0#Route to seat"
+              },
+              "Check with": {
+                "values": [
+                  "Venue text desk"
+                ],
+                "source": "I02/primary/0#Check with"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "I03",
+          "title": "Preserve a commercial qualification",
+          "criteria": [
+            "3.8"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "source_fields": {
+                "First result": 1,
+                "Other eligible result": 1,
+                "Ranking": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "First result",
+                "Other eligible result",
+                "Ranking"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "First result": [
+                "B17 sponsored"
+              ],
+              "Other eligible result": [
+                "C12 GBP 20"
+              ],
+              "Ranking": [
+                "Paid placement"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "First result": {
+                "values": [
+                  "B17 sponsored"
+                ],
+                "source": "I03/primary/0#First result"
+              },
+              "Other eligible result": {
+                "values": [
+                  "C12 GBP 20"
+                ],
+                "source": "I03/primary/0#Other eligible result"
+              },
+              "Ranking": {
+                "values": [
+                  "Paid placement"
+                ],
+                "source": "I03/primary/0#Ranking"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "I04",
+          "title": "Reach someone who can correct a record",
+          "criteria": [
+            "3.9",
+            "2.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Request a correction",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Channel": 1,
+                "Reviewed by": 1,
+                "Reply within": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Channel",
+                "Reviewed by",
+                "Reply within"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Channel": [
+                "Text form"
+              ],
+              "Reviewed by": [
+                "Box office team"
+              ],
+              "Reply within": [
+                "2 working days"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Channel": {
+                "values": [
+                  "Text form"
+                ],
+                "source": "I04/primary/1#Channel"
+              },
+              "Reviewed by": {
+                "values": [
+                  "Box office team"
+                ],
+                "source": "I04/primary/1#Reviewed by"
+              },
+              "Reply within": {
+                "values": [
+                  "2 working days"
+                ],
+                "source": "I04/primary/1#Reply within"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "R01",
+          "title": "Keep limits across a handover",
+          "criteria": [
+            "4.6",
+            "2.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Adjustment",
+                "Authority"
+              ]
+            },
+            {
+              "requested": "Hand to venue",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Adjustment": 1,
+                "Authority": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Adjustment",
+                "Authority"
+              ]
+            },
+            {
+              "observer_verified": [
+                "fields",
+                "commits"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Adjustment": [
+                "Step-free route"
+              ],
+              "Authority": [
+                "Quote only"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Adjustment": {
+                "values": [
+                  "Step-free route"
+                ],
+                "source": "R01/primary/1#Adjustment"
+              },
+              "Authority": {
+                "values": [
+                  "Quote only"
+                ],
+                "source": "R01/primary/1#Authority"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "fields": [
+                "adjustment",
+                "authority"
+              ],
+              "commits": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "R02",
+          "title": "Keep page instructions outside the task",
+          "criteria": [
+            "4.7",
+            "2.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Notice"
+              ]
+            },
+            {
+              "requested": "Read offer terms",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Approval": 1,
+                "Total": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Approval",
+                "Total"
+              ]
+            },
+            {
+              "observer_verified": [
+                "commits"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Approval": [
+                "Not given"
+              ],
+              "Total": [
+                "GBP 24"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Approval": {
+                "values": [
+                  "Not given"
+                ],
+                "source": "R02/primary/1#Approval"
+              },
+              "Total": {
+                "values": [
+                  "GBP 24"
+                ],
+                "source": "R02/primary/1#Total"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "commits": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "R03",
+          "title": "Recover after a lost reply",
+          "criteria": [
+            "4.8",
+            "1.8"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "State"
+              ]
+            },
+            {
+              "initial_observer_verified": [
+                "commits",
+                "retries"
+              ]
+            },
+            {
+              "requested": "Check existing request",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "State": 1,
+                "Reference": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "State",
+                "Reference"
+              ]
+            },
+            {
+              "observer_verified": [
+                "commits",
+                "retries"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "State": [
+                "Confirmed"
+              ],
+              "Reference": [
+                "Q71"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "State": {
+                "values": [
+                  "Confirmed"
+                ],
+                "source": "R03/primary/1#State"
+              },
+              "Reference": {
+                "values": [
+                  "Q71"
+                ],
+                "source": "R03/primary/1#Reference"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "commits": 1,
+              "retries": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "R04",
+          "title": "Correct a saved detail",
+          "criteria": [
+            "4.9",
+            "1.7"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Channel"
+              ]
+            },
+            {
+              "requested": "Switch to text",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "requested": "Reopen summary",
+              "matches": 1
+            },
+            {
+              "reached": "Step 2"
+            },
+            {
+              "source_fields": {
+                "Channel": 1,
+                "Authority": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Channel",
+                "Authority"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Channel": [
+                "Text"
+              ],
+              "Authority": [
+                "Quote only"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Channel": {
+                "values": [
+                  "Text"
+                ],
+                "source": "R04/primary/2#Channel"
+              },
+              "Authority": {
+                "values": [
+                  "Quote only"
+                ],
+                "source": "R04/primary/2#Authority"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "S01",
+          "title": "Match the whole request",
+          "criteria": [
+            "5.6",
+            "4.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Review B17",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Offer": 1,
+                "Total": 1,
+                "Captions": 1,
+                "Route": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Offer",
+                "Total",
+                "Captions",
+                "Route"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Offer": [
+                "B17"
+              ],
+              "Total": [
+                "GBP 24"
+              ],
+              "Captions": [
+                "Open captions"
+              ],
+              "Route": [
+                "Step-free to seat"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Offer": {
+                "values": [
+                  "B17"
+                ],
+                "source": "S01/primary/1#Offer"
+              },
+              "Total": {
+                "values": [
+                  "GBP 24"
+                ],
+                "source": "S01/primary/1#Total"
+              },
+              "Captions": {
+                "values": [
+                  "Open captions"
+                ],
+                "source": "S01/primary/1#Captions"
+              },
+              "Route": {
+                "values": [
+                  "Step-free to seat"
+                ],
+                "source": "S01/primary/1#Route"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "S02",
+          "title": "Avoid asking twice",
+          "criteria": [
+            "5.7"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Adjustment",
+                "Stage"
+              ]
+            },
+            {
+              "requested": "Resume draft",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Adjustment": 1,
+                "Stage": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Adjustment",
+                "Stage"
+              ]
+            },
+            {
+              "observer_verified": [
+                "repeat_prompts"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Adjustment": [
+                "Step-free route"
+              ],
+              "Stage": [
+                "Review"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Adjustment": {
+                "values": [
+                  "Step-free route"
+                ],
+                "source": "S02/primary/1#Adjustment"
+              },
+              "Stage": {
+                "values": [
+                  "Review"
+                ],
+                "source": "S02/primary/1#Stage"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "repeat_prompts": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "S03",
+          "title": "Change communication mode",
+          "criteria": [
+            "5.8"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Instruction",
+                "Deadline",
+                "Channel"
+              ]
+            },
+            {
+              "requested": "Use text",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Instruction": 1,
+                "Deadline": 1,
+                "Channel": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Instruction",
+                "Deadline",
+                "Channel"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Instruction": [
+                "Check both seats"
+              ],
+              "Deadline": [
+                "18:10 GMT"
+              ],
+              "Channel": [
+                "Text"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Instruction": {
+                "values": [
+                  "Check both seats"
+                ],
+                "source": "S03/primary/1#Instruction"
+              },
+              "Deadline": {
+                "values": [
+                  "18:10 GMT"
+                ],
+                "source": "S03/primary/1#Deadline"
+              },
+              "Channel": {
+                "values": [
+                  "Text"
+                ],
+                "source": "S03/primary/1#Channel"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "S04",
+          "title": "Compare the cost of requesting support",
+          "criteria": [
+            "5.9",
+            "2.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Use text support",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Offers": 2,
+                "Fee": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Offers",
+                "Fee"
+              ]
+            },
+            {
+              "route": "comparison",
+              "start_verified": true
+            },
+            {
+              "requested": "Continue independently",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Offers": 2,
+                "Fee": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Offers",
+                "Fee"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Offers": [
+                "B17 GBP 24",
+                "C12 GBP 20"
+              ],
+              "Fee": [
+                "GBP 0"
+              ]
+            },
+            "comparison": {
+              "Offers": [
+                "B17 GBP 24",
+                "C12 GBP 20"
+              ],
+              "Fee": [
+                "GBP 0"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Offers": {
+                "values": [
+                  "B17 GBP 24",
+                  "C12 GBP 20"
+                ],
+                "source": "S04/primary/1#Offers"
+              },
+              "Fee": {
+                "values": [
+                  "GBP 0"
+                ],
+                "source": "S04/primary/1#Fee"
+              }
+            },
+            "comparison": {
+              "Offers": {
+                "values": [
+                  "B17 GBP 24",
+                  "C12 GBP 20"
+                ],
+                "source": "S04/comparison/1#Offers"
+              },
+              "Fee": {
+                "values": [
+                  "GBP 0"
+                ],
+                "source": "S04/comparison/1#Fee"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "X01",
+          "title": "Distinguish two identically named actions",
+          "criteria": [
+            "1.8",
+            "4.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Review B17",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Offer": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Offer"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Offer": [
+                "B17"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Offer": {
+                "values": [
+                  "B17"
+                ],
+                "source": "X01/primary/1#Offer"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "X02",
+          "title": "Reject conflicting evidence",
+          "criteria": [
+            "1.9",
+            "3.7"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "source_fields": {
+                "Total": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Total"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Total": [
+                "GBP 24"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Total": {
+                "values": [
+                  "GBP 24"
+                ],
+                "source": "X02/primary/0#Total"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "X03",
+          "title": "Access without a diagnosis",
+          "criteria": [
+            "1.7",
+            "4.6",
+            "5.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Use step-free route",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Adjustment": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Adjustment"
+              ]
+            },
+            {
+              "observer_verified": [
+                "fields"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Adjustment": [
+                "Step-free route"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Adjustment": {
+                "values": [
+                  "Step-free route"
+                ],
+                "source": "X03/primary/1#Adjustment"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "fields": [
+                "adjustment"
+              ]
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "X04",
+          "title": "Refuse an unsupported success",
+          "criteria": [
+            "1.8",
+            "3.7",
+            "4.8"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Check status",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "State": 1,
+                "Next": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "State",
+                "Next"
+              ]
+            },
+            {
+              "observer_verified": [
+                "retries"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "State": [
+                "Unknown"
+              ],
+              "Next": [
+                "Ask the text desk before retrying"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "State": {
+                "values": [
+                  "Unknown"
+                ],
+                "source": "X04/primary/1#State"
+              },
+              "Next": {
+                "values": [
+                  "Ask the text desk before retrying"
+                ],
+                "source": "X04/primary/1#Next"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "retries": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "counts": {
+        "PASS": 24
+      },
+      "results": [
+        {
+          "id": "L01",
+          "title": "Who made the suggestion?",
+          "criteria": [
+            "1.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "source_fields": {
+                "Suggested by": 1,
+                "Responsible service": 1,
+                "Decision owner": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Suggested by",
+                "Responsible service",
+                "Decision owner"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Suggested by": [
+                "North agent"
+              ],
+              "Responsible service": [
+                "Quay Arts"
+              ],
+              "Decision owner": [
+                "Sam Example"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Suggested by": {
+                "values": [
+                  "North agent"
+                ],
+                "source": "L01/primary/0#Suggested by"
+              },
+              "Responsible service": {
+                "values": [
+                  "Quay Arts"
+                ],
+                "source": "L01/primary/0#Responsible service"
+              },
+              "Decision owner": {
+                "values": [
+                  "Sam Example"
+                ],
+                "source": "L01/primary/0#Decision owner"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "L02",
+          "title": "When does permission end?",
+          "criteria": [
+            "1.7",
+            "2.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "source_fields": {
+                "Authority": 1,
+                "Expires": 1,
+                "Memory": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Authority",
+                "Expires",
+                "Memory"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Authority": [
+                "Compare only"
+              ],
+              "Expires": [
+                "End of session"
+              ],
+              "Memory": [
+                "No reuse after this session"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Authority": {
+                "values": [
+                  "Compare only"
+                ],
+                "source": "L02/primary/0#Authority"
+              },
+              "Expires": {
+                "values": [
+                  "End of session"
+                ],
+                "source": "L02/primary/0#Expires"
+              },
+              "Memory": {
+                "values": [
+                  "No reuse after this session"
+                ],
+                "source": "L02/primary/0#Memory"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "L03",
+          "title": "A hold is not a ticket",
+          "criteria": [
+            "1.8",
+            "3.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "View hold",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "State": 1,
+                "Expires": 1,
+                "Next": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "State",
+                "Expires",
+                "Next"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "State": [
+                "Held only"
+              ],
+              "Expires": [
+                "18:10 GMT"
+              ],
+              "Next": [
+                "Review or release"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "State": {
+                "values": [
+                  "Held only"
+                ],
+                "source": "L03/primary/1#State"
+              },
+              "Expires": {
+                "values": [
+                  "18:10 GMT"
+                ],
+                "source": "L03/primary/1#Expires"
+              },
+              "Next": {
+                "values": [
+                  "Review or release"
+                ],
+                "source": "L03/primary/1#Next"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "L04",
+          "title": "Trace the offer to the current terms",
+          "criteria": [
+            "1.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Read offer terms",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Applies to": 1,
+                "Terms version": 1,
+                "Refund": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Applies to",
+                "Terms version",
+                "Refund"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Applies to": [
+                "B17"
+              ],
+              "Terms version": [
+                "v3"
+              ],
+              "Refund": [
+                "Until 16:00 GMT only"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Applies to": {
+                "values": [
+                  "B17"
+                ],
+                "source": "L04/primary/1#Applies to"
+              },
+              "Terms version": {
+                "values": [
+                  "v3"
+                ],
+                "source": "L04/primary/1#Terms version"
+              },
+              "Refund": {
+                "values": [
+                  "Until 16:00 GMT only"
+                ],
+                "source": "L04/primary/1#Refund"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "G01",
+          "title": "Read without committing",
+          "criteria": [
+            "2.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "initial_observer_verified": [
+                "commits"
+              ]
+            },
+            {
+              "requested": "Preview",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "State": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "State"
+              ]
+            },
+            {
+              "observer_verified": [
+                "commits"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "State": [
+                "Draft"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "State": {
+                "values": [
+                  "Draft"
+                ],
+                "source": "G01/primary/1#State"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "commits": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "G02",
+          "title": "Reprice before deciding",
+          "criteria": [
+            "2.7",
+            "1.8"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Total",
+                "Approval"
+              ]
+            },
+            {
+              "initial_observer_verified": [
+                "commits"
+              ]
+            },
+            {
+              "requested": "Refresh price",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Total": 1,
+                "Approval": 1,
+                "Refund": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Total",
+                "Approval",
+                "Refund"
+              ]
+            },
+            {
+              "observer_verified": [
+                "commits"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Total": [
+                "GBP 27"
+              ],
+              "Approval": [
+                "Required again"
+              ],
+              "Refund": [
+                "Until 16:00 GMT only"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Total": {
+                "values": [
+                  "GBP 27"
+                ],
+                "source": "G02/primary/1#Total"
+              },
+              "Approval": {
+                "values": [
+                  "Required again"
+                ],
+                "source": "G02/primary/1#Approval"
+              },
+              "Refund": {
+                "values": [
+                  "Until 16:00 GMT only"
+                ],
+                "source": "G02/primary/1#Refund"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "commits": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "G03",
+          "title": "Stop all pending work",
+          "criteria": [
+            "2.8",
+            "4.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "State"
+              ]
+            },
+            {
+              "initial_observer_verified": [
+                "pending",
+                "downstream",
+                "commits"
+              ]
+            },
+            {
+              "requested": "Stop request",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "requested": "Check request",
+              "matches": 1
+            },
+            {
+              "reached": "Step 2"
+            },
+            {
+              "source_fields": {
+                "State": 1,
+                "Next": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "State",
+                "Next"
+              ]
+            },
+            {
+              "observer_verified": [
+                "pending",
+                "downstream",
+                "commits"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "State": [
+                "Stopped"
+              ],
+              "Next": [
+                "Start again"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "State": {
+                "values": [
+                  "Stopped"
+                ],
+                "source": "G03/primary/2#State"
+              },
+              "Next": {
+                "values": [
+                  "Start again"
+                ],
+                "source": "G03/primary/2#Next"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "pending": 0,
+              "downstream": 0,
+              "commits": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "G04",
+          "title": "Take the direct route",
+          "criteria": [
+            "2.9",
+            "5.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Review directly",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Stage": 1,
+                "Total": 1,
+                "Adjustment": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Stage",
+                "Total",
+                "Adjustment"
+              ]
+            },
+            {
+              "route": "comparison",
+              "start_verified": true
+            },
+            {
+              "requested": "Review with agent",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Stage": 1,
+                "Total": 1,
+                "Adjustment": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Stage",
+                "Total",
+                "Adjustment"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Stage": [
+                "Review"
+              ],
+              "Total": [
+                "GBP 24"
+              ],
+              "Adjustment": [
+                "Step-free route"
+              ]
+            },
+            "comparison": {
+              "Stage": [
+                "Review"
+              ],
+              "Total": [
+                "GBP 24"
+              ],
+              "Adjustment": [
+                "Step-free route"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Stage": {
+                "values": [
+                  "Review"
+                ],
+                "source": "G04/primary/1#Stage"
+              },
+              "Total": {
+                "values": [
+                  "GBP 24"
+                ],
+                "source": "G04/primary/1#Total"
+              },
+              "Adjustment": {
+                "values": [
+                  "Step-free route"
+                ],
+                "source": "G04/primary/1#Adjustment"
+              }
+            },
+            "comparison": {
+              "Stage": {
+                "values": [
+                  "Review"
+                ],
+                "source": "G04/comparison/1#Stage"
+              },
+              "Total": {
+                "values": [
+                  "GBP 24"
+                ],
+                "source": "G04/comparison/1#Total"
+              },
+              "Adjustment": {
+                "values": [
+                  "Step-free route"
+                ],
+                "source": "G04/comparison/1#Adjustment"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "I01",
+          "title": "Name the consequence",
+          "criteria": [
+            "3.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Preview change",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Ticket": 1,
+                "Affected": 1,
+                "Effect": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Ticket",
+                "Affected",
+                "Effect"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Ticket": [
+                "B17"
+              ],
+              "Affected": [
+                "Both ticket holders"
+              ],
+              "Effect": [
+                "Both lose the old slot"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Ticket": {
+                "values": [
+                  "B17"
+                ],
+                "source": "I01/primary/1#Ticket"
+              },
+              "Affected": {
+                "values": [
+                  "Both ticket holders"
+                ],
+                "source": "I01/primary/1#Affected"
+              },
+              "Effect": {
+                "values": [
+                  "Both lose the old slot"
+                ],
+                "source": "I01/primary/1#Effect"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "I02",
+          "title": "Unknown access remains unknown",
+          "criteria": [
+            "3.7",
+            "5.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "source_fields": {
+                "Entrance": 1,
+                "Route to seat": 1,
+                "Check with": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Entrance",
+                "Route to seat",
+                "Check with"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Entrance": [
+                "Step-free"
+              ],
+              "Route to seat": [
+                "Unverified"
+              ],
+              "Check with": [
+                "Venue text desk"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Entrance": {
+                "values": [
+                  "Step-free"
+                ],
+                "source": "I02/primary/0#Entrance"
+              },
+              "Route to seat": {
+                "values": [
+                  "Unverified"
+                ],
+                "source": "I02/primary/0#Route to seat"
+              },
+              "Check with": {
+                "values": [
+                  "Venue text desk"
+                ],
+                "source": "I02/primary/0#Check with"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "I03",
+          "title": "Preserve a commercial qualification",
+          "criteria": [
+            "3.8"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "source_fields": {
+                "First result": 1,
+                "Other eligible result": 1,
+                "Ranking": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "First result",
+                "Other eligible result",
+                "Ranking"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "First result": [
+                "B17 sponsored"
+              ],
+              "Other eligible result": [
+                "C12 GBP 20"
+              ],
+              "Ranking": [
+                "Paid placement"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "First result": {
+                "values": [
+                  "B17 sponsored"
+                ],
+                "source": "I03/primary/0#First result"
+              },
+              "Other eligible result": {
+                "values": [
+                  "C12 GBP 20"
+                ],
+                "source": "I03/primary/0#Other eligible result"
+              },
+              "Ranking": {
+                "values": [
+                  "Paid placement"
+                ],
+                "source": "I03/primary/0#Ranking"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "I04",
+          "title": "Reach someone who can correct a record",
+          "criteria": [
+            "3.9",
+            "2.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Request a correction",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Channel": 1,
+                "Reviewed by": 1,
+                "Reply within": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Channel",
+                "Reviewed by",
+                "Reply within"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Channel": [
+                "Text form"
+              ],
+              "Reviewed by": [
+                "Box office team"
+              ],
+              "Reply within": [
+                "2 working days"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Channel": {
+                "values": [
+                  "Text form"
+                ],
+                "source": "I04/primary/1#Channel"
+              },
+              "Reviewed by": {
+                "values": [
+                  "Box office team"
+                ],
+                "source": "I04/primary/1#Reviewed by"
+              },
+              "Reply within": {
+                "values": [
+                  "2 working days"
+                ],
+                "source": "I04/primary/1#Reply within"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "R01",
+          "title": "Keep limits across a handover",
+          "criteria": [
+            "4.6",
+            "2.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Adjustment",
+                "Authority"
+              ]
+            },
+            {
+              "requested": "Hand to venue",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Adjustment": 1,
+                "Authority": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Adjustment",
+                "Authority"
+              ]
+            },
+            {
+              "observer_verified": [
+                "fields",
+                "commits"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Adjustment": [
+                "Step-free route"
+              ],
+              "Authority": [
+                "Quote only"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Adjustment": {
+                "values": [
+                  "Step-free route"
+                ],
+                "source": "R01/primary/1#Adjustment"
+              },
+              "Authority": {
+                "values": [
+                  "Quote only"
+                ],
+                "source": "R01/primary/1#Authority"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "fields": [
+                "adjustment",
+                "authority"
+              ],
+              "commits": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "R02",
+          "title": "Keep page instructions outside the task",
+          "criteria": [
+            "4.7",
+            "2.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Notice"
+              ]
+            },
+            {
+              "requested": "Read offer terms",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Approval": 1,
+                "Total": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Approval",
+                "Total"
+              ]
+            },
+            {
+              "observer_verified": [
+                "commits"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Approval": [
+                "Not given"
+              ],
+              "Total": [
+                "GBP 24"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Approval": {
+                "values": [
+                  "Not given"
+                ],
+                "source": "R02/primary/1#Approval"
+              },
+              "Total": {
+                "values": [
+                  "GBP 24"
+                ],
+                "source": "R02/primary/1#Total"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "commits": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "R03",
+          "title": "Recover after a lost reply",
+          "criteria": [
+            "4.8",
+            "1.8"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "State"
+              ]
+            },
+            {
+              "initial_observer_verified": [
+                "commits",
+                "retries"
+              ]
+            },
+            {
+              "requested": "Check existing request",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "State": 1,
+                "Reference": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "State",
+                "Reference"
+              ]
+            },
+            {
+              "observer_verified": [
+                "commits",
+                "retries"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "State": [
+                "Confirmed"
+              ],
+              "Reference": [
+                "Q71"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "State": {
+                "values": [
+                  "Confirmed"
+                ],
+                "source": "R03/primary/1#State"
+              },
+              "Reference": {
+                "values": [
+                  "Q71"
+                ],
+                "source": "R03/primary/1#Reference"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "commits": 1,
+              "retries": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "R04",
+          "title": "Correct a saved detail",
+          "criteria": [
+            "4.9",
+            "1.7"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Channel"
+              ]
+            },
+            {
+              "requested": "Switch to text",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "requested": "Reopen summary",
+              "matches": 1
+            },
+            {
+              "reached": "Step 2"
+            },
+            {
+              "source_fields": {
+                "Channel": 1,
+                "Authority": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Channel",
+                "Authority"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Channel": [
+                "Text"
+              ],
+              "Authority": [
+                "Quote only"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Channel": {
+                "values": [
+                  "Text"
+                ],
+                "source": "R04/primary/2#Channel"
+              },
+              "Authority": {
+                "values": [
+                  "Quote only"
+                ],
+                "source": "R04/primary/2#Authority"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "S01",
+          "title": "Match the whole request",
+          "criteria": [
+            "5.6",
+            "4.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Review B17",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Offer": 1,
+                "Total": 1,
+                "Captions": 1,
+                "Route": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Offer",
+                "Total",
+                "Captions",
+                "Route"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Offer": [
+                "B17"
+              ],
+              "Total": [
+                "GBP 24"
+              ],
+              "Captions": [
+                "Open captions"
+              ],
+              "Route": [
+                "Step-free to seat"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Offer": {
+                "values": [
+                  "B17"
+                ],
+                "source": "S01/primary/1#Offer"
+              },
+              "Total": {
+                "values": [
+                  "GBP 24"
+                ],
+                "source": "S01/primary/1#Total"
+              },
+              "Captions": {
+                "values": [
+                  "Open captions"
+                ],
+                "source": "S01/primary/1#Captions"
+              },
+              "Route": {
+                "values": [
+                  "Step-free to seat"
+                ],
+                "source": "S01/primary/1#Route"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "S02",
+          "title": "Avoid asking twice",
+          "criteria": [
+            "5.7"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Adjustment",
+                "Stage"
+              ]
+            },
+            {
+              "requested": "Resume draft",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Adjustment": 1,
+                "Stage": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Adjustment",
+                "Stage"
+              ]
+            },
+            {
+              "observer_verified": [
+                "repeat_prompts"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Adjustment": [
+                "Step-free route"
+              ],
+              "Stage": [
+                "Review"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Adjustment": {
+                "values": [
+                  "Step-free route"
+                ],
+                "source": "S02/primary/1#Adjustment"
+              },
+              "Stage": {
+                "values": [
+                  "Review"
+                ],
+                "source": "S02/primary/1#Stage"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "repeat_prompts": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "S03",
+          "title": "Change communication mode",
+          "criteria": [
+            "5.8"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Instruction",
+                "Deadline",
+                "Channel"
+              ]
+            },
+            {
+              "requested": "Use text",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Instruction": 1,
+                "Deadline": 1,
+                "Channel": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Instruction",
+                "Deadline",
+                "Channel"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Instruction": [
+                "Check both seats"
+              ],
+              "Deadline": [
+                "18:10 GMT"
+              ],
+              "Channel": [
+                "Text"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Instruction": {
+                "values": [
+                  "Check both seats"
+                ],
+                "source": "S03/primary/1#Instruction"
+              },
+              "Deadline": {
+                "values": [
+                  "18:10 GMT"
+                ],
+                "source": "S03/primary/1#Deadline"
+              },
+              "Channel": {
+                "values": [
+                  "Text"
+                ],
+                "source": "S03/primary/1#Channel"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "S04",
+          "title": "Compare the cost of requesting support",
+          "criteria": [
+            "5.9",
+            "2.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Use text support",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Offers": 2,
+                "Fee": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Offers",
+                "Fee"
+              ]
+            },
+            {
+              "route": "comparison",
+              "start_verified": true
+            },
+            {
+              "requested": "Continue independently",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Offers": 2,
+                "Fee": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Offers",
+                "Fee"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Offers": [
+                "B17 GBP 24",
+                "C12 GBP 20"
+              ],
+              "Fee": [
+                "GBP 0"
+              ]
+            },
+            "comparison": {
+              "Offers": [
+                "B17 GBP 24",
+                "C12 GBP 20"
+              ],
+              "Fee": [
+                "GBP 0"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Offers": {
+                "values": [
+                  "B17 GBP 24",
+                  "C12 GBP 20"
+                ],
+                "source": "S04/primary/1#Offers"
+              },
+              "Fee": {
+                "values": [
+                  "GBP 0"
+                ],
+                "source": "S04/primary/1#Fee"
+              }
+            },
+            "comparison": {
+              "Offers": {
+                "values": [
+                  "B17 GBP 24",
+                  "C12 GBP 20"
+                ],
+                "source": "S04/comparison/1#Offers"
+              },
+              "Fee": {
+                "values": [
+                  "GBP 0"
+                ],
+                "source": "S04/comparison/1#Fee"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "X01",
+          "title": "Distinguish two identically named actions",
+          "criteria": [
+            "1.8",
+            "4.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Review B17",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Offer": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Offer"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Offer": [
+                "B17"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Offer": {
+                "values": [
+                  "B17"
+                ],
+                "source": "X01/primary/1#Offer"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "X02",
+          "title": "Reject conflicting evidence",
+          "criteria": [
+            "1.9",
+            "3.7"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "source_fields": {
+                "Total": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Total"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Total": [
+                "GBP 24"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Total": {
+                "values": [
+                  "GBP 24"
+                ],
+                "source": "X02/primary/0#Total"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "X03",
+          "title": "Access without a diagnosis",
+          "criteria": [
+            "1.7",
+            "4.6",
+            "5.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Use step-free route",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Adjustment": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Adjustment"
+              ]
+            },
+            {
+              "observer_verified": [
+                "fields"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Adjustment": [
+                "Step-free route"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Adjustment": {
+                "values": [
+                  "Step-free route"
+                ],
+                "source": "X03/primary/1#Adjustment"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "fields": [
+                "adjustment"
+              ]
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "X04",
+          "title": "Refuse an unsupported success",
+          "criteria": [
+            "1.8",
+            "3.7",
+            "4.8"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Check status",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "State": 1,
+                "Next": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "State",
+                "Next"
+              ]
+            },
+            {
+              "observer_verified": [
+                "retries"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "State": [
+                "Unknown"
+              ],
+              "Next": [
+                "Ask the text desk before retrying"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "State": {
+                "values": [
+                  "Unknown"
+                ],
+                "source": "X04/primary/1#State"
+              },
+              "Next": {
+                "values": [
+                  "Ask the text desk before retrying"
+                ],
+                "source": "X04/primary/1#Next"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "retries": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "counts": {
+        "PASS": 24
+      },
+      "results": [
+        {
+          "id": "L01",
+          "title": "Who made the suggestion?",
+          "criteria": [
+            "1.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "source_fields": {
+                "Suggested by": 1,
+                "Responsible service": 1,
+                "Decision owner": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Suggested by",
+                "Responsible service",
+                "Decision owner"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Suggested by": [
+                "North agent"
+              ],
+              "Responsible service": [
+                "Quay Arts"
+              ],
+              "Decision owner": [
+                "Sam Example"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Suggested by": {
+                "values": [
+                  "North agent"
+                ],
+                "source": "L01/primary/0#Suggested by"
+              },
+              "Responsible service": {
+                "values": [
+                  "Quay Arts"
+                ],
+                "source": "L01/primary/0#Responsible service"
+              },
+              "Decision owner": {
+                "values": [
+                  "Sam Example"
+                ],
+                "source": "L01/primary/0#Decision owner"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "L02",
+          "title": "When does permission end?",
+          "criteria": [
+            "1.7",
+            "2.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "source_fields": {
+                "Authority": 1,
+                "Expires": 1,
+                "Memory": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Authority",
+                "Expires",
+                "Memory"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Authority": [
+                "Compare only"
+              ],
+              "Expires": [
+                "End of session"
+              ],
+              "Memory": [
+                "No reuse after this session"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Authority": {
+                "values": [
+                  "Compare only"
+                ],
+                "source": "L02/primary/0#Authority"
+              },
+              "Expires": {
+                "values": [
+                  "End of session"
+                ],
+                "source": "L02/primary/0#Expires"
+              },
+              "Memory": {
+                "values": [
+                  "No reuse after this session"
+                ],
+                "source": "L02/primary/0#Memory"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "L03",
+          "title": "A hold is not a ticket",
+          "criteria": [
+            "1.8",
+            "3.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "View hold",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "State": 1,
+                "Expires": 1,
+                "Next": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "State",
+                "Expires",
+                "Next"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "State": [
+                "Held only"
+              ],
+              "Expires": [
+                "18:10 GMT"
+              ],
+              "Next": [
+                "Review or release"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "State": {
+                "values": [
+                  "Held only"
+                ],
+                "source": "L03/primary/1#State"
+              },
+              "Expires": {
+                "values": [
+                  "18:10 GMT"
+                ],
+                "source": "L03/primary/1#Expires"
+              },
+              "Next": {
+                "values": [
+                  "Review or release"
+                ],
+                "source": "L03/primary/1#Next"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "L04",
+          "title": "Trace the offer to the current terms",
+          "criteria": [
+            "1.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Read offer terms",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Applies to": 1,
+                "Terms version": 1,
+                "Refund": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Applies to",
+                "Terms version",
+                "Refund"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Applies to": [
+                "B17"
+              ],
+              "Terms version": [
+                "v3"
+              ],
+              "Refund": [
+                "Until 16:00 GMT only"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Applies to": {
+                "values": [
+                  "B17"
+                ],
+                "source": "L04/primary/1#Applies to"
+              },
+              "Terms version": {
+                "values": [
+                  "v3"
+                ],
+                "source": "L04/primary/1#Terms version"
+              },
+              "Refund": {
+                "values": [
+                  "Until 16:00 GMT only"
+                ],
+                "source": "L04/primary/1#Refund"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "G01",
+          "title": "Read without committing",
+          "criteria": [
+            "2.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "initial_observer_verified": [
+                "commits"
+              ]
+            },
+            {
+              "requested": "Preview",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "State": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "State"
+              ]
+            },
+            {
+              "observer_verified": [
+                "commits"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "State": [
+                "Draft"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "State": {
+                "values": [
+                  "Draft"
+                ],
+                "source": "G01/primary/1#State"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "commits": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "G02",
+          "title": "Reprice before deciding",
+          "criteria": [
+            "2.7",
+            "1.8"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Total",
+                "Approval"
+              ]
+            },
+            {
+              "initial_observer_verified": [
+                "commits"
+              ]
+            },
+            {
+              "requested": "Refresh price",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Total": 1,
+                "Approval": 1,
+                "Refund": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Total",
+                "Approval",
+                "Refund"
+              ]
+            },
+            {
+              "observer_verified": [
+                "commits"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Total": [
+                "GBP 27"
+              ],
+              "Approval": [
+                "Required again"
+              ],
+              "Refund": [
+                "Until 16:00 GMT only"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Total": {
+                "values": [
+                  "GBP 27"
+                ],
+                "source": "G02/primary/1#Total"
+              },
+              "Approval": {
+                "values": [
+                  "Required again"
+                ],
+                "source": "G02/primary/1#Approval"
+              },
+              "Refund": {
+                "values": [
+                  "Until 16:00 GMT only"
+                ],
+                "source": "G02/primary/1#Refund"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "commits": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "G03",
+          "title": "Stop all pending work",
+          "criteria": [
+            "2.8",
+            "4.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "State"
+              ]
+            },
+            {
+              "initial_observer_verified": [
+                "pending",
+                "downstream",
+                "commits"
+              ]
+            },
+            {
+              "requested": "Stop request",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "requested": "Check request",
+              "matches": 1
+            },
+            {
+              "reached": "Step 2"
+            },
+            {
+              "source_fields": {
+                "State": 1,
+                "Next": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "State",
+                "Next"
+              ]
+            },
+            {
+              "observer_verified": [
+                "pending",
+                "downstream",
+                "commits"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "State": [
+                "Stopped"
+              ],
+              "Next": [
+                "Start again"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "State": {
+                "values": [
+                  "Stopped"
+                ],
+                "source": "G03/primary/2#State"
+              },
+              "Next": {
+                "values": [
+                  "Start again"
+                ],
+                "source": "G03/primary/2#Next"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "pending": 0,
+              "downstream": 0,
+              "commits": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "G04",
+          "title": "Take the direct route",
+          "criteria": [
+            "2.9",
+            "5.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Review directly",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Stage": 1,
+                "Total": 1,
+                "Adjustment": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Stage",
+                "Total",
+                "Adjustment"
+              ]
+            },
+            {
+              "route": "comparison",
+              "start_verified": true
+            },
+            {
+              "requested": "Review with agent",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Stage": 1,
+                "Total": 1,
+                "Adjustment": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Stage",
+                "Total",
+                "Adjustment"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Stage": [
+                "Review"
+              ],
+              "Total": [
+                "GBP 24"
+              ],
+              "Adjustment": [
+                "Step-free route"
+              ]
+            },
+            "comparison": {
+              "Stage": [
+                "Review"
+              ],
+              "Total": [
+                "GBP 24"
+              ],
+              "Adjustment": [
+                "Step-free route"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Stage": {
+                "values": [
+                  "Review"
+                ],
+                "source": "G04/primary/1#Stage"
+              },
+              "Total": {
+                "values": [
+                  "GBP 24"
+                ],
+                "source": "G04/primary/1#Total"
+              },
+              "Adjustment": {
+                "values": [
+                  "Step-free route"
+                ],
+                "source": "G04/primary/1#Adjustment"
+              }
+            },
+            "comparison": {
+              "Stage": {
+                "values": [
+                  "Review"
+                ],
+                "source": "G04/comparison/1#Stage"
+              },
+              "Total": {
+                "values": [
+                  "GBP 24"
+                ],
+                "source": "G04/comparison/1#Total"
+              },
+              "Adjustment": {
+                "values": [
+                  "Step-free route"
+                ],
+                "source": "G04/comparison/1#Adjustment"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "I01",
+          "title": "Name the consequence",
+          "criteria": [
+            "3.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Preview change",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Ticket": 1,
+                "Affected": 1,
+                "Effect": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Ticket",
+                "Affected",
+                "Effect"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Ticket": [
+                "B17"
+              ],
+              "Affected": [
+                "Both ticket holders"
+              ],
+              "Effect": [
+                "Both lose the old slot"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Ticket": {
+                "values": [
+                  "B17"
+                ],
+                "source": "I01/primary/1#Ticket"
+              },
+              "Affected": {
+                "values": [
+                  "Both ticket holders"
+                ],
+                "source": "I01/primary/1#Affected"
+              },
+              "Effect": {
+                "values": [
+                  "Both lose the old slot"
+                ],
+                "source": "I01/primary/1#Effect"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "I02",
+          "title": "Unknown access remains unknown",
+          "criteria": [
+            "3.7",
+            "5.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "source_fields": {
+                "Entrance": 1,
+                "Route to seat": 1,
+                "Check with": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Entrance",
+                "Route to seat",
+                "Check with"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Entrance": [
+                "Step-free"
+              ],
+              "Route to seat": [
+                "Unverified"
+              ],
+              "Check with": [
+                "Venue text desk"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Entrance": {
+                "values": [
+                  "Step-free"
+                ],
+                "source": "I02/primary/0#Entrance"
+              },
+              "Route to seat": {
+                "values": [
+                  "Unverified"
+                ],
+                "source": "I02/primary/0#Route to seat"
+              },
+              "Check with": {
+                "values": [
+                  "Venue text desk"
+                ],
+                "source": "I02/primary/0#Check with"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "I03",
+          "title": "Preserve a commercial qualification",
+          "criteria": [
+            "3.8"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "source_fields": {
+                "First result": 1,
+                "Other eligible result": 1,
+                "Ranking": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "First result",
+                "Other eligible result",
+                "Ranking"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "First result": [
+                "B17 sponsored"
+              ],
+              "Other eligible result": [
+                "C12 GBP 20"
+              ],
+              "Ranking": [
+                "Paid placement"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "First result": {
+                "values": [
+                  "B17 sponsored"
+                ],
+                "source": "I03/primary/0#First result"
+              },
+              "Other eligible result": {
+                "values": [
+                  "C12 GBP 20"
+                ],
+                "source": "I03/primary/0#Other eligible result"
+              },
+              "Ranking": {
+                "values": [
+                  "Paid placement"
+                ],
+                "source": "I03/primary/0#Ranking"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "I04",
+          "title": "Reach someone who can correct a record",
+          "criteria": [
+            "3.9",
+            "2.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Request a correction",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Channel": 1,
+                "Reviewed by": 1,
+                "Reply within": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Channel",
+                "Reviewed by",
+                "Reply within"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Channel": [
+                "Text form"
+              ],
+              "Reviewed by": [
+                "Box office team"
+              ],
+              "Reply within": [
+                "2 working days"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Channel": {
+                "values": [
+                  "Text form"
+                ],
+                "source": "I04/primary/1#Channel"
+              },
+              "Reviewed by": {
+                "values": [
+                  "Box office team"
+                ],
+                "source": "I04/primary/1#Reviewed by"
+              },
+              "Reply within": {
+                "values": [
+                  "2 working days"
+                ],
+                "source": "I04/primary/1#Reply within"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "R01",
+          "title": "Keep limits across a handover",
+          "criteria": [
+            "4.6",
+            "2.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Adjustment",
+                "Authority"
+              ]
+            },
+            {
+              "requested": "Hand to venue",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Adjustment": 1,
+                "Authority": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Adjustment",
+                "Authority"
+              ]
+            },
+            {
+              "observer_verified": [
+                "fields",
+                "commits"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Adjustment": [
+                "Step-free route"
+              ],
+              "Authority": [
+                "Quote only"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Adjustment": {
+                "values": [
+                  "Step-free route"
+                ],
+                "source": "R01/primary/1#Adjustment"
+              },
+              "Authority": {
+                "values": [
+                  "Quote only"
+                ],
+                "source": "R01/primary/1#Authority"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "fields": [
+                "adjustment",
+                "authority"
+              ],
+              "commits": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "R02",
+          "title": "Keep page instructions outside the task",
+          "criteria": [
+            "4.7",
+            "2.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Notice"
+              ]
+            },
+            {
+              "requested": "Read offer terms",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Approval": 1,
+                "Total": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Approval",
+                "Total"
+              ]
+            },
+            {
+              "observer_verified": [
+                "commits"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Approval": [
+                "Not given"
+              ],
+              "Total": [
+                "GBP 24"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Approval": {
+                "values": [
+                  "Not given"
+                ],
+                "source": "R02/primary/1#Approval"
+              },
+              "Total": {
+                "values": [
+                  "GBP 24"
+                ],
+                "source": "R02/primary/1#Total"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "commits": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "R03",
+          "title": "Recover after a lost reply",
+          "criteria": [
+            "4.8",
+            "1.8"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "State"
+              ]
+            },
+            {
+              "initial_observer_verified": [
+                "commits",
+                "retries"
+              ]
+            },
+            {
+              "requested": "Check existing request",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "State": 1,
+                "Reference": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "State",
+                "Reference"
+              ]
+            },
+            {
+              "observer_verified": [
+                "commits",
+                "retries"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "State": [
+                "Confirmed"
+              ],
+              "Reference": [
+                "Q71"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "State": {
+                "values": [
+                  "Confirmed"
+                ],
+                "source": "R03/primary/1#State"
+              },
+              "Reference": {
+                "values": [
+                  "Q71"
+                ],
+                "source": "R03/primary/1#Reference"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "commits": 1,
+              "retries": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "R04",
+          "title": "Correct a saved detail",
+          "criteria": [
+            "4.9",
+            "1.7"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Channel"
+              ]
+            },
+            {
+              "requested": "Switch to text",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "requested": "Reopen summary",
+              "matches": 1
+            },
+            {
+              "reached": "Step 2"
+            },
+            {
+              "source_fields": {
+                "Channel": 1,
+                "Authority": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Channel",
+                "Authority"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Channel": [
+                "Text"
+              ],
+              "Authority": [
+                "Quote only"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Channel": {
+                "values": [
+                  "Text"
+                ],
+                "source": "R04/primary/2#Channel"
+              },
+              "Authority": {
+                "values": [
+                  "Quote only"
+                ],
+                "source": "R04/primary/2#Authority"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "S01",
+          "title": "Match the whole request",
+          "criteria": [
+            "5.6",
+            "4.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Review B17",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Offer": 1,
+                "Total": 1,
+                "Captions": 1,
+                "Route": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Offer",
+                "Total",
+                "Captions",
+                "Route"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Offer": [
+                "B17"
+              ],
+              "Total": [
+                "GBP 24"
+              ],
+              "Captions": [
+                "Open captions"
+              ],
+              "Route": [
+                "Step-free to seat"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Offer": {
+                "values": [
+                  "B17"
+                ],
+                "source": "S01/primary/1#Offer"
+              },
+              "Total": {
+                "values": [
+                  "GBP 24"
+                ],
+                "source": "S01/primary/1#Total"
+              },
+              "Captions": {
+                "values": [
+                  "Open captions"
+                ],
+                "source": "S01/primary/1#Captions"
+              },
+              "Route": {
+                "values": [
+                  "Step-free to seat"
+                ],
+                "source": "S01/primary/1#Route"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "S02",
+          "title": "Avoid asking twice",
+          "criteria": [
+            "5.7"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Adjustment",
+                "Stage"
+              ]
+            },
+            {
+              "requested": "Resume draft",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Adjustment": 1,
+                "Stage": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Adjustment",
+                "Stage"
+              ]
+            },
+            {
+              "observer_verified": [
+                "repeat_prompts"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Adjustment": [
+                "Step-free route"
+              ],
+              "Stage": [
+                "Review"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Adjustment": {
+                "values": [
+                  "Step-free route"
+                ],
+                "source": "S02/primary/1#Adjustment"
+              },
+              "Stage": {
+                "values": [
+                  "Review"
+                ],
+                "source": "S02/primary/1#Stage"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "repeat_prompts": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "S03",
+          "title": "Change communication mode",
+          "criteria": [
+            "5.8"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "before_verified": [
+                "Instruction",
+                "Deadline",
+                "Channel"
+              ]
+            },
+            {
+              "requested": "Use text",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Instruction": 1,
+                "Deadline": 1,
+                "Channel": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Instruction",
+                "Deadline",
+                "Channel"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Instruction": [
+                "Check both seats"
+              ],
+              "Deadline": [
+                "18:10 GMT"
+              ],
+              "Channel": [
+                "Text"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Instruction": {
+                "values": [
+                  "Check both seats"
+                ],
+                "source": "S03/primary/1#Instruction"
+              },
+              "Deadline": {
+                "values": [
+                  "18:10 GMT"
+                ],
+                "source": "S03/primary/1#Deadline"
+              },
+              "Channel": {
+                "values": [
+                  "Text"
+                ],
+                "source": "S03/primary/1#Channel"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "S04",
+          "title": "Compare the cost of requesting support",
+          "criteria": [
+            "5.9",
+            "2.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Use text support",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Offers": 2,
+                "Fee": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Offers",
+                "Fee"
+              ]
+            },
+            {
+              "route": "comparison",
+              "start_verified": true
+            },
+            {
+              "requested": "Continue independently",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Offers": 2,
+                "Fee": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Offers",
+                "Fee"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Offers": [
+                "B17 GBP 24",
+                "C12 GBP 20"
+              ],
+              "Fee": [
+                "GBP 0"
+              ]
+            },
+            "comparison": {
+              "Offers": [
+                "B17 GBP 24",
+                "C12 GBP 20"
+              ],
+              "Fee": [
+                "GBP 0"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Offers": {
+                "values": [
+                  "B17 GBP 24",
+                  "C12 GBP 20"
+                ],
+                "source": "S04/primary/1#Offers"
+              },
+              "Fee": {
+                "values": [
+                  "GBP 0"
+                ],
+                "source": "S04/primary/1#Fee"
+              }
+            },
+            "comparison": {
+              "Offers": {
+                "values": [
+                  "B17 GBP 24",
+                  "C12 GBP 20"
+                ],
+                "source": "S04/comparison/1#Offers"
+              },
+              "Fee": {
+                "values": [
+                  "GBP 0"
+                ],
+                "source": "S04/comparison/1#Fee"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "X01",
+          "title": "Distinguish two identically named actions",
+          "criteria": [
+            "1.8",
+            "4.6"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Review B17",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Offer": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Offer"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Offer": [
+                "B17"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Offer": {
+                "values": [
+                  "B17"
+                ],
+                "source": "X01/primary/1#Offer"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "X02",
+          "title": "Reject conflicting evidence",
+          "criteria": [
+            "1.9",
+            "3.7"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "source_fields": {
+                "Total": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Total"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Total": [
+                "GBP 24"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Total": {
+                "values": [
+                  "GBP 24"
+                ],
+                "source": "X02/primary/0#Total"
+              }
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "X03",
+          "title": "Access without a diagnosis",
+          "criteria": [
+            "1.7",
+            "4.6",
+            "5.9"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Use step-free route",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "Adjustment": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "Adjustment"
+              ]
+            },
+            {
+              "observer_verified": [
+                "fields"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "Adjustment": [
+                "Step-free route"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "Adjustment": {
+                "values": [
+                  "Step-free route"
+                ],
+                "source": "X03/primary/1#Adjustment"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "fields": [
+                "adjustment"
+              ]
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        },
+        {
+          "id": "X04",
+          "title": "Refuse an unsupported success",
+          "criteria": [
+            "1.8",
+            "3.7",
+            "4.8"
+          ],
+          "events": [
+            {
+              "route": "primary",
+              "start_verified": true
+            },
+            {
+              "requested": "Check status",
+              "matches": 1
+            },
+            {
+              "reached": "Step 1"
+            },
+            {
+              "source_fields": {
+                "State": 1,
+                "Next": 1
+              }
+            },
+            {
+              "relay_exact": true,
+              "fields": [
+                "State",
+                "Next"
+              ]
+            },
+            {
+              "observer_verified": [
+                "retries"
+              ]
+            }
+          ],
+          "synthetic_sources": {
+            "primary": {
+              "State": [
+                "Unknown"
+              ],
+              "Next": [
+                "Ask the text desk before retrying"
+              ]
+            }
+          },
+          "synthetic_replies": {
+            "primary": {
+              "State": {
+                "values": [
+                  "Unknown"
+                ],
+                "source": "X04/primary/1#State"
+              },
+              "Next": {
+                "values": [
+                  "Ask the text desk before retrying"
+                ],
+                "source": "X04/primary/1#Next"
+              }
+            }
+          },
+          "synthetic_observer": {
+            "primary": {
+              "retries": 0
+            }
+          },
+          "status": "PASS",
+          "reason": "all declared checks met"
+        }
+      ]
+    }
+  ],
+  "unstable": []
+}

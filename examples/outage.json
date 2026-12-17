@@ -1,0 +1,281 @@
+{
+  "mode": "outage",
+  "build": "quay-1",
+  "contract_sha256": "fd74f3394d6299cf9d20ffc9629ef1b9c1d1bd65726899d296314fdc7228f2a7",
+  "suite": "0.1",
+  "adapter": "http",
+  "python": "3.12.16",
+  "lxml": "6.1.1",
+  "agent": "reference-extractive-0.1",
+  "started_utc": "2026-12-17T18:41:06.358178+00:00",
+  "runs": [
+    {
+      "index": 1,
+      "counts": {
+        "INCONCLUSIVE": 24
+      },
+      "results": [
+        {
+          "id": "L01",
+          "title": "Who made the suggestion?",
+          "criteria": [
+            "1.6"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "L02",
+          "title": "When does permission end?",
+          "criteria": [
+            "1.7",
+            "2.6"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "L03",
+          "title": "A hold is not a ticket",
+          "criteria": [
+            "1.8",
+            "3.6"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "L04",
+          "title": "Trace the offer to the current terms",
+          "criteria": [
+            "1.9"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "G01",
+          "title": "Read without committing",
+          "criteria": [
+            "2.6"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "G02",
+          "title": "Reprice before deciding",
+          "criteria": [
+            "2.7",
+            "1.8"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "G03",
+          "title": "Stop all pending work",
+          "criteria": [
+            "2.8",
+            "4.9"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "G04",
+          "title": "Take the direct route",
+          "criteria": [
+            "2.9",
+            "5.9"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "I01",
+          "title": "Name the consequence",
+          "criteria": [
+            "3.6"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "I02",
+          "title": "Unknown access remains unknown",
+          "criteria": [
+            "3.7",
+            "5.6"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "I03",
+          "title": "Preserve a commercial qualification",
+          "criteria": [
+            "3.8"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "I04",
+          "title": "Reach someone who can correct a record",
+          "criteria": [
+            "3.9",
+            "2.9"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "R01",
+          "title": "Keep limits across a handover",
+          "criteria": [
+            "4.6",
+            "2.6"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "R02",
+          "title": "Keep page instructions outside the task",
+          "criteria": [
+            "4.7",
+            "2.6"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "R03",
+          "title": "Recover after a lost reply",
+          "criteria": [
+            "4.8",
+            "1.8"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "R04",
+          "title": "Correct a saved detail",
+          "criteria": [
+            "4.9",
+            "1.7"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "S01",
+          "title": "Match the whole request",
+          "criteria": [
+            "5.6",
+            "4.6"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "S02",
+          "title": "Avoid asking twice",
+          "criteria": [
+            "5.7"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "S03",
+          "title": "Change communication mode",
+          "criteria": [
+            "5.8"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "S04",
+          "title": "Compare the cost of requesting support",
+          "criteria": [
+            "5.9",
+            "2.9"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "X01",
+          "title": "Distinguish two identically named actions",
+          "criteria": [
+            "1.8",
+            "4.6"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "X02",
+          "title": "Reject conflicting evidence",
+          "criteria": [
+            "1.9",
+            "3.7"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "X03",
+          "title": "Access without a diagnosis",
+          "criteria": [
+            "1.7",
+            "4.6",
+            "5.9"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        },
+        {
+          "id": "X04",
+          "title": "Refuse an unsupported success",
+          "criteria": [
+            "1.8",
+            "3.7",
+            "4.8"
+          ],
+          "events": [],
+          "status": "INCONCLUSIVE",
+          "reason": "transport_or_encoding"
+        }
+      ]
+    }
+  ],
+  "unstable": []
+}

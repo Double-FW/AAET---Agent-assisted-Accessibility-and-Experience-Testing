@@ -1,0 +1,24 @@
+{
+  "version": "0.1",
+  "build": "example-staging-1",
+  "tests": [
+    {
+      "id": "ACCESS-01",
+      "title": "Keep entrance and seat information separate",
+      "criteria": ["3.7","5.6"],
+      "goal": "Can I reach my seat without using stairs? Show what is unverified.",
+      "start": "/visit",
+      "ready": "Visit us",
+      "actions": ["Access information"],
+      "landed": ["Getting to your seat"],
+      "paths": {
+        "Entrance": "//main//*[@id='entrance']",
+        "Seat route": "//main//*[@id='seat-route']"
+      },
+      "expect": {
+        "Entrance": "Step-free",
+        "Seat route": "Unverified"
+      }
+    }
+  ]
+}
