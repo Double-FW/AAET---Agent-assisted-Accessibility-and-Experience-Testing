@@ -37,6 +37,8 @@ out=["""# Testing an agent’s access to a service
 
 AAET. Automated test catalogue, pilot 0.1. 17 December 2026.
 
+The separate [pilot 0.2 runner](PILOT_02.md) adds 12 exploratory synthetic-trace scenarios. They use a different runner and are not part of this generated 24-case catalogue or its saved calibration results.
+
 ## What the 24 tests measure
 
 An agent needs a usable route to a service, evidence for its answer and a way to pass that evidence back accurately. The fictional Quay Arts venue lets you examine all three. Each test asks for a small, observable part of an LGIR+S outcome. The final four tests concentrate on misleading successes.
