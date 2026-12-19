@@ -25,3 +25,7 @@ From the package directory in a full Git clone (Python 3.12):
 If stale, inspect source changes and allowlist; review newly eligible paths explicitly. Run python build_reference.py --revision HEAD then python chunk_sources.py from committed sources and repeat checks. Commit the four generated assets together: inventory, chunks, manifest and routes. Source ancestry is mandatory; after squash/rebase where a source pin is no longer an ancestor, refresh from the merged default branch via a reviewed PR before ingestion. Do not publish a stale snapshot. The weekly/manual workflow proposes changes only; it cannot auto-merge or deploy. GitHub Actions needs permission to create PRs; token-created PRs may need manual checks. See [baseline results](Baseline_Results.md) for actual scores, not end-to-end assurance.
 
 [Repository licence](../LICENSE). The repository licence is separate from source and linked third-party rights.
+
+## Evaluation v2
+
+Use [Evaluation_V2.md](Evaluation_V2.md) for stricter evidence groups, natural-language question families, lexical comparisons, measured regression floors and limitations. See [Evaluation_V2_Results.md](Evaluation_V2_Results.md) for the current results. Existing v1 checks remain intact.
