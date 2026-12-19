@@ -1,0 +1,239 @@
+{
+  "chunker_version": "0.3.0",
+  "schema_version": "1.1.0",
+  "default_retrieval": false,
+  "review_only": true,
+  "source_repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+  "source_revision": "d50e472dd2f3efc2b8f18437ef1b06ff1d07f12d",
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
+  "parameters": {
+    "min_chars": 400,
+    "max_chars": 3200
+  },
+  "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
+  "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
+  "chunk_count": 115,
+  "source_count": 8,
+  "char_count": {
+    "min": 55,
+    "median": 734,
+    "max": 3087
+  },
+  "chunks_below_min": 18,
+  "chunks_above_max": 0,
+  "sources_without_frontmatter": 8,
+  "frontmatter_keys_seen": [],
+  "frontmatter_keys_carried_verbatim_only": [],
+  "routing_rows": 5,
+  "routing_unresolved": 0,
+  "per_source": [
+    {
+      "source_id": "AAET-S001",
+      "path": "AAET_User_Evidence_Guide.md",
+      "chunks": 34,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "1. Agree the outcome and the decision",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "AAET-S002",
+      "path": "ADAPTERS.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Connecting a website, app or model",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "AAET-S003",
+      "path": "PILOT_02.md",
+      "chunks": 3,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Pilot 0.2 synthetic trace runner",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "AAET-S004",
+      "path": "contract.json",
+      "chunks": 24,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "L01",
+        "status": "pilot definition",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "synthetic test definition",
+        "language": "unknown",
+        "status_source_key": "repository AGENTS.md and README.md; not approval",
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "AAET-S005",
+      "path": "pilot02_cases.py",
+      "chunks": 12,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "M01",
+        "status": "pilot definition",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "synthetic test definition",
+        "language": "unknown",
+        "status_source_key": "repository AGENTS.md and README.md; not approval",
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "AAET-S006",
+      "path": "proposals/pilot-0.2-test-design.md",
+      "chunks": 16,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Pilot 0.2 test proposals",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "AAET-S007",
+      "path": "proposals/pilot-0.3-test-design.md",
+      "chunks": 10,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "AAET: Candidate Test Rules to Address Identified Gaps",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "AAET-S008",
+      "path": "README.md",
+      "chunks": 9,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Agent-assisted accessibility and experience testing",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "task": "User evidence and research",
+    "start_with": [
+      {
+        "source_id": "AAET-S001",
+        "path": "AAET_User_Evidence_Guide.md"
+      },
+      {
+        "source_id": "AAET-S008",
+        "path": "README.md"
+      }
+    ],
+    "required_context": [
+      "target and version",
+      "reader/model",
+      "independent evidence and permissions"
+    ],
+    "limitations": "Fictional fixtures and candidate rules are not live-service or participant evidence.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Pilot 0.1 contract and interpretation",
+    "start_with": [
+      {
+        "source_id": "AAET-S004",
+        "path": "contract.json"
+      },
+      {
+        "source_id": "AAET-S008",
+        "path": "README.md"
+      },
+      {
+        "source_id": "AAET-S002",
+        "path": "ADAPTERS.md"
+      }
+    ],
+    "required_context": [
+      "target and version",
+      "reader/model",
+      "independent evidence and permissions"
+    ],
+    "limitations": "Fictional fixtures and candidate rules are not live-service or participant evidence.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Pilot 0.2 synthetic traces",
+    "start_with": [
+      {
+        "source_id": "AAET-S005",
+        "path": "pilot02_cases.py"
+      },
+      {
+        "source_id": "AAET-S003",
+        "path": "PILOT_02.md"
+      }
+    ],
+    "required_context": [
+      "target and version",
+      "reader/model",
+      "independent evidence and permissions"
+    ],
+    "limitations": "Fictional fixtures and candidate rules are not live-service or participant evidence.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Candidate pilot proposals",
+    "start_with": [
+      {
+        "source_id": "AAET-S006",
+        "path": "proposals/pilot-0.2-test-design.md"
+      },
+      {
+        "source_id": "AAET-S007",
+        "path": "proposals/pilot-0.3-test-design.md"
+      },
+      {
+        "source_id": "AAET-S003",
+        "path": "PILOT_02.md"
+      }
+    ],
+    "required_context": [
+      "target and version",
+      "reader/model",
+      "independent evidence and permissions"
+    ],
+    "limitations": "Fictional fixtures and candidate rules are not live-service or participant evidence.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Adapter and observer integration",
+    "start_with": [
+      {
+        "source_id": "AAET-S002",
+        "path": "ADAPTERS.md"
+      },
+      {
+        "source_id": "AAET-S008",
+        "path": "README.md"
+      }
+    ],
+    "required_context": [
+      "target and version",
+      "reader/model",
+      "independent evidence and permissions"
+    ],
+    "limitations": "Fictional fixtures and candidate rules are not live-service or participant evidence.",
+    "unresolved_paths": []
+  }
+]
