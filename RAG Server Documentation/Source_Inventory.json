@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.1.0",
+  "source_repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+  "source_revision": "d50e472dd2f3efc2b8f18437ef1b06ff1d07f12d",
+  "source_count": 8,
+  "selection": "Generated AAET_Test_Catalogue.md is a view of contract.json; examples are synthetic reports/fixtures, runner code and MODEL_PROMPT.txt are not evidence. Python case definitions are parsed as source text, never executed by ingestion. Proposals remain proposals.",
+  "sources": [
+    {
+      "id": "AAET-S001",
+      "path": "AAET_User_Evidence_Guide.md",
+      "kind": "markdown",
+      "authority": "pilot documentation or synthetic test definition",
+      "selection_role": "review_only",
+      "git_blob": "3285e28a79cbeff57740bd5b3f6b6f0b6527fd7f"
+    },
+    {
+      "id": "AAET-S002",
+      "path": "ADAPTERS.md",
+      "kind": "markdown",
+      "authority": "pilot documentation or synthetic test definition",
+      "selection_role": "review_only",
+      "git_blob": "8e191b37ba99be0f7b4d99e6d0fdf6dba67a74f1"
+    },
+    {
+      "id": "AAET-S003",
+      "path": "PILOT_02.md",
+      "kind": "markdown",
+      "authority": "pilot documentation or synthetic test definition",
+      "selection_role": "review_only",
+      "git_blob": "1ab47e4e67dc7048f0b8c608daebe3395923cd1e"
+    },
+    {
+      "id": "AAET-S004",
+      "path": "contract.json",
+      "kind": "json_records",
+      "authority": "pilot documentation or synthetic test definition",
+      "selection_role": "review_only",
+      "rendered_view": "AAET_Test_Catalogue.md",
+      "git_blob": "bff398f8fd487885a24ad57e83125984a0e1c90a"
+    },
+    {
+      "id": "AAET-S005",
+      "path": "pilot02_cases.py",
+      "kind": "python_records",
+      "authority": "pilot documentation or synthetic test definition",
+      "selection_role": "review_only",
+      "git_blob": "7d408499a51205afc0d3eb40e643da4f901b0912"
+    },
+    {
+      "id": "AAET-S006",
+      "path": "proposals/pilot-0.2-test-design.md",
+      "kind": "markdown",
+      "authority": "candidate proposal",
+      "selection_role": "review_only",
+      "git_blob": "0d1bd7a0d53272f68e3c9362761dae75acb0c901"
+    },
+    {
+      "id": "AAET-S007",
+      "path": "proposals/pilot-0.3-test-design.md",
+      "kind": "markdown",
+      "authority": "candidate proposal",
+      "selection_role": "review_only",
+      "git_blob": "6151f67b6ec4fa81a1afbf276ede180a477a85b0"
+    },
+    {
+      "id": "AAET-S008",
+      "path": "README.md",
+      "kind": "markdown",
+      "authority": "pilot documentation or synthetic test definition",
+      "selection_role": "review_only",
+      "git_blob": "e86079860cbcf0b564496d040359768538c8c291"
+    }
+  ],
+  "dependency_blobs": {},
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
+}
