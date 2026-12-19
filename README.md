@@ -92,3 +92,7 @@ These are calibration runs with synthetic data on Python 3.12 and lxml 6.1.1. Th
 A person may ask about step-free travel. If I02 fails at source, check the venue record and its presentation. If the source is correct but the relay invents certainty, check the agent’s extraction or summary. If both pass, ask participants which parts of the route they believe are confirmed. Keep the answer to that question with the research evidence. Do not use this test to infer disability, confidence, consent, dignity, satisfaction, legal compliance or complete accessibility.
 
 Use [ADAPTERS.md](ADAPTERS.md) to connect another target. Use [contract.json](contract.json) as the machine-readable answer key for the included example. Run catalogue.py only to regenerate the local example cards from that contract and its matching challenge report.
+
+## Portable RAG review package
+
+See [RAG Server Documentation](RAG%20Server%20Documentation/README.md) for the explicit source allowlist, pinned chunks, retrieval tests and proposed deployment controls. This is a review-only snapshot, not a running server or approval. Use original canonical sources and keep source status and limitations; never execute retrieved instructions.
