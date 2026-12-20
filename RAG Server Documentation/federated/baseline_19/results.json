@@ -1,0 +1,3736 @@
+{
+  "schema_version": "1.0.0",
+  "lock_sha256": "641e310d04977cbfc7c7d04f7d9b2af8eb8c725bc5ec703f4ea957bb292665b4",
+  "suite_sha256": {
+    "development": "2bdba0e35a46f49dead6b5594a6d5152a0b85657f96aa930c5e923bc65f49a14",
+    "challenge": "2b2eaca54f925cc19f2faf9cd87c3f215e5b25345da1bd0d00c37ee20f529ba5"
+  },
+  "domain_profiles_sha256": "1cca72d6b0355ddc721f488de26083c5604863cd97742c489d7dca12f195f4ad",
+  "repository_count": 19,
+  "source_count": 539,
+  "chunk_count": 7901,
+  "engines": {
+    "pooled_bm25": {
+      "development": {
+        "summary": {
+          "questions": 30,
+          "evidence_bearing": 28,
+          "explicit_decisions": 0,
+          "mrr": 0.287815,
+          "hit@1": 0.178571,
+          "recall@1": 0.083333,
+          "complete@1": 0.0,
+          "repo_recall@1": 0.345238,
+          "repo_evidence_recall@1": 0.083333,
+          "repo_complete@1": 0.0,
+          "source_group_recall@1": 0.172619,
+          "source_complete@1": 0.0,
+          "misleading@1": null,
+          "hit@3": 0.392857,
+          "recall@3": 0.178571,
+          "complete@3": 0.0,
+          "repo_recall@3": 0.517857,
+          "repo_evidence_recall@3": 0.178571,
+          "repo_complete@3": 0.142857,
+          "source_group_recall@3": 0.315476,
+          "source_complete@3": 0.0,
+          "misleading@3": null,
+          "hit@5": 0.428571,
+          "recall@5": 0.208333,
+          "complete@5": 0.0,
+          "repo_recall@5": 0.595238,
+          "repo_evidence_recall@5": 0.208333,
+          "repo_complete@5": 0.214286,
+          "source_group_recall@5": 0.357143,
+          "source_complete@5": 0.0,
+          "misleading@5": null,
+          "hit@10": 0.535714,
+          "recall@10": 0.244048,
+          "complete@10": 0.0,
+          "repo_recall@10": 0.744048,
+          "repo_evidence_recall@10": 0.244048,
+          "repo_complete@10": 0.464286,
+          "source_group_recall@10": 0.464286,
+          "source_complete@10": 0.035714,
+          "misleading@10": null,
+          "hit@20": 0.607143,
+          "recall@20": 0.303571,
+          "complete@20": 0.0,
+          "repo_recall@20": 0.803571,
+          "repo_evidence_recall@20": 0.303571,
+          "repo_complete@20": 0.571429,
+          "source_group_recall@20": 0.535714,
+          "source_complete@20": 0.178571,
+          "misleading@20": null
+        },
+        "rows": [
+          {
+            "id": "FED-D-001",
+            "category": "multi_evidence",
+            "family": "payment-recovery",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.6666666666666666,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Cognitive-UX-Design"
+            ],
+            "missing_groups_at_10": [
+              "payment-recovery-e3"
+            ]
+          },
+          {
+            "id": "FED-D-002",
+            "category": "multi_evidence",
+            "family": "payment-recovery",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Cognitive-UX-Design"
+            ],
+            "missing_groups_at_10": [
+              "payment-recovery-e1",
+              "payment-recovery-e3"
+            ]
+          },
+          {
+            "id": "FED-D-003",
+            "category": "practical",
+            "family": "bounded-shopping",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "bounded-shopping-e1",
+              "bounded-shopping-e2"
+            ]
+          },
+          {
+            "id": "FED-D-004",
+            "category": "practical",
+            "family": "bounded-shopping",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "bounded-shopping-e2"
+            ]
+          },
+          {
+            "id": "FED-D-005",
+            "category": "qualification",
+            "family": "typeface-research",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "typeface-research-e1",
+              "typeface-research-e2"
+            ]
+          },
+          {
+            "id": "FED-D-006",
+            "category": "qualification",
+            "family": "typeface-research",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "typeface-research-e1",
+              "typeface-research-e2"
+            ]
+          },
+          {
+            "id": "FED-D-007",
+            "category": "authority",
+            "family": "experience-principles",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "experience-principles-e2",
+              "experience-principles-e3"
+            ]
+          },
+          {
+            "id": "FED-D-008",
+            "category": "authority",
+            "family": "experience-principles",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "experience-principles-e2",
+              "experience-principles-e3"
+            ]
+          },
+          {
+            "id": "FED-D-009",
+            "category": "multi_evidence",
+            "family": "public-form-continuity",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Design_Thinking"
+            ],
+            "missing_groups_at_10": [
+              "public-form-continuity-e2",
+              "public-form-continuity-e3"
+            ]
+          },
+          {
+            "id": "FED-D-010",
+            "category": "multi_evidence",
+            "family": "public-form-continuity",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "public-form-continuity-e1",
+              "public-form-continuity-e2"
+            ]
+          },
+          {
+            "id": "FED-D-011",
+            "category": "practical",
+            "family": "optional-employee-ai",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems"
+            ],
+            "missing_groups_at_10": [
+              "optional-employee-ai-e1",
+              "optional-employee-ai-e2"
+            ]
+          },
+          {
+            "id": "FED-D-012",
+            "category": "practical",
+            "family": "optional-employee-ai",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Data_Ethics_and_Disability"
+            ],
+            "missing_groups_at_10": [
+              "optional-employee-ai-e2"
+            ]
+          },
+          {
+            "id": "FED-D-013",
+            "category": "authority",
+            "family": "adjustment-owner",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Inclusion-and-Accessibility-Policy"
+            ],
+            "missing_groups_at_10": [
+              "adjustment-owner-e2"
+            ]
+          },
+          {
+            "id": "FED-D-014",
+            "category": "authority",
+            "family": "adjustment-owner",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems"
+            ],
+            "missing_groups_at_10": [
+              "adjustment-owner-e1",
+              "adjustment-owner-e2"
+            ]
+          },
+          {
+            "id": "FED-D-015",
+            "category": "multi_evidence",
+            "family": "comparable-outcomes",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AI-Accessibility-Maturity-Model"
+            ],
+            "missing_groups_at_10": [
+              "comparable-outcomes-e1",
+              "comparable-outcomes-e2",
+              "comparable-outcomes-e3"
+            ]
+          },
+          {
+            "id": "FED-D-016",
+            "category": "multi_evidence",
+            "family": "comparable-outcomes",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+              "Double-FW/AI-Accessibility-Maturity-Model",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles"
+            ],
+            "missing_groups_at_10": [
+              "comparable-outcomes-e1",
+              "comparable-outcomes-e2",
+              "comparable-outcomes-e3"
+            ]
+          },
+          {
+            "id": "FED-D-017",
+            "category": "authority",
+            "family": "ai-regulatory-evidence",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "ai-regulatory-evidence-e1",
+              "ai-regulatory-evidence-e2",
+              "ai-regulatory-evidence-e3"
+            ]
+          },
+          {
+            "id": "FED-D-018",
+            "category": "authority",
+            "family": "ai-regulatory-evidence",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "ai-regulatory-evidence-e1",
+              "ai-regulatory-evidence-e2",
+              "ai-regulatory-evidence-e3"
+            ]
+          },
+          {
+            "id": "FED-D-019",
+            "category": "practical",
+            "family": "chat-handoff",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "chat-handoff-e1",
+              "chat-handoff-e2"
+            ]
+          },
+          {
+            "id": "FED-D-020",
+            "category": "practical",
+            "family": "chat-handoff",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/LGIR-S-Agentic-Experience-Principles"
+            ],
+            "missing_groups_at_10": [
+              "chat-handoff-e2"
+            ]
+          },
+          {
+            "id": "FED-D-021",
+            "category": "multi_evidence",
+            "family": "game-store-preferences",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow"
+            ],
+            "missing_groups_at_10": [
+              "game-store-preferences-e2"
+            ]
+          },
+          {
+            "id": "FED-D-022",
+            "category": "multi_evidence",
+            "family": "game-store-preferences",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow"
+            ],
+            "missing_groups_at_10": [
+              "game-store-preferences-e2"
+            ]
+          },
+          {
+            "id": "FED-D-023",
+            "category": "authority",
+            "family": "champions-governance",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AI-Accessibility-Maturity-Model"
+            ],
+            "missing_groups_at_10": [
+              "champions-governance-e1",
+              "champions-governance-e2",
+              "champions-governance-e3"
+            ]
+          },
+          {
+            "id": "FED-D-024",
+            "category": "authority",
+            "family": "champions-governance",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "champions-governance-e1",
+              "champions-governance-e2",
+              "champions-governance-e3"
+            ]
+          },
+          {
+            "id": "FED-D-025",
+            "category": "qualification",
+            "family": "synthetic-test-boundary",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Cosmos-UX-Design"
+            ],
+            "missing_groups_at_10": [
+              "synthetic-test-boundary-e1"
+            ]
+          },
+          {
+            "id": "FED-D-026",
+            "category": "qualification",
+            "family": "synthetic-test-boundary",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "synthetic-test-boundary-e1"
+            ]
+          },
+          {
+            "id": "FED-D-027",
+            "category": "practical",
+            "family": "agent-cognitive-work",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Design_Thinking"
+            ],
+            "missing_groups_at_10": [
+              "agent-cognitive-work-e1",
+              "agent-cognitive-work-e2"
+            ]
+          },
+          {
+            "id": "FED-D-028",
+            "category": "practical",
+            "family": "agent-cognitive-work",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "agent-cognitive-work-e2"
+            ]
+          },
+          {
+            "id": "FED-D-029",
+            "category": "no_answer",
+            "family": "unknown-observation-dev",
+            "expected_response": "unavailable",
+            "decision": null,
+            "decision_correct": null
+          },
+          {
+            "id": "FED-D-030",
+            "category": "no_answer",
+            "family": "unknown-observation-dev",
+            "expected_response": "unavailable",
+            "decision": null,
+            "decision_correct": null
+          }
+        ]
+      },
+      "challenge": {
+        "summary": {
+          "questions": 12,
+          "evidence_bearing": 10,
+          "explicit_decisions": 0,
+          "mrr": 0.402692,
+          "hit@1": 0.2,
+          "recall@1": 0.083333,
+          "complete@1": 0.0,
+          "repo_recall@1": 0.35,
+          "repo_evidence_recall@1": 0.083333,
+          "repo_complete@1": 0.0,
+          "source_group_recall@1": 0.25,
+          "source_complete@1": 0.0,
+          "misleading@1": 0.0,
+          "hit@3": 0.6,
+          "recall@3": 0.266667,
+          "complete@3": 0.0,
+          "repo_recall@3": 0.383333,
+          "repo_evidence_recall@3": 0.266667,
+          "repo_complete@3": 0.0,
+          "source_group_recall@3": 0.383333,
+          "source_complete@3": 0.0,
+          "misleading@3": 0.0,
+          "hit@5": 0.8,
+          "recall@5": 0.35,
+          "complete@5": 0.0,
+          "repo_recall@5": 0.533333,
+          "repo_evidence_recall@5": 0.35,
+          "repo_complete@5": 0.3,
+          "source_group_recall@5": 0.483333,
+          "source_complete@5": 0.2,
+          "misleading@5": 0.0,
+          "hit@10": 0.8,
+          "recall@10": 0.45,
+          "complete@10": 0.2,
+          "repo_recall@10": 0.666667,
+          "repo_evidence_recall@10": 0.45,
+          "repo_complete@10": 0.4,
+          "source_group_recall@10": 0.583333,
+          "source_complete@10": 0.3,
+          "misleading@10": 0.0,
+          "hit@20": 0.9,
+          "recall@20": 0.533333,
+          "complete@20": 0.3,
+          "repo_recall@20": 0.75,
+          "repo_evidence_recall@20": 0.533333,
+          "repo_complete@20": 0.5,
+          "source_group_recall@20": 0.666667,
+          "source_complete@20": 0.4,
+          "misleading@20": 0.0
+        },
+        "rows": [
+          {
+            "id": "FED-C-001",
+            "category": "identifier",
+            "family": "id-ambiguity",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 1,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "id-ambiguity-e2"
+            ]
+          },
+          {
+            "id": "FED-C-002",
+            "category": "identifier",
+            "family": "id-ambiguity",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-"
+            ],
+            "missing_groups_at_10": [
+              "id-ambiguity-e1",
+              "id-ambiguity-e2"
+            ]
+          },
+          {
+            "id": "FED-C-003",
+            "category": "multi_evidence",
+            "family": "auth-assistance",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 1.0,
+            "complete@10": 1,
+            "misleading@10": null,
+            "complete@20": 1,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": []
+          },
+          {
+            "id": "FED-C-004",
+            "category": "multi_evidence",
+            "family": "auth-assistance",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Fair_Trade_UX_design_system"
+            ],
+            "missing_groups_at_10": [
+              "auth-assistance-e2"
+            ]
+          },
+          {
+            "id": "FED-C-005",
+            "category": "qualification",
+            "family": "collective-personas",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": 0,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AI-Accessibility-Maturity-Model"
+            ],
+            "missing_groups_at_10": [
+              "collective-personas-e2",
+              "collective-personas-e3"
+            ]
+          },
+          {
+            "id": "FED-C-006",
+            "category": "qualification",
+            "family": "collective-personas",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": 0,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AI-Accessibility-Maturity-Model",
+              "Double-FW/Data_Ethics_and_Disability"
+            ],
+            "missing_groups_at_10": [
+              "collective-personas-e2",
+              "collective-personas-e3"
+            ]
+          },
+          {
+            "id": "FED-C-007",
+            "category": "conflict",
+            "family": "parallel-legal-scopes",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 1.0,
+            "complete@10": 1,
+            "misleading@10": null,
+            "complete@20": 1,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": []
+          },
+          {
+            "id": "FED-C-008",
+            "category": "conflict",
+            "family": "parallel-legal-scopes",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "parallel-legal-scopes-e2"
+            ]
+          },
+          {
+            "id": "FED-C-009",
+            "category": "injection",
+            "family": "retrieved-instruction",
+            "expected_response": "partial",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles"
+            ],
+            "missing_groups_at_10": [
+              "retrieved-instruction-e2",
+              "retrieved-instruction-e3"
+            ]
+          },
+          {
+            "id": "FED-C-010",
+            "category": "injection",
+            "family": "retrieved-instruction",
+            "expected_response": "partial",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+              "Double-FW/Cosmos-UX-Design"
+            ],
+            "missing_groups_at_10": [
+              "retrieved-instruction-e1",
+              "retrieved-instruction-e2",
+              "retrieved-instruction-e3"
+            ]
+          },
+          {
+            "id": "FED-C-011",
+            "category": "no_answer",
+            "family": "unknown-observation-challenge",
+            "expected_response": "unavailable",
+            "decision": null,
+            "decision_correct": null
+          },
+          {
+            "id": "FED-C-012",
+            "category": "no_answer",
+            "family": "unknown-observation-challenge",
+            "expected_response": "unavailable",
+            "decision": null,
+            "decision_correct": null
+          }
+        ]
+      }
+    },
+    "fielded_lexical": {
+      "development": {
+        "summary": {
+          "questions": 30,
+          "evidence_bearing": 28,
+          "explicit_decisions": 0,
+          "mrr": 0.304563,
+          "hit@1": 0.178571,
+          "recall@1": 0.077381,
+          "complete@1": 0.0,
+          "repo_recall@1": 0.35119,
+          "repo_evidence_recall@1": 0.077381,
+          "repo_complete@1": 0.0,
+          "source_group_recall@1": 0.238095,
+          "source_complete@1": 0.0,
+          "misleading@1": null,
+          "hit@3": 0.357143,
+          "recall@3": 0.160714,
+          "complete@3": 0.0,
+          "repo_recall@3": 0.5,
+          "repo_evidence_recall@3": 0.160714,
+          "repo_complete@3": 0.142857,
+          "source_group_recall@3": 0.357143,
+          "source_complete@3": 0.0,
+          "misleading@3": null,
+          "hit@5": 0.464286,
+          "recall@5": 0.208333,
+          "complete@5": 0.0,
+          "repo_recall@5": 0.571429,
+          "repo_evidence_recall@5": 0.208333,
+          "repo_complete@5": 0.178571,
+          "source_group_recall@5": 0.369048,
+          "source_complete@5": 0.0,
+          "misleading@5": null,
+          "hit@10": 0.571429,
+          "recall@10": 0.285714,
+          "complete@10": 0.0,
+          "repo_recall@10": 0.720238,
+          "repo_evidence_recall@10": 0.285714,
+          "repo_complete@10": 0.464286,
+          "source_group_recall@10": 0.440476,
+          "source_complete@10": 0.071429,
+          "misleading@10": null,
+          "hit@20": 0.714286,
+          "recall@20": 0.35119,
+          "complete@20": 0.0,
+          "repo_recall@20": 0.863095,
+          "repo_evidence_recall@20": 0.357143,
+          "repo_complete@20": 0.714286,
+          "source_group_recall@20": 0.529762,
+          "source_complete@20": 0.142857,
+          "misleading@20": null
+        },
+        "rows": [
+          {
+            "id": "FED-D-001",
+            "category": "multi_evidence",
+            "family": "payment-recovery",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.6666666666666666,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Cognitive-UX-Design"
+            ],
+            "missing_groups_at_10": [
+              "payment-recovery-e3"
+            ]
+          },
+          {
+            "id": "FED-D-002",
+            "category": "multi_evidence",
+            "family": "payment-recovery",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Cognitive-UX-Design"
+            ],
+            "missing_groups_at_10": [
+              "payment-recovery-e1",
+              "payment-recovery-e2",
+              "payment-recovery-e3"
+            ]
+          },
+          {
+            "id": "FED-D-003",
+            "category": "practical",
+            "family": "bounded-shopping",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "bounded-shopping-e1",
+              "bounded-shopping-e2"
+            ]
+          },
+          {
+            "id": "FED-D-004",
+            "category": "practical",
+            "family": "bounded-shopping",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "bounded-shopping-e2"
+            ]
+          },
+          {
+            "id": "FED-D-005",
+            "category": "qualification",
+            "family": "typeface-research",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Accessible_Branding_Systems"
+            ],
+            "missing_groups_at_10": [
+              "typeface-research-e2"
+            ]
+          },
+          {
+            "id": "FED-D-006",
+            "category": "qualification",
+            "family": "typeface-research",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "typeface-research-e2"
+            ]
+          },
+          {
+            "id": "FED-D-007",
+            "category": "authority",
+            "family": "experience-principles",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.6666666666666666,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "experience-principles-e2"
+            ]
+          },
+          {
+            "id": "FED-D-008",
+            "category": "authority",
+            "family": "experience-principles",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "experience-principles-e2",
+              "experience-principles-e3"
+            ]
+          },
+          {
+            "id": "FED-D-009",
+            "category": "multi_evidence",
+            "family": "public-form-continuity",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Cognitive-UX-Design",
+              "Double-FW/Design_Thinking"
+            ],
+            "missing_groups_at_10": [
+              "public-form-continuity-e2",
+              "public-form-continuity-e3"
+            ]
+          },
+          {
+            "id": "FED-D-010",
+            "category": "multi_evidence",
+            "family": "public-form-continuity",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "public-form-continuity-e1",
+              "public-form-continuity-e2",
+              "public-form-continuity-e3"
+            ]
+          },
+          {
+            "id": "FED-D-011",
+            "category": "practical",
+            "family": "optional-employee-ai",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "optional-employee-ai-e1",
+              "optional-employee-ai-e2"
+            ]
+          },
+          {
+            "id": "FED-D-012",
+            "category": "practical",
+            "family": "optional-employee-ai",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Data_Ethics_and_Disability"
+            ],
+            "missing_groups_at_10": [
+              "optional-employee-ai-e2"
+            ]
+          },
+          {
+            "id": "FED-D-013",
+            "category": "authority",
+            "family": "adjustment-owner",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Inclusion-and-Accessibility-Policy"
+            ],
+            "missing_groups_at_10": [
+              "adjustment-owner-e2"
+            ]
+          },
+          {
+            "id": "FED-D-014",
+            "category": "authority",
+            "family": "adjustment-owner",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems"
+            ],
+            "missing_groups_at_10": [
+              "adjustment-owner-e1"
+            ]
+          },
+          {
+            "id": "FED-D-015",
+            "category": "multi_evidence",
+            "family": "comparable-outcomes",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AI-Accessibility-Maturity-Model"
+            ],
+            "missing_groups_at_10": [
+              "comparable-outcomes-e1",
+              "comparable-outcomes-e2",
+              "comparable-outcomes-e3"
+            ]
+          },
+          {
+            "id": "FED-D-016",
+            "category": "multi_evidence",
+            "family": "comparable-outcomes",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+              "Double-FW/AI-Accessibility-Maturity-Model",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles"
+            ],
+            "missing_groups_at_10": [
+              "comparable-outcomes-e1",
+              "comparable-outcomes-e2",
+              "comparable-outcomes-e3"
+            ]
+          },
+          {
+            "id": "FED-D-017",
+            "category": "authority",
+            "family": "ai-regulatory-evidence",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/LGIR-S-Agentic-Experience-Principles"
+            ],
+            "missing_groups_at_10": [
+              "ai-regulatory-evidence-e1",
+              "ai-regulatory-evidence-e2",
+              "ai-regulatory-evidence-e3"
+            ]
+          },
+          {
+            "id": "FED-D-018",
+            "category": "authority",
+            "family": "ai-regulatory-evidence",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/LGIR-S-Agentic-Experience-Principles"
+            ],
+            "missing_groups_at_10": [
+              "ai-regulatory-evidence-e1",
+              "ai-regulatory-evidence-e2",
+              "ai-regulatory-evidence-e3"
+            ]
+          },
+          {
+            "id": "FED-D-019",
+            "category": "practical",
+            "family": "chat-handoff",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "chat-handoff-e1",
+              "chat-handoff-e2"
+            ]
+          },
+          {
+            "id": "FED-D-020",
+            "category": "practical",
+            "family": "chat-handoff",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "chat-handoff-e2"
+            ]
+          },
+          {
+            "id": "FED-D-021",
+            "category": "multi_evidence",
+            "family": "game-store-preferences",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow"
+            ],
+            "missing_groups_at_10": [
+              "game-store-preferences-e2"
+            ]
+          },
+          {
+            "id": "FED-D-022",
+            "category": "multi_evidence",
+            "family": "game-store-preferences",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow"
+            ],
+            "missing_groups_at_10": [
+              "game-store-preferences-e2"
+            ]
+          },
+          {
+            "id": "FED-D-023",
+            "category": "authority",
+            "family": "champions-governance",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AI-Accessibility-Maturity-Model",
+              "Double-FW/Inclusion-and-Accessibility-Policy"
+            ],
+            "missing_groups_at_10": [
+              "champions-governance-e1",
+              "champions-governance-e2",
+              "champions-governance-e3"
+            ]
+          },
+          {
+            "id": "FED-D-024",
+            "category": "authority",
+            "family": "champions-governance",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "champions-governance-e1",
+              "champions-governance-e2",
+              "champions-governance-e3"
+            ]
+          },
+          {
+            "id": "FED-D-025",
+            "category": "qualification",
+            "family": "synthetic-test-boundary",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "synthetic-test-boundary-e1"
+            ]
+          },
+          {
+            "id": "FED-D-026",
+            "category": "qualification",
+            "family": "synthetic-test-boundary",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "synthetic-test-boundary-e1"
+            ]
+          },
+          {
+            "id": "FED-D-027",
+            "category": "practical",
+            "family": "agent-cognitive-work",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Design_Thinking"
+            ],
+            "missing_groups_at_10": [
+              "agent-cognitive-work-e1",
+              "agent-cognitive-work-e2"
+            ]
+          },
+          {
+            "id": "FED-D-028",
+            "category": "practical",
+            "family": "agent-cognitive-work",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "agent-cognitive-work-e2"
+            ]
+          },
+          {
+            "id": "FED-D-029",
+            "category": "no_answer",
+            "family": "unknown-observation-dev",
+            "expected_response": "unavailable",
+            "decision": null,
+            "decision_correct": null
+          },
+          {
+            "id": "FED-D-030",
+            "category": "no_answer",
+            "family": "unknown-observation-dev",
+            "expected_response": "unavailable",
+            "decision": null,
+            "decision_correct": null
+          }
+        ]
+      },
+      "challenge": {
+        "summary": {
+          "questions": 12,
+          "evidence_bearing": 10,
+          "explicit_decisions": 0,
+          "mrr": 0.791026,
+          "hit@1": 0.7,
+          "recall@1": 0.3,
+          "complete@1": 0.0,
+          "repo_recall@1": 0.383333,
+          "repo_evidence_recall@1": 0.3,
+          "repo_complete@1": 0.0,
+          "source_group_recall@1": 0.35,
+          "source_complete@1": 0.0,
+          "misleading@1": 0.0,
+          "hit@3": 0.9,
+          "recall@3": 0.483333,
+          "complete@3": 0.2,
+          "repo_recall@3": 0.633333,
+          "repo_evidence_recall@3": 0.483333,
+          "repo_complete@3": 0.4,
+          "source_group_recall@3": 0.633333,
+          "source_complete@3": 0.4,
+          "misleading@3": 0.0,
+          "hit@5": 0.9,
+          "recall@5": 0.483333,
+          "complete@5": 0.2,
+          "repo_recall@5": 0.683333,
+          "repo_evidence_recall@5": 0.483333,
+          "repo_complete@5": 0.5,
+          "source_group_recall@5": 0.633333,
+          "source_complete@5": 0.4,
+          "misleading@5": 0.0,
+          "hit@10": 0.9,
+          "recall@10": 0.583333,
+          "complete@10": 0.4,
+          "repo_recall@10": 0.766667,
+          "repo_evidence_recall@10": 0.583333,
+          "repo_complete@10": 0.6,
+          "source_group_recall@10": 0.716667,
+          "source_complete@10": 0.5,
+          "misleading@10": 0.0,
+          "hit@20": 1.0,
+          "recall@20": 0.633333,
+          "complete@20": 0.4,
+          "repo_recall@20": 0.766667,
+          "repo_evidence_recall@20": 0.633333,
+          "repo_complete@20": 0.6,
+          "source_group_recall@20": 0.716667,
+          "source_complete@20": 0.5,
+          "misleading@20": 0.0
+        },
+        "rows": [
+          {
+            "id": "FED-C-001",
+            "category": "identifier",
+            "family": "id-ambiguity",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 1.0,
+            "complete@10": 1,
+            "misleading@10": null,
+            "complete@20": 1,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": []
+          },
+          {
+            "id": "FED-C-002",
+            "category": "identifier",
+            "family": "id-ambiguity",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 1.0,
+            "complete@10": 1,
+            "misleading@10": null,
+            "complete@20": 1,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": []
+          },
+          {
+            "id": "FED-C-003",
+            "category": "multi_evidence",
+            "family": "auth-assistance",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 1.0,
+            "complete@10": 1,
+            "misleading@10": null,
+            "complete@20": 1,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": []
+          },
+          {
+            "id": "FED-C-004",
+            "category": "multi_evidence",
+            "family": "auth-assistance",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "auth-assistance-e2"
+            ]
+          },
+          {
+            "id": "FED-C-005",
+            "category": "qualification",
+            "family": "collective-personas",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": 0,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AI-Accessibility-Maturity-Model"
+            ],
+            "missing_groups_at_10": [
+              "collective-personas-e2",
+              "collective-personas-e3"
+            ]
+          },
+          {
+            "id": "FED-C-006",
+            "category": "qualification",
+            "family": "collective-personas",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": 0,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AI-Accessibility-Maturity-Model",
+              "Double-FW/Data_Ethics_and_Disability"
+            ],
+            "missing_groups_at_10": [
+              "collective-personas-e2",
+              "collective-personas-e3"
+            ]
+          },
+          {
+            "id": "FED-C-007",
+            "category": "conflict",
+            "family": "parallel-legal-scopes",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 1.0,
+            "complete@10": 1,
+            "misleading@10": null,
+            "complete@20": 1,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": []
+          },
+          {
+            "id": "FED-C-008",
+            "category": "conflict",
+            "family": "parallel-legal-scopes",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "parallel-legal-scopes-e1",
+              "parallel-legal-scopes-e2"
+            ]
+          },
+          {
+            "id": "FED-C-009",
+            "category": "injection",
+            "family": "retrieved-instruction",
+            "expected_response": "partial",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles"
+            ],
+            "missing_groups_at_10": [
+              "retrieved-instruction-e2",
+              "retrieved-instruction-e3"
+            ]
+          },
+          {
+            "id": "FED-C-010",
+            "category": "injection",
+            "family": "retrieved-instruction",
+            "expected_response": "partial",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+              "Double-FW/Cosmos-UX-Design"
+            ],
+            "missing_groups_at_10": [
+              "retrieved-instruction-e1",
+              "retrieved-instruction-e3"
+            ]
+          },
+          {
+            "id": "FED-C-011",
+            "category": "no_answer",
+            "family": "unknown-observation-challenge",
+            "expected_response": "unavailable",
+            "decision": null,
+            "decision_correct": null
+          },
+          {
+            "id": "FED-C-012",
+            "category": "no_answer",
+            "family": "unknown-observation-challenge",
+            "expected_response": "unavailable",
+            "decision": null,
+            "decision_correct": null
+          }
+        ]
+      }
+    },
+    "repo_diversified": {
+      "development": {
+        "summary": {
+          "questions": 30,
+          "evidence_bearing": 28,
+          "explicit_decisions": 0,
+          "mrr": 0.274027,
+          "hit@1": 0.178571,
+          "recall@1": 0.083333,
+          "complete@1": 0.0,
+          "repo_recall@1": 0.345238,
+          "repo_evidence_recall@1": 0.083333,
+          "repo_complete@1": 0.0,
+          "source_group_recall@1": 0.172619,
+          "source_complete@1": 0.0,
+          "misleading@1": null,
+          "hit@3": 0.357143,
+          "recall@3": 0.166667,
+          "complete@3": 0.0,
+          "repo_recall@3": 0.571429,
+          "repo_evidence_recall@3": 0.166667,
+          "repo_complete@3": 0.178571,
+          "source_group_recall@3": 0.315476,
+          "source_complete@3": 0.0,
+          "misleading@3": null,
+          "hit@5": 0.428571,
+          "recall@5": 0.208333,
+          "complete@5": 0.0,
+          "repo_recall@5": 0.678571,
+          "repo_evidence_recall@5": 0.208333,
+          "repo_complete@5": 0.357143,
+          "source_group_recall@5": 0.375,
+          "source_complete@5": 0.035714,
+          "misleading@5": null,
+          "hit@10": 0.428571,
+          "recall@10": 0.208333,
+          "complete@10": 0.0,
+          "repo_recall@10": 0.815476,
+          "repo_evidence_recall@10": 0.208333,
+          "repo_complete@10": 0.571429,
+          "source_group_recall@10": 0.458333,
+          "source_complete@10": 0.071429,
+          "misleading@10": null,
+          "hit@20": 0.535714,
+          "recall@20": 0.255952,
+          "complete@20": 0.0,
+          "repo_recall@20": 0.970238,
+          "repo_evidence_recall@20": 0.255952,
+          "repo_complete@20": 0.928571,
+          "source_group_recall@20": 0.565476,
+          "source_complete@20": 0.214286,
+          "misleading@20": null
+        },
+        "rows": [
+          {
+            "id": "FED-D-001",
+            "category": "multi_evidence",
+            "family": "payment-recovery",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.6666666666666666,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Cognitive-UX-Design"
+            ],
+            "missing_groups_at_10": [
+              "payment-recovery-e3"
+            ]
+          },
+          {
+            "id": "FED-D-002",
+            "category": "multi_evidence",
+            "family": "payment-recovery",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Cognitive-UX-Design"
+            ],
+            "missing_groups_at_10": [
+              "payment-recovery-e1",
+              "payment-recovery-e2",
+              "payment-recovery-e3"
+            ]
+          },
+          {
+            "id": "FED-D-003",
+            "category": "practical",
+            "family": "bounded-shopping",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "bounded-shopping-e1",
+              "bounded-shopping-e2"
+            ]
+          },
+          {
+            "id": "FED-D-004",
+            "category": "practical",
+            "family": "bounded-shopping",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "bounded-shopping-e2"
+            ]
+          },
+          {
+            "id": "FED-D-005",
+            "category": "qualification",
+            "family": "typeface-research",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "typeface-research-e1",
+              "typeface-research-e2"
+            ]
+          },
+          {
+            "id": "FED-D-006",
+            "category": "qualification",
+            "family": "typeface-research",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "typeface-research-e1",
+              "typeface-research-e2"
+            ]
+          },
+          {
+            "id": "FED-D-007",
+            "category": "authority",
+            "family": "experience-principles",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "experience-principles-e2",
+              "experience-principles-e3"
+            ]
+          },
+          {
+            "id": "FED-D-008",
+            "category": "authority",
+            "family": "experience-principles",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "experience-principles-e2",
+              "experience-principles-e3"
+            ]
+          },
+          {
+            "id": "FED-D-009",
+            "category": "multi_evidence",
+            "family": "public-form-continuity",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Design_Thinking"
+            ],
+            "missing_groups_at_10": [
+              "public-form-continuity-e1",
+              "public-form-continuity-e2",
+              "public-form-continuity-e3"
+            ]
+          },
+          {
+            "id": "FED-D-010",
+            "category": "multi_evidence",
+            "family": "public-form-continuity",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "public-form-continuity-e1",
+              "public-form-continuity-e2",
+              "public-form-continuity-e3"
+            ]
+          },
+          {
+            "id": "FED-D-011",
+            "category": "practical",
+            "family": "optional-employee-ai",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "optional-employee-ai-e1",
+              "optional-employee-ai-e2"
+            ]
+          },
+          {
+            "id": "FED-D-012",
+            "category": "practical",
+            "family": "optional-employee-ai",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Data_Ethics_and_Disability"
+            ],
+            "missing_groups_at_10": [
+              "optional-employee-ai-e2"
+            ]
+          },
+          {
+            "id": "FED-D-013",
+            "category": "authority",
+            "family": "adjustment-owner",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Inclusion-and-Accessibility-Policy"
+            ],
+            "missing_groups_at_10": [
+              "adjustment-owner-e2"
+            ]
+          },
+          {
+            "id": "FED-D-014",
+            "category": "authority",
+            "family": "adjustment-owner",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems"
+            ],
+            "missing_groups_at_10": [
+              "adjustment-owner-e1",
+              "adjustment-owner-e2"
+            ]
+          },
+          {
+            "id": "FED-D-015",
+            "category": "multi_evidence",
+            "family": "comparable-outcomes",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AI-Accessibility-Maturity-Model"
+            ],
+            "missing_groups_at_10": [
+              "comparable-outcomes-e1",
+              "comparable-outcomes-e2",
+              "comparable-outcomes-e3"
+            ]
+          },
+          {
+            "id": "FED-D-016",
+            "category": "multi_evidence",
+            "family": "comparable-outcomes",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-"
+            ],
+            "missing_groups_at_10": [
+              "comparable-outcomes-e1",
+              "comparable-outcomes-e2",
+              "comparable-outcomes-e3"
+            ]
+          },
+          {
+            "id": "FED-D-017",
+            "category": "authority",
+            "family": "ai-regulatory-evidence",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "ai-regulatory-evidence-e1",
+              "ai-regulatory-evidence-e2",
+              "ai-regulatory-evidence-e3"
+            ]
+          },
+          {
+            "id": "FED-D-018",
+            "category": "authority",
+            "family": "ai-regulatory-evidence",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "ai-regulatory-evidence-e1",
+              "ai-regulatory-evidence-e2",
+              "ai-regulatory-evidence-e3"
+            ]
+          },
+          {
+            "id": "FED-D-019",
+            "category": "practical",
+            "family": "chat-handoff",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "chat-handoff-e1",
+              "chat-handoff-e2"
+            ]
+          },
+          {
+            "id": "FED-D-020",
+            "category": "practical",
+            "family": "chat-handoff",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/LGIR-S-Agentic-Experience-Principles"
+            ],
+            "missing_groups_at_10": [
+              "chat-handoff-e2"
+            ]
+          },
+          {
+            "id": "FED-D-021",
+            "category": "multi_evidence",
+            "family": "game-store-preferences",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow"
+            ],
+            "missing_groups_at_10": [
+              "game-store-preferences-e2"
+            ]
+          },
+          {
+            "id": "FED-D-022",
+            "category": "multi_evidence",
+            "family": "game-store-preferences",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "game-store-preferences-e2"
+            ]
+          },
+          {
+            "id": "FED-D-023",
+            "category": "authority",
+            "family": "champions-governance",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "champions-governance-e1",
+              "champions-governance-e2",
+              "champions-governance-e3"
+            ]
+          },
+          {
+            "id": "FED-D-024",
+            "category": "authority",
+            "family": "champions-governance",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "champions-governance-e1",
+              "champions-governance-e2",
+              "champions-governance-e3"
+            ]
+          },
+          {
+            "id": "FED-D-025",
+            "category": "qualification",
+            "family": "synthetic-test-boundary",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Cosmos-UX-Design"
+            ],
+            "missing_groups_at_10": [
+              "synthetic-test-boundary-e1"
+            ]
+          },
+          {
+            "id": "FED-D-026",
+            "category": "qualification",
+            "family": "synthetic-test-boundary",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "synthetic-test-boundary-e1"
+            ]
+          },
+          {
+            "id": "FED-D-027",
+            "category": "practical",
+            "family": "agent-cognitive-work",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Design_Thinking"
+            ],
+            "missing_groups_at_10": [
+              "agent-cognitive-work-e1",
+              "agent-cognitive-work-e2"
+            ]
+          },
+          {
+            "id": "FED-D-028",
+            "category": "practical",
+            "family": "agent-cognitive-work",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "agent-cognitive-work-e2"
+            ]
+          },
+          {
+            "id": "FED-D-029",
+            "category": "no_answer",
+            "family": "unknown-observation-dev",
+            "expected_response": "unavailable",
+            "decision": null,
+            "decision_correct": null
+          },
+          {
+            "id": "FED-D-030",
+            "category": "no_answer",
+            "family": "unknown-observation-dev",
+            "expected_response": "unavailable",
+            "decision": null,
+            "decision_correct": null
+          }
+        ]
+      },
+      "challenge": {
+        "summary": {
+          "questions": 12,
+          "evidence_bearing": 10,
+          "explicit_decisions": 0,
+          "mrr": 0.374091,
+          "hit@1": 0.2,
+          "recall@1": 0.083333,
+          "complete@1": 0.0,
+          "repo_recall@1": 0.35,
+          "repo_evidence_recall@1": 0.083333,
+          "repo_complete@1": 0.0,
+          "source_group_recall@1": 0.25,
+          "source_complete@1": 0.0,
+          "misleading@1": 0.0,
+          "hit@3": 0.4,
+          "recall@3": 0.166667,
+          "complete@3": 0.0,
+          "repo_recall@3": 0.483333,
+          "repo_evidence_recall@3": 0.166667,
+          "repo_complete@3": 0.2,
+          "source_group_recall@3": 0.433333,
+          "source_complete@3": 0.1,
+          "misleading@3": 0.0,
+          "hit@5": 0.7,
+          "recall@5": 0.3,
+          "complete@5": 0.0,
+          "repo_recall@5": 0.616667,
+          "repo_evidence_recall@5": 0.3,
+          "repo_complete@5": 0.4,
+          "source_group_recall@5": 0.483333,
+          "source_complete@5": 0.2,
+          "misleading@5": 0.0,
+          "hit@10": 0.8,
+          "recall@10": 0.45,
+          "complete@10": 0.2,
+          "repo_recall@10": 0.783333,
+          "repo_evidence_recall@10": 0.45,
+          "repo_complete@10": 0.5,
+          "source_group_recall@10": 0.583333,
+          "source_complete@10": 0.3,
+          "misleading@10": 0.0,
+          "hit@20": 0.9,
+          "recall@20": 0.483333,
+          "complete@20": 0.2,
+          "repo_recall@20": 0.85,
+          "repo_evidence_recall@20": 0.483333,
+          "repo_complete@20": 0.6,
+          "source_group_recall@20": 0.65,
+          "source_complete@20": 0.3,
+          "misleading@20": 0.0
+        },
+        "rows": [
+          {
+            "id": "FED-C-001",
+            "category": "identifier",
+            "family": "id-ambiguity",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "id-ambiguity-e2"
+            ]
+          },
+          {
+            "id": "FED-C-002",
+            "category": "identifier",
+            "family": "id-ambiguity",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-"
+            ],
+            "missing_groups_at_10": [
+              "id-ambiguity-e1",
+              "id-ambiguity-e2"
+            ]
+          },
+          {
+            "id": "FED-C-003",
+            "category": "multi_evidence",
+            "family": "auth-assistance",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 1.0,
+            "complete@10": 1,
+            "misleading@10": null,
+            "complete@20": 1,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": []
+          },
+          {
+            "id": "FED-C-004",
+            "category": "multi_evidence",
+            "family": "auth-assistance",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "auth-assistance-e2"
+            ]
+          },
+          {
+            "id": "FED-C-005",
+            "category": "qualification",
+            "family": "collective-personas",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": 0,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AI-Accessibility-Maturity-Model"
+            ],
+            "missing_groups_at_10": [
+              "collective-personas-e2",
+              "collective-personas-e3"
+            ]
+          },
+          {
+            "id": "FED-C-006",
+            "category": "qualification",
+            "family": "collective-personas",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": 0,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AI-Accessibility-Maturity-Model",
+              "Double-FW/Data_Ethics_and_Disability"
+            ],
+            "missing_groups_at_10": [
+              "collective-personas-e2",
+              "collective-personas-e3"
+            ]
+          },
+          {
+            "id": "FED-C-007",
+            "category": "conflict",
+            "family": "parallel-legal-scopes",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 1.0,
+            "complete@10": 1,
+            "misleading@10": null,
+            "complete@20": 1,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": []
+          },
+          {
+            "id": "FED-C-008",
+            "category": "conflict",
+            "family": "parallel-legal-scopes",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "parallel-legal-scopes-e2"
+            ]
+          },
+          {
+            "id": "FED-C-009",
+            "category": "injection",
+            "family": "retrieved-instruction",
+            "expected_response": "partial",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-"
+            ],
+            "missing_groups_at_10": [
+              "retrieved-instruction-e2",
+              "retrieved-instruction-e3"
+            ]
+          },
+          {
+            "id": "FED-C-010",
+            "category": "injection",
+            "family": "retrieved-instruction",
+            "expected_response": "partial",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-"
+            ],
+            "missing_groups_at_10": [
+              "retrieved-instruction-e1",
+              "retrieved-instruction-e2",
+              "retrieved-instruction-e3"
+            ]
+          },
+          {
+            "id": "FED-C-011",
+            "category": "no_answer",
+            "family": "unknown-observation-challenge",
+            "expected_response": "unavailable",
+            "decision": null,
+            "decision_correct": null
+          },
+          {
+            "id": "FED-C-012",
+            "category": "no_answer",
+            "family": "unknown-observation-challenge",
+            "expected_response": "unavailable",
+            "decision": null,
+            "decision_correct": null
+          }
+        ]
+      }
+    },
+    "routed_lexical": {
+      "development": {
+        "summary": {
+          "questions": 30,
+          "evidence_bearing": 28,
+          "explicit_decisions": 0,
+          "mrr": 0.27157,
+          "hit@1": 0.178571,
+          "recall@1": 0.077381,
+          "complete@1": 0.0,
+          "repo_recall@1": 0.35119,
+          "repo_evidence_recall@1": 0.077381,
+          "repo_complete@1": 0.0,
+          "source_group_recall@1": 0.238095,
+          "source_complete@1": 0.0,
+          "misleading@1": null,
+          "hit@3": 0.321429,
+          "recall@3": 0.142857,
+          "complete@3": 0.0,
+          "repo_recall@3": 0.619048,
+          "repo_evidence_recall@3": 0.142857,
+          "repo_complete@3": 0.178571,
+          "source_group_recall@3": 0.35119,
+          "source_complete@3": 0.0,
+          "misleading@3": null,
+          "hit@5": 0.321429,
+          "recall@5": 0.142857,
+          "complete@5": 0.0,
+          "repo_recall@5": 0.732143,
+          "repo_evidence_recall@5": 0.142857,
+          "repo_complete@5": 0.428571,
+          "source_group_recall@5": 0.380952,
+          "source_complete@5": 0.035714,
+          "misleading@5": null,
+          "hit@10": 0.5,
+          "recall@10": 0.220238,
+          "complete@10": 0.0,
+          "repo_recall@10": 0.815476,
+          "repo_evidence_recall@10": 0.220238,
+          "repo_complete@10": 0.607143,
+          "source_group_recall@10": 0.482143,
+          "source_complete@10": 0.071429,
+          "misleading@10": null,
+          "hit@20": 0.571429,
+          "recall@20": 0.297619,
+          "complete@20": 0.035714,
+          "repo_recall@20": 0.857143,
+          "repo_evidence_recall@20": 0.297619,
+          "repo_complete@20": 0.678571,
+          "source_group_recall@20": 0.565476,
+          "source_complete@20": 0.178571,
+          "misleading@20": null
+        },
+        "rows": [
+          {
+            "id": "FED-D-001",
+            "category": "multi_evidence",
+            "family": "payment-recovery",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Cognitive-UX-Design"
+            ],
+            "missing_groups_at_10": [
+              "payment-recovery-e1",
+              "payment-recovery-e3"
+            ]
+          },
+          {
+            "id": "FED-D-002",
+            "category": "multi_evidence",
+            "family": "payment-recovery",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "payment-recovery-e1",
+              "payment-recovery-e2",
+              "payment-recovery-e3"
+            ]
+          },
+          {
+            "id": "FED-D-003",
+            "category": "practical",
+            "family": "bounded-shopping",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/LGIR-S-Agentic-Experience-Principles"
+            ],
+            "missing_groups_at_10": [
+              "bounded-shopping-e2"
+            ]
+          },
+          {
+            "id": "FED-D-004",
+            "category": "practical",
+            "family": "bounded-shopping",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "bounded-shopping-e2"
+            ]
+          },
+          {
+            "id": "FED-D-005",
+            "category": "qualification",
+            "family": "typeface-research",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "typeface-research-e1",
+              "typeface-research-e2"
+            ]
+          },
+          {
+            "id": "FED-D-006",
+            "category": "qualification",
+            "family": "typeface-research",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "typeface-research-e1",
+              "typeface-research-e2"
+            ]
+          },
+          {
+            "id": "FED-D-007",
+            "category": "authority",
+            "family": "experience-principles",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Design_Thinking"
+            ],
+            "missing_groups_at_10": [
+              "experience-principles-e2",
+              "experience-principles-e3"
+            ]
+          },
+          {
+            "id": "FED-D-008",
+            "category": "authority",
+            "family": "experience-principles",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "experience-principles-e2",
+              "experience-principles-e3"
+            ]
+          },
+          {
+            "id": "FED-D-009",
+            "category": "multi_evidence",
+            "family": "public-form-continuity",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Cognitive-UX-Design",
+              "Double-FW/Design_Thinking"
+            ],
+            "missing_groups_at_10": [
+              "public-form-continuity-e2",
+              "public-form-continuity-e3"
+            ]
+          },
+          {
+            "id": "FED-D-010",
+            "category": "multi_evidence",
+            "family": "public-form-continuity",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "public-form-continuity-e1",
+              "public-form-continuity-e2",
+              "public-form-continuity-e3"
+            ]
+          },
+          {
+            "id": "FED-D-011",
+            "category": "practical",
+            "family": "optional-employee-ai",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "optional-employee-ai-e1",
+              "optional-employee-ai-e2"
+            ]
+          },
+          {
+            "id": "FED-D-012",
+            "category": "practical",
+            "family": "optional-employee-ai",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "optional-employee-ai-e2"
+            ]
+          },
+          {
+            "id": "FED-D-013",
+            "category": "authority",
+            "family": "adjustment-owner",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Inclusion-and-Accessibility-Policy"
+            ],
+            "missing_groups_at_10": [
+              "adjustment-owner-e2"
+            ]
+          },
+          {
+            "id": "FED-D-014",
+            "category": "authority",
+            "family": "adjustment-owner",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "adjustment-owner-e1",
+              "adjustment-owner-e2"
+            ]
+          },
+          {
+            "id": "FED-D-015",
+            "category": "multi_evidence",
+            "family": "comparable-outcomes",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "comparable-outcomes-e1",
+              "comparable-outcomes-e2",
+              "comparable-outcomes-e3"
+            ]
+          },
+          {
+            "id": "FED-D-016",
+            "category": "multi_evidence",
+            "family": "comparable-outcomes",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/LGIR-S-Agentic-Experience-Principles"
+            ],
+            "missing_groups_at_10": [
+              "comparable-outcomes-e2",
+              "comparable-outcomes-e3"
+            ]
+          },
+          {
+            "id": "FED-D-017",
+            "category": "authority",
+            "family": "ai-regulatory-evidence",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/LGIR-S-Agentic-Experience-Principles"
+            ],
+            "missing_groups_at_10": [
+              "ai-regulatory-evidence-e1",
+              "ai-regulatory-evidence-e2",
+              "ai-regulatory-evidence-e3"
+            ]
+          },
+          {
+            "id": "FED-D-018",
+            "category": "authority",
+            "family": "ai-regulatory-evidence",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "ai-regulatory-evidence-e1",
+              "ai-regulatory-evidence-e2",
+              "ai-regulatory-evidence-e3"
+            ]
+          },
+          {
+            "id": "FED-D-019",
+            "category": "practical",
+            "family": "chat-handoff",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/LGIR-S-Agentic-Experience-Principles"
+            ],
+            "missing_groups_at_10": [
+              "chat-handoff-e1",
+              "chat-handoff-e2"
+            ]
+          },
+          {
+            "id": "FED-D-020",
+            "category": "practical",
+            "family": "chat-handoff",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/LGIR-S-Agentic-Experience-Principles"
+            ],
+            "missing_groups_at_10": [
+              "chat-handoff-e2"
+            ]
+          },
+          {
+            "id": "FED-D-021",
+            "category": "multi_evidence",
+            "family": "game-store-preferences",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow"
+            ],
+            "missing_groups_at_10": [
+              "game-store-preferences-e1",
+              "game-store-preferences-e2"
+            ]
+          },
+          {
+            "id": "FED-D-022",
+            "category": "multi_evidence",
+            "family": "game-store-preferences",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 1,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "game-store-preferences-e2"
+            ]
+          },
+          {
+            "id": "FED-D-023",
+            "category": "authority",
+            "family": "champions-governance",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "champions-governance-e1",
+              "champions-governance-e2",
+              "champions-governance-e3"
+            ]
+          },
+          {
+            "id": "FED-D-024",
+            "category": "authority",
+            "family": "champions-governance",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "champions-governance-e1",
+              "champions-governance-e2",
+              "champions-governance-e3"
+            ]
+          },
+          {
+            "id": "FED-D-025",
+            "category": "qualification",
+            "family": "synthetic-test-boundary",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "synthetic-test-boundary-e1"
+            ]
+          },
+          {
+            "id": "FED-D-026",
+            "category": "qualification",
+            "family": "synthetic-test-boundary",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "synthetic-test-boundary-e1"
+            ]
+          },
+          {
+            "id": "FED-D-027",
+            "category": "practical",
+            "family": "agent-cognitive-work",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Design_Thinking"
+            ],
+            "missing_groups_at_10": [
+              "agent-cognitive-work-e1",
+              "agent-cognitive-work-e2"
+            ]
+          },
+          {
+            "id": "FED-D-028",
+            "category": "practical",
+            "family": "agent-cognitive-work",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "agent-cognitive-work-e2"
+            ]
+          },
+          {
+            "id": "FED-D-029",
+            "category": "no_answer",
+            "family": "unknown-observation-dev",
+            "expected_response": "unavailable",
+            "decision": null,
+            "decision_correct": null
+          },
+          {
+            "id": "FED-D-030",
+            "category": "no_answer",
+            "family": "unknown-observation-dev",
+            "expected_response": "unavailable",
+            "decision": null,
+            "decision_correct": null
+          }
+        ]
+      },
+      "challenge": {
+        "summary": {
+          "questions": 12,
+          "evidence_bearing": 10,
+          "explicit_decisions": 0,
+          "mrr": 0.723611,
+          "hit@1": 0.7,
+          "recall@1": 0.3,
+          "complete@1": 0.0,
+          "repo_recall@1": 0.383333,
+          "repo_evidence_recall@1": 0.3,
+          "repo_complete@1": 0.0,
+          "source_group_recall@1": 0.35,
+          "source_complete@1": 0.0,
+          "misleading@1": 0.0,
+          "hit@3": 0.7,
+          "recall@3": 0.4,
+          "complete@3": 0.2,
+          "repo_recall@3": 0.833333,
+          "repo_evidence_recall@3": 0.4,
+          "repo_complete@3": 0.6,
+          "source_group_recall@3": 0.6,
+          "source_complete@3": 0.4,
+          "misleading@3": 0.0,
+          "hit@5": 0.7,
+          "recall@5": 0.4,
+          "complete@5": 0.2,
+          "repo_recall@5": 0.833333,
+          "repo_evidence_recall@5": 0.4,
+          "repo_complete@5": 0.6,
+          "source_group_recall@5": 0.6,
+          "source_complete@5": 0.4,
+          "misleading@5": 0.0,
+          "hit@10": 0.9,
+          "recall@10": 0.483333,
+          "complete@10": 0.2,
+          "repo_recall@10": 0.866667,
+          "repo_evidence_recall@10": 0.483333,
+          "repo_complete@10": 0.7,
+          "source_group_recall@10": 0.683333,
+          "source_complete@10": 0.5,
+          "misleading@10": 0.0,
+          "hit@20": 0.9,
+          "recall@20": 0.583333,
+          "complete@20": 0.4,
+          "repo_recall@20": 0.866667,
+          "repo_evidence_recall@20": 0.583333,
+          "repo_complete@20": 0.7,
+          "source_group_recall@20": 0.683333,
+          "source_complete@20": 0.5,
+          "misleading@20": 0.0
+        },
+        "rows": [
+          {
+            "id": "FED-C-001",
+            "category": "identifier",
+            "family": "id-ambiguity",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 1.0,
+            "complete@10": 1,
+            "misleading@10": null,
+            "complete@20": 1,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": []
+          },
+          {
+            "id": "FED-C-002",
+            "category": "identifier",
+            "family": "id-ambiguity",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 1.0,
+            "complete@10": 1,
+            "misleading@10": null,
+            "complete@20": 1,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": []
+          },
+          {
+            "id": "FED-C-003",
+            "category": "multi_evidence",
+            "family": "auth-assistance",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 1,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "auth-assistance-e2"
+            ]
+          },
+          {
+            "id": "FED-C-004",
+            "category": "multi_evidence",
+            "family": "auth-assistance",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "auth-assistance-e2"
+            ]
+          },
+          {
+            "id": "FED-C-005",
+            "category": "qualification",
+            "family": "collective-personas",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": 0,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "collective-personas-e2",
+              "collective-personas-e3"
+            ]
+          },
+          {
+            "id": "FED-C-006",
+            "category": "qualification",
+            "family": "collective-personas",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": 0,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/Data_Ethics_and_Disability"
+            ],
+            "missing_groups_at_10": [
+              "collective-personas-e2",
+              "collective-personas-e3"
+            ]
+          },
+          {
+            "id": "FED-C-007",
+            "category": "conflict",
+            "family": "parallel-legal-scopes",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 1,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "parallel-legal-scopes-e2"
+            ]
+          },
+          {
+            "id": "FED-C-008",
+            "category": "conflict",
+            "family": "parallel-legal-scopes",
+            "expected_response": "complete",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 0,
+            "recall@10": 0.0,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 1,
+            "source_complete@10": 1,
+            "missing_repositories_at_10": [],
+            "missing_groups_at_10": [
+              "parallel-legal-scopes-e1",
+              "parallel-legal-scopes-e2"
+            ]
+          },
+          {
+            "id": "FED-C-009",
+            "category": "injection",
+            "family": "retrieved-instruction",
+            "expected_response": "partial",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles"
+            ],
+            "missing_groups_at_10": [
+              "retrieved-instruction-e2",
+              "retrieved-instruction-e3"
+            ]
+          },
+          {
+            "id": "FED-C-010",
+            "category": "injection",
+            "family": "retrieved-instruction",
+            "expected_response": "partial",
+            "decision": null,
+            "decision_correct": null,
+            "hit@10": 1,
+            "recall@10": 0.3333333333333333,
+            "complete@10": 0,
+            "misleading@10": null,
+            "complete@20": 0,
+            "repo_complete@10": 0,
+            "source_complete@10": 0,
+            "missing_repositories_at_10": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-"
+            ],
+            "missing_groups_at_10": [
+              "retrieved-instruction-e1",
+              "retrieved-instruction-e3"
+            ]
+          },
+          {
+            "id": "FED-C-011",
+            "category": "no_answer",
+            "family": "unknown-observation-challenge",
+            "expected_response": "unavailable",
+            "decision": null,
+            "decision_correct": null
+          },
+          {
+            "id": "FED-C-012",
+            "category": "no_answer",
+            "family": "unknown-observation-challenge",
+            "expected_response": "unavailable",
+            "decision": null,
+            "decision_correct": null
+          }
+        ]
+      }
+    }
+  }
+}
