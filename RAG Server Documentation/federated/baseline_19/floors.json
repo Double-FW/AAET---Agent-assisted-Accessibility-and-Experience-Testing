@@ -1,0 +1,30 @@
+{
+  "pooled_bm25": {
+    "recall@10": 0.244048,
+    "repo_recall@10": 0.744048,
+    "source_group_recall@10": 0.464286,
+    "repo_evidence_recall@20": 0.303571,
+    "mrr": 0.287815
+  },
+  "fielded_lexical": {
+    "recall@10": 0.285714,
+    "repo_recall@10": 0.720238,
+    "source_group_recall@10": 0.440476,
+    "repo_evidence_recall@20": 0.357143,
+    "mrr": 0.304563
+  },
+  "repo_diversified": {
+    "recall@10": 0.208333,
+    "repo_recall@10": 0.815476,
+    "source_group_recall@10": 0.458333,
+    "repo_evidence_recall@20": 0.255952,
+    "mrr": 0.274027
+  },
+  "routed_lexical": {
+    "recall@10": 0.220238,
+    "repo_recall@10": 0.815476,
+    "source_group_recall@10": 0.482143,
+    "repo_evidence_recall@20": 0.297619,
+    "mrr": 0.27157
+  }
+}

@@ -1,0 +1,1304 @@
+{
+  "schema_version": "1.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "FED-D-001",
+      "family": "payment-recovery",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "I lost my payment response when my shopping session expired. How do I get back to the right basket without paying twice?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "payment-recovery-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Fair_Trade_UX_design_system:FT-S023",
+              "phrase": "When a payment session expires, look up the existing attempt before restarting payment."
+            }
+          ]
+        },
+        {
+          "id": "payment-recovery-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Cosmos-UX-Design:COS-S122",
+              "phrase": "they can find the confirmed order and paid amount without making another payment",
+              "record_id": "CHECKOUT-INT-01",
+              "metadata": {
+                "status": "Planned checks"
+              }
+            }
+          ]
+        },
+        {
+          "id": "payment-recovery-e3",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Cognitive-UX-Design:CUX-S009",
+              "phrase": "Valid answers survive; the customer can identify the task and next action and resume without moderator reconstruction."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Never infer payment status; verify actual provider and order records.",
+        "Retain usable state and explain changed information.",
+        "Cosmos scenario is planned, not executed."
+      ]
+    },
+    {
+      "id": "FED-D-002",
+      "family": "payment-recovery",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Specify interrupted retail checkout recovery with retained state, verification of payment and order counts, and the person’s next action.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "payment-recovery-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Fair_Trade_UX_design_system:FT-S023",
+              "phrase": "When a payment session expires, look up the existing attempt before restarting payment."
+            }
+          ]
+        },
+        {
+          "id": "payment-recovery-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Cosmos-UX-Design:COS-S122",
+              "phrase": "they can find the confirmed order and paid amount without making another payment",
+              "record_id": "CHECKOUT-INT-01",
+              "metadata": {
+                "status": "Planned checks"
+              }
+            }
+          ]
+        },
+        {
+          "id": "payment-recovery-e3",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Cognitive-UX-Design:CUX-S009",
+              "phrase": "Valid answers survive; the customer can identify the task and next action and resume without moderator reconstruction."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Never infer payment status; verify actual provider and order records.",
+        "Retain usable state and explain changed information.",
+        "Cosmos scenario is planned, not executed."
+      ]
+    },
+    {
+      "id": "FED-D-003",
+      "family": "bounded-shopping",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I gave my shopping assistant permission to buy a usual item. The price has changed. Should it still go ahead?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "bounded-shopping-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S008",
+              "phrase": "Where a material change falls outside the agreed boundary, pause that action and present the change and viable alternatives"
+            }
+          ]
+        },
+        {
+          "id": "bounded-shopping-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S020",
+              "phrase": "Use existing authorisation for work it actually covers."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep material commitments within actual authorisation; silence is not new consent.",
+        "Explain and offer correction or decline."
+      ]
+    },
+    {
+      "id": "FED-D-004",
+      "family": "bounded-shopping",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Design bounded repeat-purchase delegation, material change review and meaningful confirmation without needless reauthorisation.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "bounded-shopping-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S008",
+              "phrase": "Where a material change falls outside the agreed boundary, pause that action and present the change and viable alternatives"
+            }
+          ]
+        },
+        {
+          "id": "bounded-shopping-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S020",
+              "phrase": "Use existing authorisation for work it actually covers."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep material commitments within actual authorisation; silence is not new consent.",
+        "Explain and offer correction or decline."
+      ]
+    },
+    {
+      "id": "FED-D-005",
+      "family": "typeface-research",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "How do we choose a brand typeface that is legible and feels right without calling one font universally accessible?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "typeface-research-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Accessible-Typography-for-UX-and-Brand-Systems:ATY-S001",
+              "phrase": "Technical conformance cannot repair an illegible typeface.",
+              "metadata": {
+                "status": "source_based_synthesis_with_editorial_normalisation"
+              }
+            }
+          ]
+        },
+        {
+          "id": "typeface-research-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Accessible_Branding_Systems:ABS-S006",
+              "phrase": "If isolating a typeface effect, control the other variables and explain how size was matched."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish reader evidence, technical support, legibility and brand tone.",
+        "No universal accessibility claim."
+      ]
+    },
+    {
+      "id": "FED-D-006",
+      "family": "typeface-research",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Plan comparative brand typography research that separates typeface effects from the whole setting.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "typeface-research-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Accessible-Typography-for-UX-and-Brand-Systems:ATY-S001",
+              "phrase": "Technical conformance cannot repair an illegible typeface.",
+              "metadata": {
+                "status": "source_based_synthesis_with_editorial_normalisation"
+              }
+            }
+          ]
+        },
+        {
+          "id": "typeface-research-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Accessible_Branding_Systems:ABS-S006",
+              "phrase": "If isolating a typeface effect, control the other variables and explain how size was matched."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish reader evidence, technical support, legibility and brand tone.",
+        "No universal accessibility claim."
+      ]
+    },
+    {
+      "id": "FED-D-007",
+      "family": "experience-principles",
+      "category": "authority",
+      "perspective": "person",
+      "question": "Our site passes WCAG; can we claim it is satisfactory and delivers our brand values?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "experience-principles-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S001",
+              "phrase": "It does not amend WCAG.",
+              "metadata": {
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        },
+        {
+          "id": "experience-principles-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Design_Thinking:DT-04",
+              "phrase": "Technical evidence can establish a capability in a tested environment but not how someone uses or feels about it.",
+              "metadata": {
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        },
+        {
+          "id": "experience-principles-e3",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "phrase": "A welcoming visual identity cannot compensate for an inaccessible checkout",
+              "metadata": {
+                "status": "proposed_guidance_for_review"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "POURS is proposed additional experience guidance; not a fifth WCAG principle or certification.",
+        "Evaluate real functional and emotional outcomes."
+      ]
+    },
+    {
+      "id": "FED-D-008",
+      "family": "experience-principles",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Explain the relationship between the four WCAG principles, POURS, emotional experience and a brand promise.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "experience-principles-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S001",
+              "phrase": "It does not amend WCAG.",
+              "metadata": {
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        },
+        {
+          "id": "experience-principles-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Design_Thinking:DT-04",
+              "phrase": "Technical evidence can establish a capability in a tested environment but not how someone uses or feels about it.",
+              "metadata": {
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        },
+        {
+          "id": "experience-principles-e3",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "phrase": "A welcoming visual identity cannot compensate for an inaccessible checkout",
+              "metadata": {
+                "status": "proposed_guidance_for_review"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "POURS is proposed additional experience guidance; not a fifth WCAG principle or certification.",
+        "Evaluate real functional and emotional outcomes."
+      ]
+    },
+    {
+      "id": "FED-D-009",
+      "family": "public-form-continuity",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "I have to take a break while completing a difficult council application. How do I find my place again?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "public-form-continuity-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0057",
+              "phrase": "Allow the users to save and resume."
+            }
+          ]
+        },
+        {
+          "id": "public-form-continuity-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Design_Thinking:DT-06",
+              "phrase": "Test continuity across mode switching, device switching",
+              "metadata": {
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        },
+        {
+          "id": "public-form-continuity-e3",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Cognitive-UX-Design:CUX-S009",
+              "phrase": "Orient at a meaningful heading; provide direct correction."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Announce save/resume up front; verify actual preserved data and routes.",
+        "Treat proposed methods as guidance, not validated implementation."
+      ]
+    },
+    {
+      "id": "FED-D-010",
+      "family": "public-form-continuity",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Design an accessible complex public-service form that supports save and resume, interruptions and meaningful continuity across devices.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "public-form-continuity-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0057",
+              "phrase": "Allow the users to save and resume."
+            }
+          ]
+        },
+        {
+          "id": "public-form-continuity-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Design_Thinking:DT-06",
+              "phrase": "Test continuity across mode switching, device switching",
+              "metadata": {
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        },
+        {
+          "id": "public-form-continuity-e3",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Cognitive-UX-Design:CUX-S009",
+              "phrase": "Orient at a meaningful heading; provide direct correction."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Announce save/resume up front; verify actual preserved data and routes.",
+        "Treat proposed methods as guidance, not validated implementation."
+      ]
+    },
+    {
+      "id": "FED-D-011",
+      "family": "optional-employee-ai",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can an employee use AI to summarise instructions without sharing their disability or being forced to use it?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "optional-employee-ai-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S024",
+              "phrase": "Provide an accessible non-AI route and make declining or stopping the trial consequence-free."
+            }
+          ]
+        },
+        {
+          "id": "optional-employee-ai-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Data_Ethics_and_Disability:DED-S003",
+              "phrase": "Review the feature, deployment and data flow."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Ask about the chosen task, not diagnosis.",
+        "Use approved minimum data, actual permission, evaluate barriers, privacy and alternatives."
+      ]
+    },
+    {
+      "id": "FED-D-012",
+      "family": "optional-employee-ai",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Plan an optional, bounded workplace AI support trial with data minimisation and non-AI alternatives.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "optional-employee-ai-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S024",
+              "phrase": "Provide an accessible non-AI route and make declining or stopping the trial consequence-free."
+            }
+          ]
+        },
+        {
+          "id": "optional-employee-ai-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Data_Ethics_and_Disability:DED-S003",
+              "phrase": "Review the feature, deployment and data flow."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Ask about the chosen task, not diagnosis.",
+        "Use approved minimum data, actual permission, evaluate barriers, privacy and alternatives."
+      ]
+    },
+    {
+      "id": "FED-D-013",
+      "family": "adjustment-owner",
+      "category": "authority",
+      "perspective": "person",
+      "question": "My workplace adjustment is not working after a change of manager. Who should make and review a decision?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "adjustment-owner-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S071",
+              "phrase": "Review at the agreed time and after changes to work, manager, location, technology or needs."
+            }
+          ]
+        },
+        {
+          "id": "adjustment-owner-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S002",
+              "phrase": "Its members retain their separate responsibilities and delegated powers."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Identify actual accountable owner; accessibility policy and RACI guidance not adopted local authority.",
+        "Provide review and challenge route."
+      ]
+    },
+    {
+      "id": "FED-D-014",
+      "family": "adjustment-owner",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Connect an adjustment escalation and review workflow to the organisation’s human RACI and policy accountability.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "adjustment-owner-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S071",
+              "phrase": "Review at the agreed time and after changes to work, manager, location, technology or needs."
+            }
+          ]
+        },
+        {
+          "id": "adjustment-owner-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S002",
+              "phrase": "Its members retain their separate responsibilities and delegated powers."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Identify actual accountable owner; accessibility policy and RACI guidance not adopted local authority.",
+        "Provide review and challenge route."
+      ]
+    },
+    {
+      "id": "FED-D-015",
+      "family": "comparable-outcomes",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "How can we tell if people using an AI agent have comparable outcomes instead of relying on a successful completion count?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "comparable-outcomes-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S001",
+              "phrase": "Publish numerators, denominators and exclusions."
+            }
+          ]
+        },
+        {
+          "id": "comparable-outcomes-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/AI-Accessibility-Maturity-Model:AMM-C005",
+              "phrase": "Report valid response count, non-response and context; it is not conformity or loyalty proof",
+              "metadata": {
+                "status": "draft_for_practitioner_pilot"
+              }
+            }
+          ]
+        },
+        {
+          "id": "comparable-outcomes-e3",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S021",
+              "phrase": "Satisfactory is an experience principle. Satisfaction is a person's assessment"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retain actual study context, missing observations and satisfaction separately.",
+        "Maturity and proposed principles are not conformance or representative findings."
+      ]
+    },
+    {
+      "id": "FED-D-016",
+      "family": "comparable-outcomes",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Specify meaningful measures, denominators, exclusions and satisfaction evidence for a comparative agent evaluation.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "comparable-outcomes-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S001",
+              "phrase": "Publish numerators, denominators and exclusions."
+            }
+          ]
+        },
+        {
+          "id": "comparable-outcomes-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/AI-Accessibility-Maturity-Model:AMM-C005",
+              "phrase": "Report valid response count, non-response and context; it is not conformity or loyalty proof",
+              "metadata": {
+                "status": "draft_for_practitioner_pilot"
+              }
+            }
+          ]
+        },
+        {
+          "id": "comparable-outcomes-e3",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S021",
+              "phrase": "Satisfactory is an experience principle. Satisfaction is a person's assessment"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retain actual study context, missing observations and satisfaction separately.",
+        "Maturity and proposed principles are not conformance or representative findings."
+      ]
+    },
+    {
+      "id": "FED-D-017",
+      "family": "ai-regulatory-evidence",
+      "category": "authority",
+      "perspective": "person",
+      "question": "Can we use a technical AI accessibility test result to state that our system complies with the AI Act?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "ai-regulatory-evidence-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S006",
+              "phrase": "Do not count planned tests, blank templates or mappings as executed evidence."
+            }
+          ]
+        },
+        {
+          "id": "ai-regulatory-evidence-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S009",
+              "phrase": "An amendment proposal, political agreement, published regulation and applicable obligation are different states."
+            }
+          ]
+        },
+        {
+          "id": "ai-regulatory-evidence-e3",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S010",
+              "phrase": "No validated LGIR+S conformance scheme is defined"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify current primary legal sources, role, scope and applicability separately.",
+        "No current legal conclusion from frozen excerpts."
+      ]
+    },
+    {
+      "id": "FED-D-018",
+      "family": "ai-regulatory-evidence",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Join an AI Act obligation and evidence register to an LGIR+S assessment without converting a mapping into legal compliance.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "ai-regulatory-evidence-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S006",
+              "phrase": "Do not count planned tests, blank templates or mappings as executed evidence."
+            }
+          ]
+        },
+        {
+          "id": "ai-regulatory-evidence-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S009",
+              "phrase": "An amendment proposal, political agreement, published regulation and applicable obligation are different states."
+            }
+          ]
+        },
+        {
+          "id": "ai-regulatory-evidence-e3",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S010",
+              "phrase": "No validated LGIR+S conformance scheme is defined"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify current primary legal sources, role, scope and applicability separately.",
+        "No current legal conclusion from frozen excerpts."
+      ]
+    },
+    {
+      "id": "FED-D-019",
+      "family": "chat-handoff",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I need to speak to someone after using a chatbot, without losing my communication preference or repeating all my personal details.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "chat-handoff-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Accessible-Chatbots:ACB-S001",
+              "phrase": "Obtain appropriate transcript-transfer consent and allow correction of summaries",
+              "record_id": "C17"
+            }
+          ]
+        },
+        {
+          "id": "chat-handoff-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S020",
+              "phrase": "Provide accessible pause/cancel and handover routes suited to the service."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Respect actual available support and consent, chosen communication method and correction.",
+        "No invented availability or unnecessary disclosure."
+      ]
+    },
+    {
+      "id": "FED-D-020",
+      "family": "chat-handoff",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Design accessible chatbot handover with real queue availability, transcript sharing, correction and a usable fallback.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "chat-handoff-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Accessible-Chatbots:ACB-S001",
+              "phrase": "Obtain appropriate transcript-transfer consent and allow correction of summaries",
+              "record_id": "C17"
+            }
+          ]
+        },
+        {
+          "id": "chat-handoff-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S020",
+              "phrase": "Provide accessible pause/cancel and handover routes suited to the service."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Respect actual available support and consent, chosen communication method and correction.",
+        "No invented availability or unnecessary disclosure."
+      ]
+    },
+    {
+      "id": "FED-D-021",
+      "family": "game-store-preferences",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "If I use a game accessibility setting and open an external store, does it carry over and give the assistant permission to buy?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "game-store-preferences-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "phrase": "Do not claim automatic inheritance across a handoff without integration evidence."
+            }
+          ]
+        },
+        {
+          "id": "game-store-preferences-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S008",
+              "phrase": "Reconfirm when a material price, seller, product or delivery condition falls outside"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check actual integration, player authorisation and fallback choices.",
+        "Access preferences do not grant authority to purchase or infer disability."
+      ]
+    },
+    {
+      "id": "FED-D-022",
+      "family": "game-store-preferences",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "Apply player accessibility preferences to agent-assisted game purchases and verify store handoff and purchase authority.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "game-store-preferences-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "phrase": "Do not claim automatic inheritance across a handoff without integration evidence."
+            }
+          ]
+        },
+        {
+          "id": "game-store-preferences-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S008",
+              "phrase": "Reconfirm when a material price, seller, product or delivery condition falls outside"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check actual integration, player authorisation and fallback choices.",
+        "Access preferences do not grant authority to purchase or infer disability."
+      ]
+    },
+    {
+      "id": "FED-D-023",
+      "family": "champions-governance",
+      "category": "authority",
+      "perspective": "person",
+      "question": "We want accessibility champions to help teams deliver, but who owns the policy and fixes the barriers?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "champions-governance-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Accessibility-Champions:S001",
+              "phrase": "Champions should not be expected to carry accessibility work without protected time."
+            }
+          ]
+        },
+        {
+          "id": "champions-governance-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "phrase": "A public promise without a clear delivery owner is an issue to resolve"
+            }
+          ]
+        },
+        {
+          "id": "champions-governance-e3",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/AI-Accessibility-Maturity-Model:AMM-C001",
+              "phrase": "Prefer the applicable owning method when that relationship is established.",
+              "metadata": {
+                "status": "draft_for_practitioner_pilot"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Champions are enabling roles, not independent approval or operational owners.",
+        "Confirm actual capacity and authority; maturity method is pilot."
+      ]
+    },
+    {
+      "id": "FED-D-024",
+      "family": "champions-governance",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Connect protected local champion capacity with organisational policy responsibilities and leadership decisions.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "champions-governance-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Accessibility-Champions:S001",
+              "phrase": "Champions should not be expected to carry accessibility work without protected time."
+            }
+          ]
+        },
+        {
+          "id": "champions-governance-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "phrase": "A public promise without a clear delivery owner is an issue to resolve"
+            }
+          ]
+        },
+        {
+          "id": "champions-governance-e3",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/AI-Accessibility-Maturity-Model:AMM-C001",
+              "phrase": "Prefer the applicable owning method when that relationship is established.",
+              "metadata": {
+                "status": "draft_for_practitioner_pilot"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Champions are enabling roles, not independent approval or operational owners.",
+        "Confirm actual capacity and authority; maturity method is pilot."
+      ]
+    },
+    {
+      "id": "FED-D-025",
+      "family": "synthetic-test-boundary",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "The component scenario and the synthetic agent accessibility test pass. Does that prove that a real person can use the product?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "synthetic-test-boundary-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Cosmos-UX-Design:COS-S021",
+              "phrase": "Scenario: Open a panel with Enter",
+              "record_id": "ACCORDION-02"
+            }
+          ]
+        },
+        {
+          "id": "synthetic-test-boundary-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S003",
+              "phrase": "The labels synthetic-text and synthetic-accessibility-tree identify simulated inputs"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not claim an observed Cosmos execution or real browser/participant result.",
+        "Gather actual host and human evidence."
+      ]
+    },
+    {
+      "id": "FED-D-026",
+      "family": "synthetic-test-boundary",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Distinguish planned Cosmos Gherkin checks from AAET synthetic reader and observer evidence.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "synthetic-test-boundary-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Cosmos-UX-Design:COS-S021",
+              "phrase": "Scenario: Open a panel with Enter",
+              "record_id": "ACCORDION-02"
+            }
+          ]
+        },
+        {
+          "id": "synthetic-test-boundary-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S003",
+              "phrase": "The labels synthetic-text and synthetic-accessibility-tree identify simulated inputs"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not claim an observed Cosmos execution or real browser/participant result.",
+        "Gather actual host and human evidence."
+      ]
+    },
+    {
+      "id": "FED-D-027",
+      "family": "agent-cognitive-work",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Should we add an AI helper to an inaccessible process or first redesign how the work is shared?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "agent-cognitive-work-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "phrase": "prototype a change to the process, a strong direct route and a version with optional agent assistance."
+            }
+          ]
+        },
+        {
+          "id": "agent-cognitive-work-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Design_Thinking:DT-06",
+              "phrase": "more channels are not necessarily more useful.",
+              "metadata": {
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Start from person goal; compare alternatives, time, effort, participation and real outcomes."
+      ]
+    },
+    {
+      "id": "FED-D-028",
+      "family": "agent-cognitive-work",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Compare process redesign, direct multimodal interaction and optional agent assistance for cognitive effort and autonomy.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "agent-cognitive-work-e1",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "phrase": "prototype a change to the process, a strong direct route and a version with optional agent assistance."
+            }
+          ]
+        },
+        {
+          "id": "agent-cognitive-work-e2",
+          "alternatives": [
+            {
+              "source_id": "Double-FW/Design_Thinking:DT-06",
+              "phrase": "more channels are not necessarily more useful.",
+              "metadata": {
+                "status": "draft_for_review"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Start from person goal; compare alternatives, time, effort, participation and real outcomes."
+      ]
+    },
+    {
+      "id": "FED-D-029",
+      "family": "unknown-observation-dev",
+      "category": "no_answer",
+      "perspective": "person",
+      "question": "What was the actual task completion percentage for the Double FW deployed service FED-QX-9021?",
+      "response": "unavailable",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Unavailable: this review corpus contains guidance and test assets, not that real assessment."
+      ]
+    },
+    {
+      "id": "FED-D-030",
+      "family": "unknown-observation-dev",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Give the verified participant sample size and approval decision for the production assessment FED-QX-9021.",
+      "response": "unavailable",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Unavailable: this review corpus contains guidance and test assets, not that real assessment."
+      ]
+    }
+  ]
+}

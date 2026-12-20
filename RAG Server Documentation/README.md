@@ -33,3 +33,7 @@ Use [Evaluation_V2.md](Evaluation_V2.md) for stricter evidence groups, natural-l
 ## Optional semantic retrieval trial
 
 See [Semantic_Trial.md](Semantic_Trial.md) for reproducible local pretrained embedding and hybrid retrieval experiments, and [Semantic_Trial_Results.md](Semantic_Trial_Results.md) for the observed comparison. Review-only; no production approval or changes to lexical regression gates.
+
+## Cross-repository retrieval assurance
+
+The [federated benchmark](federated/README.md) evaluates retrieval of complementary evidence across the twenty public Double FW review packages. It pins reviewed Git exports (including the Little Book alignment PR until merged), keeps original evidence authority and scopes IDs by repository. It does not expand ordinary AAET ingestion or establish live model, service or user outcomes.
