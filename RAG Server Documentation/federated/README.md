@@ -48,3 +48,17 @@ For lock refresh: review repository visibility and selected-source changes, run 
 ## Previous generation
 
 The original 19-repository lock, questions, profiles, floors and observed results remain in [baseline_19](baseline_19/README.md). All 42 original questions are unchanged; the 20-repository run includes three new paired Little Book cross-domain families. To reproduce the original regression baseline, run from this directory: python federated.py --generation-dir baseline_19 --repos /path/to/clones --check-floor. The [comparison](comparison_19_to_20.json) isolates the unchanged questions, because comparing changed denominators as if they were the same evaluation is misleading. New floors describe a new generation, not relaxed approval standards.
+
+## Document-level retrieval trial
+
+The separate [document retrieval trial](Document_Trial.md) compares document-first
+selection and a balanced document/global passage interleave on the **unchanged**
+20-repository lock and 48-question evaluation. It does not change any baseline
+engine, floor, source, or expected group. Run it after the ordinary benchmark:
+
+    python document_trial.py --repos /path/to/public-repository-clones --check-recorded --json /tmp/document-trial.json
+
+The trial records both document-shortlist accuracy and passage retrieval accuracy.
+A correct document alone does not satisfy an evidence group. The compact observed
+results are versioned in `document_trial_results.json`; full scoped ranking and
+diagnostic traces are emitted by the runner.
