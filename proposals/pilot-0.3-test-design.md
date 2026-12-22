@@ -94,7 +94,7 @@ All candidates are organised under **LGIR+S**, not POUR. These are proposed rule
 
 ## 6. Recommended implementation priorities
 
-The proposed additions comprise **56 candidate rules**. Some overlap with existing tests and should be treated as extensions or variants rather than separate implementations.
+The proposed additions comprise **51 candidate rules**. Some overlap with existing tests and should be treated as extensions or variants rather than separate implementations.
 
 | Priority | ID | Test rule | Principal value |
 |---|---|---|---|
