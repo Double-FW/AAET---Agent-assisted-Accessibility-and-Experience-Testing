@@ -9,6 +9,7 @@ from pilot02_cases import CASES
 
 ROOT = Path(__file__).resolve().parent
 REGISTRY = ROOT / "catalogue/test_registry.json"
+PROFILES = ROOT / "catalogue/selection_profiles.json"
 REPOSITORY = "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-"
 
 def source(path, source_id, ident, *, line=None):
@@ -31,6 +32,41 @@ def design_rows():
     if not result or len({r[0] for r in result}) != len(result):
         raise ValueError("Missing or duplicate proposal identifiers")
     return result
+
+
+def proposal_priorities():
+    """Read the author's ranked implementation table, not inferred priorities."""
+    text = (ROOT / "proposals/pilot-0.3-test-design.md").read_text(encoding="utf-8")
+    table = text.split("## 6.", 1)[1].split("## 7.", 1)[0]
+    ranks = [(ident, int(rank)) for rank, ident in
+             re.findall(r"^\| (\d+) \| ([A-Z]+\d+) \|", table, re.M)]
+    if len(dict(ranks)) != len(ranks) or [r for _, r in ranks] != list(range(1, len(ranks)+1)):
+        raise ValueError("Duplicate or noncontiguous proposal priorities")
+    if not set(dict(ranks)) <= {row[0] for row in design_rows()}:
+        raise ValueError("Priority refers to unknown proposal")
+    return dict(ranks)
+
+
+def apply_profiles(rows):
+    data = json.loads(PROFILES.read_text(encoding="utf-8"))
+    records = data["records"]
+    fields = data["record_fields"]
+    if fields != ["tasks", "risks", "needs"] or set(records) != {row["id"] for row in rows}:
+        raise ValueError("Selection profiles must cover the full registry exactly once")
+    priorities = proposal_priorities()
+    for row in rows:
+        values = records[row["id"]]
+        if len(values) != len(fields):
+            raise ValueError("Invalid profile " + row["id"])
+        for field, tags in zip(fields, values, strict=True):
+            if (not isinstance(tags, list) or len(tags) != len(set(tags)) or
+                not set(tags) <= set(data[field]) or (field != "needs" and not tags)):
+                raise ValueError("Invalid tags for " + row["id"] + ": " + field)
+        row["selection"] = dict(zip(fields, values, strict=True))
+        row["method"] = {"0.1": "prescribed_route", "0.2": "synthetic_trace", "0.3": "proposal"}[row["suite"]]
+        if row["suite"] == "0.3":
+            row["proposal_priority"] = priorities.get(row["id"])
+    return {field: data[field] for field in fields}
 
 def build():
     contract = json.loads((ROOT / "contract.json").read_text(encoding="utf-8"))
@@ -77,9 +113,13 @@ def build():
                          scope="candidate requirement; no executable test",
                          limits="Editorial reconciliation only; relationship is not test coverage or approval.",
                          relationship=relation, related_test_ids=related, rationale=rationale))
-    return {"schema_version": "1.0.0", "repository": REPOSITORY,
+    vocabulary = apply_profiles(rows)
+    return {"schema_version": "1.1.0", "repository": REPOSITORY,
             "authority": "generated discovery index; resolve and cite canonical sources",
             "review_only": True, "default_retrieval": False, "records": rows,
+            "selection_authority": "Editorial discovery tags; not verified coverage, mapping or approval.",
+            "selection_profile_sha256": hashlib.sha256(PROFILES.read_bytes()).hexdigest(),
+            "selection_vocabulary": vocabulary,
             "counts": {suite: sum(row["suite"] == suite for row in rows) for suite in ("0.1", "0.2", "0.3")}}
 
 def serialise():

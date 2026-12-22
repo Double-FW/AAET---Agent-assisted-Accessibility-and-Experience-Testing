@@ -5,6 +5,7 @@ from contextlib import nullcontext
 from importlib.metadata import version
 from drivers import Http, Browser, Mismatch, Gap, origin
 from quay import serve
+from aaet_selection import select_cases
 
 HERE=Path(__file__).resolve().parent
 def digest(data):
@@ -146,6 +147,7 @@ def main():
     ap.add_argument('--agent',type=Path,help='trusted Python JSON adapter')
     ap.add_argument('--agent-label',default='')
     ap.add_argument('--repeat',type=int,default=1)
+    ap.add_argument('--case-id',action='append',help='exact case ID; repeat to select multiple cases')
     ap.add_argument('--output',type=Path,default=Path('results.json'))
     a=ap.parse_args()
     target=a.mode=='target'
@@ -163,10 +165,19 @@ def main():
         ap.error('fault mode deliberately corrupts the reference relay. Use clean for an external agent')
     doc=decode((a.contract or HERE/'contract.json').read_text(encoding='utf8'))
     validate(doc)
-    meta=dict(mode=a.mode,build=doc['build'],contract_sha256=digest(doc),suite='0.1',
+    original_digest=digest(doc)
+    try:
+        selected=select_cases(doc['tests'],a.case_id)
+    except ValueError as exc:
+        ap.error(str(exc))
+    doc=dict(doc,tests=selected)
+    meta=dict(mode=a.mode,build=doc['build'],contract_sha256=original_digest,suite='0.1',
               adapter=a.driver,python=platform.python_version(),lxml=version('lxml'),
               agent=a.agent_label if a.agent else 'reference-extractive-0.1',
               started_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),runs=[])
+    if a.case_id is not None:
+        meta['selected_case_ids']=[t['id'] for t in selected]
+        meta['selected_contract_sha256']=digest(doc)
     if a.agent:
         meta['agent_adapter_sha256']=hashlib.sha256(a.agent.read_bytes()).hexdigest()
     for index in range(a.repeat):

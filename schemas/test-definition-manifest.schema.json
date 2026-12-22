@@ -1,0 +1,304 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AAET review-only test definition manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "repository",
+    "authority",
+    "contains_answer_values",
+    "review_only",
+    "default_retrieval",
+    "registry_sha256",
+    "dependencies",
+    "definitions"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "repository": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authority": {
+      "type": "string",
+      "minLength": 1
+    },
+    "review_only": {
+      "const": true
+    },
+    "default_retrieval": {
+      "const": false
+    },
+    "registry_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "dependencies": {
+      "type": "object",
+      "required": [
+        "0.1",
+        "0.2"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "0.1": {
+          "$ref": "#/$defs/files"
+        },
+        "0.2": {
+          "$ref": "#/$defs/files"
+        }
+      }
+    },
+    "definitions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/definition"
+      }
+    },
+    "contains_answer_values": {
+      "const": false
+    }
+  },
+  "$defs": {
+    "hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "nonempty": {
+      "type": "string",
+      "minLength": 1
+    },
+    "strings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/nonempty"
+      }
+    },
+    "files": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "$ref": "#/$defs/hash"
+      }
+    },
+    "definition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "suite",
+        "method",
+        "status",
+        "access_class",
+        "contains_answer_values",
+        "title",
+        "goal",
+        "criteria",
+        "criteria_status",
+        "source",
+        "record_sha256",
+        "scope",
+        "limits",
+        "fixture",
+        "required_observations",
+        "challenge_modes",
+        "verdicts"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z]+[0-9]+$"
+        },
+        "suite": {
+          "enum": [
+            "0.1",
+            "0.2"
+          ]
+        },
+        "method": {
+          "enum": [
+            "prescribed_route",
+            "synthetic_trace"
+          ]
+        },
+        "status": {
+          "const": "executable_pilot"
+        },
+        "access_class": {
+          "const": "review_metadata"
+        },
+        "title": {
+          "$ref": "#/$defs/nonempty"
+        },
+        "goal": {
+          "$ref": "#/$defs/nonempty"
+        },
+        "criteria": {
+          "$ref": "#/$defs/strings"
+        },
+        "criteria_status": {
+          "$ref": "#/$defs/nonempty"
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "path",
+            "source_id",
+            "record_id",
+            "sha256"
+          ],
+          "properties": {
+            "path": {
+              "enum": [
+                "contract.json",
+                "pilot02_cases.py"
+              ]
+            },
+            "source_id": {
+              "enum": [
+                "AAET-S004",
+                "AAET-S005"
+              ]
+            },
+            "record_id": {
+              "$ref": "#/$defs/nonempty"
+            },
+            "sha256": {
+              "$ref": "#/$defs/hash"
+            }
+          }
+        },
+        "record_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "scope": {
+          "$ref": "#/$defs/nonempty"
+        },
+        "limits": {
+          "$ref": "#/$defs/nonempty"
+        },
+        "fixture": {
+          "$ref": "#/$defs/nonempty"
+        },
+        "required_observations": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "native_fields",
+              "source"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "readiness",
+                  "initial_facts",
+                  "initial_observer",
+                  "operation",
+                  "final_facts",
+                  "relay",
+                  "observer",
+                  "comparison",
+                  "choice_response"
+                ]
+              },
+              "native_fields": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "$ref": "#/$defs/nonempty"
+                }
+              },
+              "source": {
+                "$ref": "#/$defs/nonempty"
+              }
+            }
+          }
+        },
+        "challenge_modes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "clean",
+            "fault",
+            "outage"
+          ],
+          "properties": {
+            "clean": {
+              "$ref": "#/$defs/nonempty"
+            },
+            "fault": {
+              "$ref": "#/$defs/nonempty"
+            },
+            "outage": {
+              "$ref": "#/$defs/nonempty"
+            }
+          }
+        },
+        "verdicts": {
+          "const": [
+            "PASS",
+            "FAIL",
+            "INCONCLUSIVE"
+          ]
+        },
+        "contains_answer_values": {
+          "const": false
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "suite": {
+                "const": "0.1"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "method": {
+                "const": "prescribed_route"
+              },
+              "source": {
+                "properties": {
+                  "path": {
+                    "const": "contract.json"
+                  },
+                  "source_id": {
+                    "const": "AAET-S004"
+                  }
+                }
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "method": {
+                "const": "synthetic_trace"
+              },
+              "source": {
+                "properties": {
+                  "path": {
+                    "const": "pilot02_cases.py"
+                  },
+                  "source_id": {
+                    "const": "AAET-S005"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AAET catalogue selection request (not an execution request)",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "ids": {"type": ["array", "null"], "minItems": 1, "uniqueItems": true, "items": {"type": "string", "pattern": "^[A-Z]+[0-9]+$"}},
+    "suite": {"enum": ["all", "0.1", "0.2", "0.3"]},
+    "status": {"enum": [null, "executable_pilot", "proposal_only"]},
+    "tasks": {"$ref": "#/$defs/filters"},
+    "risks": {"$ref": "#/$defs/filters"},
+    "needs": {"$ref": "#/$defs/filters"},
+    "criteria": {"$ref": "#/$defs/filters"},
+    "query": {"type": ["string", "null"], "minLength": 1}
+  },
+  "$defs": {"filters": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}}}
+}

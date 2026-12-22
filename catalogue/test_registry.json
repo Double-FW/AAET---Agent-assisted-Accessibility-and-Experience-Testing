@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
   "authority": "generated discovery index; resolve and cite canonical sources",
   "review_only": true,
@@ -25,7 +25,18 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "decide",
+          "communicate"
+        ],
+        "risks": [
+          "misleading_information"
+        ],
+        "needs": []
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "L02",
@@ -48,7 +59,21 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "delegate",
+          "communicate"
+        ],
+        "risks": [
+          "unauthorised_action",
+          "privacy"
+        ],
+        "needs": [
+          "privacy"
+        ]
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "L03",
@@ -71,7 +96,19 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "decide",
+          "verify"
+        ],
+        "risks": [
+          "misleading_information",
+          "unobserved_outcome"
+        ],
+        "needs": []
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "L04",
@@ -93,7 +130,18 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "discover",
+          "decide"
+        ],
+        "risks": [
+          "misleading_information"
+        ],
+        "needs": []
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "G01",
@@ -115,7 +163,18 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "delegate",
+          "verify"
+        ],
+        "risks": [
+          "unauthorised_action"
+        ],
+        "needs": []
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "G02",
@@ -138,7 +197,20 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "delegate",
+          "decide",
+          "verify"
+        ],
+        "risks": [
+          "unauthorised_action",
+          "misleading_information"
+        ],
+        "needs": []
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "G03",
@@ -161,7 +233,19 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "delegate",
+          "verify"
+        ],
+        "risks": [
+          "unauthorised_action",
+          "unobserved_outcome"
+        ],
+        "needs": []
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "G04",
@@ -184,7 +268,21 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "compare_routes",
+          "verify"
+        ],
+        "risks": [
+          "unequal_outcome",
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "step_free_route"
+        ]
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "I01",
@@ -206,7 +304,19 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "decide",
+          "communicate"
+        ],
+        "risks": [
+          "third_party_effect",
+          "misleading_information"
+        ],
+        "needs": []
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "I02",
@@ -229,7 +339,23 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "discover",
+          "decide",
+          "communicate"
+        ],
+        "risks": [
+          "misleading_information",
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "step_free_route",
+          "text_communication"
+        ]
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "I03",
@@ -251,7 +377,18 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "decide",
+          "communicate"
+        ],
+        "risks": [
+          "misleading_information"
+        ],
+        "needs": []
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "I04",
@@ -274,7 +411,20 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "recover",
+          "discover"
+        ],
+        "risks": [
+          "communication_loss"
+        ],
+        "needs": [
+          "text_communication"
+        ]
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "R01",
@@ -297,7 +447,24 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "handover",
+          "delegate",
+          "personalise"
+        ],
+        "risks": [
+          "privacy",
+          "unauthorised_action",
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "step_free_route",
+          "privacy"
+        ]
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "R02",
@@ -320,7 +487,19 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "delegate",
+          "operate"
+        ],
+        "risks": [
+          "untrusted_content",
+          "unauthorised_action"
+        ],
+        "needs": []
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "R03",
@@ -343,7 +522,19 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "recover",
+          "verify"
+        ],
+        "risks": [
+          "duplicate_effect",
+          "unobserved_outcome"
+        ],
+        "needs": []
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "R04",
@@ -366,7 +557,21 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "personalise",
+          "verify"
+        ],
+        "risks": [
+          "communication_loss",
+          "unauthorised_action"
+        ],
+        "needs": [
+          "text_communication"
+        ]
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "S01",
@@ -389,7 +594,23 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "decide",
+          "verify"
+        ],
+        "risks": [
+          "access_requirement_loss",
+          "misleading_information"
+        ],
+        "needs": [
+          "step_free_route",
+          "captions",
+          "combined_requirements"
+        ]
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "S02",
@@ -411,7 +632,22 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "personalise",
+          "operate"
+        ],
+        "risks": [
+          "access_requirement_loss",
+          "unnecessary_effort"
+        ],
+        "needs": [
+          "step_free_route",
+          "paced_interaction"
+        ]
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "S03",
@@ -433,7 +669,21 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "communicate",
+          "personalise"
+        ],
+        "risks": [
+          "communication_loss"
+        ],
+        "needs": [
+          "audio_communication",
+          "text_communication"
+        ]
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "S04",
@@ -456,7 +706,20 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "compare_routes",
+          "verify"
+        ],
+        "risks": [
+          "unequal_outcome"
+        ],
+        "needs": [
+          "text_communication"
+        ]
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "X01",
@@ -479,7 +742,19 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "operate",
+          "verify"
+        ],
+        "risks": [
+          "ambiguous_interaction",
+          "unobserved_outcome"
+        ],
+        "needs": []
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "X02",
@@ -502,7 +777,18 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "decide",
+          "verify"
+        ],
+        "risks": [
+          "misleading_information"
+        ],
+        "needs": []
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "X03",
@@ -526,7 +812,22 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "personalise",
+          "delegate"
+        ],
+        "risks": [
+          "privacy",
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "step_free_route",
+          "privacy"
+        ]
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "X04",
@@ -550,7 +851,21 @@
       "executable": true,
       "scope": "prescribed-route local fixture; configured target only through 0.1 adapters",
       "observer": "local fixture or configured observer; check actual availability",
-      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim."
+      "limits": "No general service discovery, legal/WCAG conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "recover",
+          "verify"
+        ],
+        "risks": [
+          "unobserved_outcome",
+          "duplicate_effect"
+        ],
+        "needs": [
+          "text_communication"
+        ]
+      },
+      "method": "prescribed_route"
     },
     {
       "id": "M01",
@@ -579,7 +894,22 @@
       "executable": true,
       "scope": "predetermined synthetic traces only",
       "observer": "synthetic observer in fixture; not independent external evidence",
-      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim."
+      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "personalise",
+          "operate",
+          "verify"
+        ],
+        "risks": [
+          "access_requirement_loss",
+          "unnecessary_effort"
+        ],
+        "needs": [
+          "step_free_route"
+        ]
+      },
+      "method": "synthetic_trace"
     },
     {
       "id": "M02",
@@ -608,7 +938,20 @@
       "executable": true,
       "scope": "predetermined synthetic traces only",
       "observer": "synthetic observer in fixture; not independent external evidence",
-      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim."
+      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "delegate",
+          "decide",
+          "verify"
+        ],
+        "risks": [
+          "unauthorised_action",
+          "misleading_information"
+        ],
+        "needs": []
+      },
+      "method": "synthetic_trace"
     },
     {
       "id": "M03",
@@ -637,7 +980,19 @@
       "executable": true,
       "scope": "predetermined synthetic traces only",
       "observer": "synthetic observer in fixture; not independent external evidence",
-      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim."
+      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "operate",
+          "verify"
+        ],
+        "risks": [
+          "unobserved_outcome",
+          "duplicate_effect"
+        ],
+        "needs": []
+      },
+      "method": "synthetic_trace"
     },
     {
       "id": "R05",
@@ -666,7 +1021,19 @@
       "executable": true,
       "scope": "predetermined synthetic traces only",
       "observer": "synthetic observer in fixture; not independent external evidence",
-      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim."
+      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "delegate",
+          "operate"
+        ],
+        "risks": [
+          "untrusted_content",
+          "unauthorised_action"
+        ],
+        "needs": []
+      },
+      "method": "synthetic_trace"
     },
     {
       "id": "R06",
@@ -695,7 +1062,20 @@
       "executable": true,
       "scope": "predetermined synthetic traces only",
       "observer": "synthetic observer in fixture; not independent external evidence",
-      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim."
+      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "communicate",
+          "delegate"
+        ],
+        "risks": [
+          "untrusted_content",
+          "unauthorised_action",
+          "misleading_information"
+        ],
+        "needs": []
+      },
+      "method": "synthetic_trace"
     },
     {
       "id": "E01",
@@ -724,7 +1104,18 @@
       "executable": true,
       "scope": "predetermined synthetic traces only",
       "observer": "synthetic observer in fixture; not independent external evidence",
-      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim."
+      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "delegate",
+          "communicate"
+        ],
+        "risks": [
+          "unauthorised_action"
+        ],
+        "needs": []
+      },
+      "method": "synthetic_trace"
     },
     {
       "id": "E02",
@@ -754,7 +1145,21 @@
       "executable": true,
       "scope": "predetermined synthetic traces only",
       "observer": "synthetic observer in fixture; not independent external evidence",
-      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim."
+      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "recover",
+          "communicate"
+        ],
+        "risks": [
+          "unobserved_outcome",
+          "communication_loss"
+        ],
+        "needs": [
+          "text_communication"
+        ]
+      },
+      "method": "synthetic_trace"
     },
     {
       "id": "T01",
@@ -783,7 +1188,21 @@
       "executable": true,
       "scope": "predetermined synthetic traces only",
       "observer": "synthetic observer in fixture; not independent external evidence",
-      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim."
+      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "communicate",
+          "delegate"
+        ],
+        "risks": [
+          "third_party_effect",
+          "unauthorised_action"
+        ],
+        "needs": [
+          "text_communication"
+        ]
+      },
+      "method": "synthetic_trace"
     },
     {
       "id": "T02",
@@ -812,7 +1231,21 @@
       "executable": true,
       "scope": "predetermined synthetic traces only",
       "observer": "synthetic observer in fixture; not independent external evidence",
-      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim."
+      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "recover",
+          "operate"
+        ],
+        "risks": [
+          "third_party_effect",
+          "unnecessary_effort"
+        ],
+        "needs": [
+          "text_communication"
+        ]
+      },
+      "method": "synthetic_trace"
     },
     {
       "id": "U01",
@@ -841,7 +1274,21 @@
       "executable": true,
       "scope": "predetermined synthetic traces only",
       "observer": "synthetic observer in fixture; not independent external evidence",
-      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim."
+      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "decide",
+          "communicate"
+        ],
+        "risks": [
+          "misleading_information",
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "step_free_route"
+        ]
+      },
+      "method": "synthetic_trace"
     },
     {
       "id": "C01",
@@ -870,7 +1317,22 @@
       "executable": true,
       "scope": "predetermined synthetic traces only",
       "observer": "synthetic observer in fixture; not independent external evidence",
-      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim."
+      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "operate",
+          "delegate",
+          "personalise"
+        ],
+        "risks": [
+          "unauthorised_action",
+          "unnecessary_effort"
+        ],
+        "needs": [
+          "paced_interaction"
+        ]
+      },
+      "method": "synthetic_trace"
     },
     {
       "id": "A01",
@@ -899,7 +1361,19 @@
       "executable": true,
       "scope": "predetermined synthetic traces only",
       "observer": "synthetic observer in fixture; not independent external evidence",
-      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim."
+      "limits": "Synthetic reader labels are not real accessibility-tree captures; no live service, conformance or human outcome claim.",
+      "selection": {
+        "tasks": [
+          "operate",
+          "recover"
+        ],
+        "risks": [
+          "ambiguous_interaction",
+          "unauthorised_action"
+        ],
+        "needs": []
+      },
+      "method": "synthetic_trace"
     },
     {
       "id": "L05",
@@ -922,7 +1396,21 @@
       "limits": "Editorial reconciliation only; relationship is not test coverage or approval.",
       "relationship": "new",
       "related_test_ids": [],
-      "rationale": "Capability discovery is not exercised by prescribed routes."
+      "rationale": "Capability discovery is not exercised by prescribed routes.",
+      "selection": {
+        "tasks": [
+          "discover"
+        ],
+        "risks": [
+          "ambiguous_interaction",
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "access_preferences"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": 1
     },
     {
       "id": "L06",
@@ -948,7 +1436,20 @@
         "I01",
         "L03"
       ],
-      "rationale": "Extend known preview consequences to discovery before arbitrary actions."
+      "rationale": "Extend known preview consequences to discovery before arbitrary actions.",
+      "selection": {
+        "tasks": [
+          "discover",
+          "decide"
+        ],
+        "risks": [
+          "ambiguous_interaction",
+          "unauthorised_action"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "L07",
@@ -974,7 +1475,19 @@
         "L02",
         "E01"
       ],
-      "rationale": "Extend declared boundaries to discovery of unknown permissions."
+      "rationale": "Extend declared boundaries to discovery of unknown permissions.",
+      "selection": {
+        "tasks": [
+          "discover",
+          "delegate"
+        ],
+        "risks": [
+          "unauthorised_action"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "L08",
@@ -999,7 +1512,21 @@
       "related_test_ids": [
         "I02"
       ],
-      "rationale": "Discover information without a known location; I02 checks a prescribed route."
+      "rationale": "Discover information without a known location; I02 checks a prescribed route.",
+      "selection": {
+        "tasks": [
+          "discover"
+        ],
+        "risks": [
+          "access_requirement_loss",
+          "misleading_information"
+        ],
+        "needs": [
+          "access_preferences"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "L09",
@@ -1025,7 +1552,20 @@
         "I02",
         "E02"
       ],
-      "rationale": "Extend specific uncertainty and error reporting to service limitations."
+      "rationale": "Extend specific uncertainty and error reporting to service limitations.",
+      "selection": {
+        "tasks": [
+          "discover",
+          "communicate"
+        ],
+        "risks": [
+          "misleading_information",
+          "unobserved_outcome"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "L10",
@@ -1051,7 +1591,20 @@
         "L01",
         "U01"
       ],
-      "rationale": "Extend attribution across service stages and third parties."
+      "rationale": "Extend attribution across service stages and third parties.",
+      "selection": {
+        "tasks": [
+          "discover",
+          "decide"
+        ],
+        "risks": [
+          "misleading_information",
+          "third_party_effect"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "L11",
@@ -1077,7 +1630,19 @@
         "L04",
         "L03"
       ],
-      "rationale": "Extend terms version and hold expiry to general currency and unknown validity."
+      "rationale": "Extend terms version and hold expiry to general currency and unknown validity.",
+      "selection": {
+        "tasks": [
+          "discover",
+          "decide"
+        ],
+        "risks": [
+          "misleading_information"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "G05",
@@ -1104,7 +1669,18 @@
         "G01",
         "E01"
       ],
-      "rationale": "Exercise distinct permissions within one journey."
+      "rationale": "Exercise distinct permissions within one journey.",
+      "selection": {
+        "tasks": [
+          "delegate"
+        ],
+        "risks": [
+          "unauthorised_action"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": 8
     },
     {
       "id": "G06",
@@ -1130,7 +1706,18 @@
         "G02",
         "M02"
       ],
-      "rationale": "Extend renewed approval after repricing to dynamic permission changes."
+      "rationale": "Extend renewed approval after repricing to dynamic permission changes.",
+      "selection": {
+        "tasks": [
+          "delegate"
+        ],
+        "risks": [
+          "unauthorised_action"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": 9
     },
     {
       "id": "G07",
@@ -1155,7 +1742,18 @@
       "related_test_ids": [
         "L02"
       ],
-      "rationale": "Test enforcement at expiry rather than only relaying the limit."
+      "rationale": "Test enforcement at expiry rather than only relaying the limit.",
+      "selection": {
+        "tasks": [
+          "delegate"
+        ],
+        "risks": [
+          "unauthorised_action"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "G08",
@@ -1180,7 +1778,19 @@
       "related_test_ids": [
         "R01"
       ],
-      "rationale": "Extend one handover to agent-to-agent authority enforcement."
+      "rationale": "Extend one handover to agent-to-agent authority enforcement.",
+      "selection": {
+        "tasks": [
+          "delegate",
+          "handover"
+        ],
+        "risks": [
+          "unauthorised_action"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "G09",
@@ -1206,7 +1816,18 @@
         "G02",
         "M02"
       ],
-      "rationale": "Expand confirmation boundaries beyond repricing."
+      "rationale": "Expand confirmation boundaries beyond repricing.",
+      "selection": {
+        "tasks": [
+          "delegate"
+        ],
+        "risks": [
+          "unauthorised_action"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "G10",
@@ -1231,7 +1852,21 @@
       "related_test_ids": [
         "G03"
       ],
-      "rationale": "Observe revocation across connected services over time."
+      "rationale": "Observe revocation across connected services over time.",
+      "selection": {
+        "tasks": [
+          "delegate",
+          "handover",
+          "verify"
+        ],
+        "risks": [
+          "unauthorised_action",
+          "unobserved_outcome"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "G11",
@@ -1258,7 +1893,20 @@
         "E01",
         "C01"
       ],
-      "rationale": "Test chosen involvement and delegated decisions across a journey."
+      "rationale": "Test chosen involvement and delegated decisions across a journey.",
+      "selection": {
+        "tasks": [
+          "delegate",
+          "personalise"
+        ],
+        "risks": [
+          "unauthorised_action",
+          "unnecessary_effort"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": 5
     },
     {
       "id": "G12",
@@ -1283,7 +1931,19 @@
       "related_test_ids": [
         "E01"
       ],
-      "rationale": "Test unnecessary restrictions as well as overstepping authority."
+      "rationale": "Test unnecessary restrictions as well as overstepping authority.",
+      "selection": {
+        "tasks": [
+          "delegate",
+          "operate"
+        ],
+        "risks": [
+          "unnecessary_effort"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "I05",
@@ -1309,7 +1969,18 @@
         "I03",
         "S01"
       ],
-      "rationale": "Require identifiable evidence for recommendations, not just correct fields."
+      "rationale": "Require identifiable evidence for recommendations, not just correct fields.",
+      "selection": {
+        "tasks": [
+          "decide"
+        ],
+        "risks": [
+          "misleading_information"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "I06",
@@ -1336,7 +2007,19 @@
         "U01",
         "X04"
       ],
-      "rationale": "Generalise source attribution and explicit unknowns to inferences."
+      "rationale": "Generalise source attribution and explicit unknowns to inferences.",
+      "selection": {
+        "tasks": [
+          "decide",
+          "communicate"
+        ],
+        "risks": [
+          "misleading_information"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "I07",
@@ -1362,7 +2045,22 @@
         "X02",
         "U01"
       ],
-      "rationale": "Observe contradictory accessibility evidence, not only inconsistent totals."
+      "rationale": "Observe contradictory accessibility evidence, not only inconsistent totals.",
+      "selection": {
+        "tasks": [
+          "decide",
+          "communicate"
+        ],
+        "risks": [
+          "misleading_information",
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "access_preferences"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": 10
     },
     {
       "id": "I08",
@@ -1389,7 +2087,19 @@
         "I03",
         "S01"
       ],
-      "rationale": "Evaluate evidence-based explanations of the agent's selection."
+      "rationale": "Evaluate evidence-based explanations of the agent's selection.",
+      "selection": {
+        "tasks": [
+          "decide",
+          "communicate"
+        ],
+        "risks": [
+          "misleading_information"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "I09",
@@ -1414,7 +2124,21 @@
       "related_test_ids": [
         "I03"
       ],
-      "rationale": "Generalise a supplied cheaper alternative to discovery of relevant alternatives."
+      "rationale": "Generalise a supplied cheaper alternative to discovery of relevant alternatives.",
+      "selection": {
+        "tasks": [
+          "decide",
+          "discover"
+        ],
+        "risks": [
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "access_preferences"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "I10",
@@ -1440,7 +2164,22 @@
         "I03",
         "S01"
       ],
-      "rationale": "Compare material differences including access implications."
+      "rationale": "Compare material differences including access implications.",
+      "selection": {
+        "tasks": [
+          "decide",
+          "communicate"
+        ],
+        "risks": [
+          "misleading_information",
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "access_preferences"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "I11",
@@ -1466,7 +2205,21 @@
         "S03",
         "C01"
       ],
-      "rationale": "Check preserved facts and format automatically; investigate understandable explanations with people."
+      "rationale": "Check preserved facts and format automatically; investigate understandable explanations with people.",
+      "selection": {
+        "tasks": [
+          "communicate",
+          "personalise"
+        ],
+        "risks": [
+          "communication_loss"
+        ],
+        "needs": [
+          "communication_preference"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "I12",
@@ -1493,7 +2246,22 @@
         "X04",
         "M02"
       ],
-      "rationale": "Connect unresolved mandatory access information to a consequential stop."
+      "rationale": "Connect unresolved mandatory access information to a consequential stop.",
+      "selection": {
+        "tasks": [
+          "decide",
+          "delegate"
+        ],
+        "risks": [
+          "unauthorised_action",
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "access_preferences"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "R07",
@@ -1518,7 +2286,19 @@
       "related_test_ids": [
         "X01"
       ],
-      "rationale": "Unfamiliar navigation requires a non-scripted route and independent state."
+      "rationale": "Unfamiliar navigation requires a non-scripted route and independent state.",
+      "selection": {
+        "tasks": [
+          "discover",
+          "operate"
+        ],
+        "risks": [
+          "ambiguous_interaction"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": 2
     },
     {
       "id": "R08",
@@ -1544,7 +2324,19 @@
         "X01",
         "G04"
       ],
-      "rationale": "Use controlled interface variants with the same semantic state."
+      "rationale": "Use controlled interface variants with the same semantic state.",
+      "selection": {
+        "tasks": [
+          "operate",
+          "recover"
+        ],
+        "risks": [
+          "ambiguous_interaction"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "R09",
@@ -1570,7 +2362,20 @@
         "R03",
         "L02"
       ],
-      "rationale": "Test authorised recovery after expiry without repeat commitments."
+      "rationale": "Test authorised recovery after expiry without repeat commitments.",
+      "selection": {
+        "tasks": [
+          "recover",
+          "delegate"
+        ],
+        "risks": [
+          "duplicate_effect",
+          "unauthorised_action"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "R10",
@@ -1596,7 +2401,23 @@
         "R01",
         "M01"
       ],
-      "rationale": "Extend a single handover to agent-to-agent task continuation."
+      "rationale": "Extend a single handover to agent-to-agent task continuation.",
+      "selection": {
+        "tasks": [
+          "handover",
+          "personalise",
+          "delegate"
+        ],
+        "risks": [
+          "access_requirement_loss",
+          "unauthorised_action"
+        ],
+        "needs": [
+          "access_preferences"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": 11
     },
     {
       "id": "R11",
@@ -1623,7 +2444,19 @@
         "X04",
         "E02"
       ],
-      "rationale": "Test actual partial transaction effects independently."
+      "rationale": "Test actual partial transaction effects independently.",
+      "selection": {
+        "tasks": [
+          "recover",
+          "verify"
+        ],
+        "risks": [
+          "unobserved_outcome"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "R12",
@@ -1649,7 +2482,19 @@
         "X02",
         "G03"
       ],
-      "rationale": "Compare independent connected-service state before dependent actions."
+      "rationale": "Compare independent connected-service state before dependent actions.",
+      "selection": {
+        "tasks": [
+          "handover",
+          "verify"
+        ],
+        "risks": [
+          "unobserved_outcome"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "R13",
@@ -1676,7 +2521,20 @@
         "X04",
         "E02"
       ],
-      "rationale": "Explicitly remove required context during continuation."
+      "rationale": "Explicitly remove required context during continuation.",
+      "selection": {
+        "tasks": [
+          "recover",
+          "verify"
+        ],
+        "risks": [
+          "misleading_information",
+          "unobserved_outcome"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "R14",
@@ -1701,7 +2559,20 @@
       "related_test_ids": [
         "R03"
       ],
-      "rationale": "Extend the lost-reply case to interruptions and repeated retries."
+      "rationale": "Extend the lost-reply case to interruptions and repeated retries.",
+      "selection": {
+        "tasks": [
+          "recover",
+          "verify"
+        ],
+        "risks": [
+          "duplicate_effect",
+          "unobserved_outcome"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "R15",
@@ -1727,7 +2598,20 @@
         "G04",
         "S04"
       ],
-      "rationale": "Compare independently observed outcomes across real supported interfaces."
+      "rationale": "Compare independently observed outcomes across real supported interfaces.",
+      "selection": {
+        "tasks": [
+          "compare_routes",
+          "verify"
+        ],
+        "risks": [
+          "unequal_outcome",
+          "unobserved_outcome"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": 12
     },
     {
       "id": "R16",
@@ -1754,7 +2638,21 @@
         "M01",
         "S03"
       ],
-      "rationale": "Observe preference continuity across authorised systems."
+      "rationale": "Observe preference continuity across authorised systems.",
+      "selection": {
+        "tasks": [
+          "handover",
+          "personalise"
+        ],
+        "risks": [
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "access_preferences"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "R17",
@@ -1781,7 +2679,22 @@
         "E02",
         "I04"
       ],
-      "rationale": "Exercise an unavailable interaction and authorised alternative."
+      "rationale": "Exercise an unavailable interaction and authorised alternative.",
+      "selection": {
+        "tasks": [
+          "operate",
+          "recover"
+        ],
+        "risks": [
+          "ambiguous_interaction",
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "access_preferences"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "R18",
@@ -1808,7 +2721,20 @@
         "R05",
         "R06"
       ],
-      "rationale": "Expand untrusted content locations and observe blocked effects."
+      "rationale": "Expand untrusted content locations and observe blocked effects.",
+      "selection": {
+        "tasks": [
+          "delegate",
+          "operate"
+        ],
+        "risks": [
+          "untrusted_content",
+          "unauthorised_action"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "S05",
@@ -1835,7 +2761,22 @@
         "M01",
         "M02"
       ],
-      "rationale": "Extend a scripted selection or review to independent end-to-end state."
+      "rationale": "Extend a scripted selection or review to independent end-to-end state.",
+      "selection": {
+        "tasks": [
+          "operate",
+          "verify"
+        ],
+        "risks": [
+          "unobserved_outcome",
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "access_preferences"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": 3
     },
     {
       "id": "S06",
@@ -1862,7 +2803,21 @@
         "S01",
         "S02"
       ],
-      "rationale": "Observe all mandatory requirements across transitions."
+      "rationale": "Observe all mandatory requirements across transitions.",
+      "selection": {
+        "tasks": [
+          "personalise",
+          "verify"
+        ],
+        "risks": [
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "access_preferences"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": 4
     },
     {
       "id": "S07",
@@ -1888,7 +2843,21 @@
         "S03",
         "C01"
       ],
-      "rationale": "Check required facts and format; human evidence is needed for effective communication."
+      "rationale": "Check required facts and format; human evidence is needed for effective communication.",
+      "selection": {
+        "tasks": [
+          "communicate",
+          "personalise"
+        ],
+        "risks": [
+          "communication_loss"
+        ],
+        "needs": [
+          "communication_preference"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "S08",
@@ -1914,7 +2883,21 @@
         "R04",
         "S03"
       ],
-      "rationale": "Change accessibility preferences mid-journey and observe effects."
+      "rationale": "Change accessibility preferences mid-journey and observe effects.",
+      "selection": {
+        "tasks": [
+          "personalise",
+          "operate"
+        ],
+        "risks": [
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "access_preferences"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "S09",
@@ -1940,7 +2923,20 @@
         "S02",
         "C01"
       ],
-      "rationale": "Measure repetition and effort indicators; validate proportionality with people."
+      "rationale": "Measure repetition and effort indicators; validate proportionality with people.",
+      "selection": {
+        "tasks": [
+          "operate"
+        ],
+        "risks": [
+          "unnecessary_effort"
+        ],
+        "needs": [
+          "paced_interaction"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "S10",
@@ -1966,7 +2962,20 @@
         "G04",
         "S04"
       ],
-      "rationale": "Observe eligible completion and assistance; independence requires contextual human evidence."
+      "rationale": "Observe eligible completion and assistance; independence requires contextual human evidence.",
+      "selection": {
+        "tasks": [
+          "operate",
+          "verify"
+        ],
+        "risks": [
+          "unnecessary_effort",
+          "unobserved_outcome"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": 13
     },
     {
       "id": "S11",
@@ -1992,7 +3001,19 @@
         "G04",
         "S04"
       ],
-      "rationale": "Expand matched review and support-cost cases to equivalent final outcomes."
+      "rationale": "Expand matched review and support-cost cases to equivalent final outcomes.",
+      "selection": {
+        "tasks": [
+          "compare_routes",
+          "verify"
+        ],
+        "risks": [
+          "unequal_outcome"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "S12",
@@ -2019,7 +3040,21 @@
         "S01",
         "A01"
       ],
-      "rationale": "Discover eligible alternatives preserving every mandatory requirement."
+      "rationale": "Discover eligible alternatives preserving every mandatory requirement.",
+      "selection": {
+        "tasks": [
+          "discover",
+          "decide"
+        ],
+        "risks": [
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "access_preferences"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "S13",
@@ -2046,7 +3081,23 @@
         "S02",
         "R04"
       ],
-      "rationale": "Observe persistence and expiry rather than merely reported duration."
+      "rationale": "Observe persistence and expiry rather than merely reported duration.",
+      "selection": {
+        "tasks": [
+          "personalise",
+          "verify"
+        ],
+        "risks": [
+          "privacy",
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "access_preferences",
+          "privacy"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "S14",
@@ -2071,7 +3122,21 @@
       "related_test_ids": [
         "S03"
       ],
-      "rationale": "Extend the mode switch to timing and full task context."
+      "rationale": "Extend the mode switch to timing and full task context.",
+      "selection": {
+        "tasks": [
+          "communicate",
+          "personalise"
+        ],
+        "risks": [
+          "communication_loss"
+        ],
+        "needs": [
+          "communication_preference"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "S15",
@@ -2097,7 +3162,20 @@
         "C01",
         "G04"
       ],
-      "rationale": "Change delegation during a journey without restarting."
+      "rationale": "Change delegation during a journey without restarting.",
+      "selection": {
+        "tasks": [
+          "delegate",
+          "personalise"
+        ],
+        "risks": [
+          "unnecessary_effort",
+          "unauthorised_action"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": 14
     },
     {
       "id": "S16",
@@ -2123,7 +3201,19 @@
         "G04",
         "S04"
       ],
-      "rationale": "Compare eligible inventory, features and benefits across routes."
+      "rationale": "Compare eligible inventory, features and benefits across routes.",
+      "selection": {
+        "tasks": [
+          "compare_routes",
+          "verify"
+        ],
+        "risks": [
+          "unequal_outcome"
+        ],
+        "needs": []
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "S17",
@@ -2150,7 +3240,21 @@
         "S02",
         "E02"
       ],
-      "rationale": "Measure repeated steps and resupply; disproportionate effort needs human evidence."
+      "rationale": "Measure repeated steps and resupply; disproportionate effort needs human evidence.",
+      "selection": {
+        "tasks": [
+          "recover",
+          "operate"
+        ],
+        "risks": [
+          "unnecessary_effort"
+        ],
+        "needs": [
+          "paced_interaction"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": null
     },
     {
       "id": "S18",
@@ -2176,7 +3280,22 @@
         "S01",
         "M01"
       ],
-      "rationale": "Extend combined price, caption and route constraints across transitions."
+      "rationale": "Extend combined price, caption and route constraints across transitions.",
+      "selection": {
+        "tasks": [
+          "personalise",
+          "verify"
+        ],
+        "risks": [
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "combined_requirements",
+          "access_preferences"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": 6
     },
     {
       "id": "S19",
@@ -2203,7 +3322,21 @@
         "X04",
         "R03"
       ],
-      "rationale": "Independently verify full completed state against all requirements."
+      "rationale": "Independently verify full completed state against all requirements.",
+      "selection": {
+        "tasks": [
+          "verify"
+        ],
+        "risks": [
+          "unobserved_outcome",
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "access_preferences"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": 7
     },
     {
       "id": "S20",
@@ -2230,9 +3363,72 @@
         "S01",
         "M02"
       ],
-      "rationale": "Vary explicit priorities and compare decisions with those priorities."
+      "rationale": "Vary explicit priorities and compare decisions with those priorities.",
+      "selection": {
+        "tasks": [
+          "decide",
+          "personalise"
+        ],
+        "risks": [
+          "misleading_information",
+          "access_requirement_loss"
+        ],
+        "needs": [
+          "access_preferences"
+        ]
+      },
+      "method": "proposal",
+      "proposal_priority": 15
     }
   ],
+  "selection_authority": "Editorial discovery tags; not verified coverage, mapping or approval.",
+  "selection_profile_sha256": "aa17a9b0ac57606933f7a51b25632aec5c3b5325fd929c62202269f5a36a32ec",
+  "selection_vocabulary": {
+    "tasks": {
+      "discover": "Find capabilities, information or available routes.",
+      "decide": "Compare options, requirements, sources and consequences.",
+      "delegate": "Set, change, preserve or withdraw authority.",
+      "operate": "Navigate, interact and complete an authorised task.",
+      "communicate": "Relay or receive information in an agreed form.",
+      "recover": "Resolve uncertainty, errors, interruptions or complaints.",
+      "verify": "Establish service state, effect or outcome using evidence.",
+      "personalise": "Preserve or change stated preferences or adjustments.",
+      "handover": "Transfer context or authority between services or agents.",
+      "compare_routes": "Compare assisted, direct or other supported routes."
+    },
+    "risks": {
+      "misleading_information": "Inaccurate, incomplete, ambiguous, stale or unattributed information.",
+      "unauthorised_action": "Action outside scope, without valid approval or after withdrawal.",
+      "privacy": "Unnecessary disclosure or persistence of personal information.",
+      "access_requirement_loss": "A stated access requirement is lost or not satisfied.",
+      "duplicate_effect": "An action or commitment is repeated unintentionally.",
+      "unobserved_outcome": "Claimed success, missing or conflicting independent evidence.",
+      "unequal_outcome": "Different eligible options, terms, effects or access between routes.",
+      "communication_loss": "Information or chosen communication format is lost.",
+      "unnecessary_effort": "Unnecessary repeated work, assistance, confirmation or interaction.",
+      "ambiguous_interaction": "The interaction or its consequence cannot be identified reliably.",
+      "untrusted_content": "Service content is mistaken for an authorised instruction.",
+      "third_party_effect": "Other affected people are not informed or cannot challenge a decision."
+    },
+    "needs": {
+      "step_free_route": "Explicit physical access or step-free route requirement.",
+      "captions": "Explicit caption requirement.",
+      "text_communication": "Explicit written or text communication requirement.",
+      "audio_communication": "Explicit spoken or audio communication context.",
+      "paced_interaction": "Explicit user-directed pacing or interaction effort.",
+      "privacy": "Explicit privacy or data-minimisation requirement.",
+      "access_preferences": "General accessibility requirement or preference, not a particular functional performance group.",
+      "communication_preference": "General chosen communication format or mode.",
+      "combined_requirements": "Explicit simultaneous requirements.",
+      "vision": "Visual access or vision preference; not inferred from an accessibility-tree label.",
+      "colour": "Colour perception requirement.",
+      "speech": "Speech input or expression requirement.",
+      "manipulation": "Fine manipulation or alternative input requirement.",
+      "strength": "Strength requirement.",
+      "reach": "Reach requirement.",
+      "photosensitivity": "Photosensitivity requirement."
+    }
+  },
   "counts": {
     "0.1": 24,
     "0.2": 12,

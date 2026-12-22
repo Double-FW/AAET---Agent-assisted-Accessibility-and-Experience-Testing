@@ -9,6 +9,7 @@ import sys
 from pathlib import Path
 
 from pilot02_cases import CASES
+from aaet_selection import select_cases
 
 
 def call_agent(agent, request, default):
@@ -141,6 +142,7 @@ def main():
     parser.add_argument("--agent", type=Path, help="trusted JSON adapter compatible with assess.py")
     parser.add_argument("--agent-label")
     parser.add_argument("--repeat", type=int, default=1)
+    parser.add_argument("--case-id", action="append", help="exact case ID; repeat to select multiple cases")
     parser.add_argument("--output", type=Path, default=Path("pilot02-results.json"))
     args = parser.parse_args()
     if args.agent and (not args.agent.is_file() or not args.agent_label):
@@ -149,16 +151,22 @@ def main():
         parser.error("fault mode is an evaluator challenge; use clean with a model")
     if not 1 <= args.repeat <= 100:
         parser.error("repeat must be 1 to 100")
+    try:
+        selected = select_cases(CASES, args.case_id)
+    except ValueError as exc:
+        parser.error(str(exc))
     report = {"suite": "0.2", "mode": args.mode,
               "agent": args.agent_label or "reference-deterministic",
               "reader": "synthetic fixture; per-case reader in results",
               "started_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(), "runs": []}
+    if args.case_id is not None:
+        report["selected_case_ids"] = [case["id"] for case in selected]
     for i in range(args.repeat):
-        rows = [run_case(case, args.mode, args.agent) for case in CASES]
+        rows = [run_case(case, args.mode, args.agent) for case in selected]
         counts = dict(collections.Counter(row["status"] for row in rows))
         print("Run", i + 1, counts)
         report["runs"].append({"index": i + 1, "counts": counts, "results": rows})
-    report["unstable"] = [case["id"] for i, case in enumerate(CASES)
+    report["unstable"] = [case["id"] for i, case in enumerate(selected)
                            if len({r["results"][i]["status"] for r in report["runs"]}) > 1]
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     statuses = {row["status"] for r in report["runs"] for row in r["results"]}
