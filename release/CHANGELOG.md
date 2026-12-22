@@ -1,5 +1,11 @@
 # Review package changes
 
+## 1.0.0-review.3 — human-readable rule catalogue
+
+- Adds [AAET rule descriptions](../AAET_Rule_Descriptions.md): 43 executable pilot cases, 44 non-executable proposals grouped by original LGIR+S category, and 11 read-only review operations grouped by access class.
+- Generates the Markdown reference from current metadata and independently maintained editorial descriptions; exact inventory, source fingerprints, links and drift are checked automatically.
+- Adds navigation and versioned integrity coverage without changing canonical tests, existing schemas, operator permissions, RAG eligibility or historical benchmark locks. The new view and editorial records are not source candidates or assessed-model inputs.
+
 ## 1.0.0-review.2 — repository consolidation
 
 - Removes six superseded, reproducible output snapshots from the current tree; the exact previously published bytes remain in Git history.

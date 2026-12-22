@@ -2,7 +2,7 @@
 
 AAET is a pilot repository for investigating how agents operate services and convey information, alongside research into the experiences of people who direct, receive or are affected by those agents.
 
-**Current package:** [version 1.0.0-review.2](release/manifest.json), a review-only repository handoff, not a production release, a hosted RAG service or an MCP server. The package version is independent of pilot and JSON contract versions.
+**Current package:** [version 1.0.0-review.3](release/manifest.json), a review-only repository handoff, not a production release, a hosted RAG service or an MCP server. The package version is independent of pilot and JSON contract versions.
 
 ## Choose the right entry point
 
@@ -10,6 +10,7 @@ AAET is a pilot repository for investigating how agents operate services and con
 | --- | --- |
 | Plan testing or user research | [Testing and evidence guidance](guidance/Testing_and_Evidence.md) · [User evidence guide](AAET_User_Evidence_Guide.md) |
 | Use an AI assistant to plan testing | [Agent planning guidance](guidance/Agent_Planning.md) · [Agent profile](release/agent-assistance.json) |
+| Browse all tests, proposals and future review operations | [Human-readable rule descriptions](AAET_Rule_Descriptions.md) |
 | Discover, select and manage tests | [Test registry](catalogue/test_registry.json) · [Test definitions and selection](integration/TEST_DEFINITIONS_AND_SELECTION.md) · [Test management](integration/TEST_MANAGEMENT.md) |
 | Understand and run controlled tests | [Integration guide](integration/README.md) · [Evaluator profile](release/evaluator.json) |
 | Prepare retrieval-augmented generation (RAG) | [Current review-only guidance sources](release/rag-review.json) · [RAG guidance and frozen benchmarks](RAG%20Server%20Documentation/README.md) |
