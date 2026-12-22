@@ -1,0 +1,288 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "package_version",
+    "assessment_model_allowed",
+    "production_approved",
+    "revision_binding",
+    "status",
+    "server_implemented",
+    "version_config_sha256",
+    "readiness_sha256",
+    "compatibility",
+    "historical_benchmarks",
+    "profiles",
+    "counts"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "package_version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)-review\\.([1-9][0-9]*)$"
+    },
+    "assessment_model_allowed": {
+      "const": false
+    },
+    "production_approved": {
+      "const": false
+    },
+    "revision_binding": {
+      "const": "consumer_must_pin_trusted_git_revision"
+    },
+    "status": {
+      "const": "review_candidate"
+    },
+    "server_implemented": {
+      "const": false
+    },
+    "version_config_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "readiness_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "compatibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "baseline_revision",
+        "unchanged_existing_contracts",
+        "baseline_sha256"
+      ],
+      "properties": {
+        "baseline_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "unchanged_existing_contracts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "baseline_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "historical_benchmarks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "source_revision",
+        "source_count",
+        "expected_current_drift",
+        "files",
+        "federated_lock_sha256",
+        "federated_repository_count"
+      ],
+      "properties": {
+        "scope": {
+          "const": "frozen_evaluator_benchmark_not_current_retrieval"
+        },
+        "source_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "source_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "expected_current_drift": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "files": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "source_selection.json",
+            "Source_Inventory.json",
+            "chunks.jsonl",
+            "chunk_manifest.json",
+            "task_routing.json"
+          ],
+          "properties": {
+            "source_selection.json": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "Source_Inventory.json": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "chunks.jsonl": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "chunk_manifest.json": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "task_routing.json": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          }
+        },
+        "federated_lock_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "federated_repository_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "profiles": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rag-review",
+        "agent-assistance",
+        "test-manager",
+        "evaluator"
+      ],
+      "properties": {
+        "rag-review": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "path",
+            "sha256",
+            "asset_count"
+          ],
+          "properties": {
+            "path": {
+              "const": "release/rag-review.json"
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "asset_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "agent-assistance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "path",
+            "sha256",
+            "asset_count"
+          ],
+          "properties": {
+            "path": {
+              "const": "release/agent-assistance.json"
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "asset_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "test-manager": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "path",
+            "sha256",
+            "asset_count"
+          ],
+          "properties": {
+            "path": {
+              "const": "release/test-manager.json"
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "asset_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "evaluator": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "path",
+            "sha256",
+            "asset_count"
+          ],
+          "properties": {
+            "path": {
+              "const": "release/evaluator.json"
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "asset_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "catalogue_records",
+        "executable",
+        "proposal_only",
+        "operations",
+        "current_review_sources",
+        "readiness_assets"
+      ],
+      "properties": {
+        "catalogue_records": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "executable": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "proposal_only": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "operations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "current_review_sources": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "readiness_assets": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

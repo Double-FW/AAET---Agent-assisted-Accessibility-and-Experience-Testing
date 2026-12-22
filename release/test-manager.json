@@ -1,0 +1,199 @@
+{
+  "assessment_model_allowed": false,
+  "assets": [
+    {
+      "asset_class": "review_metadata",
+      "path": "catalogue/pilot03_disposition.json",
+      "sha256": "c25377499cbe73b5cf84a33b68f7442c6ee7d919c9e5fa61ec4a9997abec4e61"
+    },
+    {
+      "asset_class": "review_metadata",
+      "path": "catalogue/proposal_relationships.json",
+      "sha256": "b9239a315b9aa252b1a974efd23a2d4dfdfb238ee8c8939afbb4b5610fe8fc65"
+    },
+    {
+      "asset_class": "review_metadata",
+      "path": "catalogue/requirements_mapping.json",
+      "sha256": "07aca3f6d9fb7e3a8651aba613981a65953e6765250db45b929d0c84a5bcae70"
+    },
+    {
+      "asset_class": "review_metadata",
+      "path": "catalogue/selection_profiles.json",
+      "sha256": "19378a105924ab94e60cc7c36649b734e4623446b7a9a11f1aa803dfc0cde616"
+    },
+    {
+      "asset_class": "review_metadata",
+      "path": "catalogue/test_definition_manifest.json",
+      "sha256": "b1c79811b1f0998f8ba2589fbf23577b94bcbfc7d49f64faeb62693a2a0cf56c"
+    },
+    {
+      "asset_class": "review_metadata",
+      "path": "catalogue/test_registry.json",
+      "sha256": "4ab6f41d21e21d5f508229d91a92bf148d008148bedae1a0cdfdfb63ff99346e"
+    },
+    {
+      "asset_class": "operational_guidance",
+      "path": "integration/BROWSER_ASSURANCE.md",
+      "sha256": "a82e357206118177ec498ab2f148597df428b4a7e7d30c8d473c57baf7f7fcdb"
+    },
+    {
+      "asset_class": "operational_guidance",
+      "path": "integration/CROSS_REPOSITORY_RETRIEVAL.md",
+      "sha256": "c674d09b0a49848f7d2abe55a0dcb8167c703b6767fc19728b42a6e22a0bee98"
+    },
+    {
+      "asset_class": "operational_guidance",
+      "path": "integration/EVIDENCE_ASSURANCE.md",
+      "sha256": "ad9b0ad4ba0addd66af0e16d269af4084cb9055beba4db98ba6a1ef628cf0e82"
+    },
+    {
+      "asset_class": "operational_guidance",
+      "path": "integration/FINAL_READINESS.md",
+      "sha256": "02591b2b2d2ef7a1c917881494520d6f971798092dfd1ce147658561bdc48248"
+    },
+    {
+      "asset_class": "operational_guidance",
+      "path": "integration/PILOT_03.md",
+      "sha256": "9933155c189ddb8eeb95af422356a680a86bcaa23d17e95b167ebb49c19b0a67"
+    },
+    {
+      "asset_class": "operational_guidance",
+      "path": "integration/README.md",
+      "sha256": "1e1c02fd7dae40789d0f4111b42456d4fc02ca8ebf2149752bef714a76663208"
+    },
+    {
+      "asset_class": "operational_guidance",
+      "path": "integration/RELEASE_HANDOFF.md",
+      "sha256": "075283f64b0d7654fc2e63226fd42a48c35c5202fbc10ed0e22e3a0614bc1b72"
+    },
+    {
+      "asset_class": "operational_guidance",
+      "path": "integration/TEST_DEFINITIONS_AND_SELECTION.md",
+      "sha256": "75b66aecb08f9f7e9b7c4fa58facafa10f8dd007ebee1ab41f81aee00111c241"
+    },
+    {
+      "asset_class": "operational_guidance",
+      "path": "integration/TEST_MANAGEMENT.md",
+      "sha256": "c740651063b1e08d1978ed9eb5925841da4898104ab03c7f46cb7b31a2d9d8f8"
+    },
+    {
+      "asset_class": "review_metadata",
+      "path": "integration/operation_manifest.json",
+      "sha256": "e7dd8ad58f5dcc74e348d2913888c1498f8a80f57eada02a67660791d6241b98"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/assessment-record-review.schema.json",
+      "sha256": "f1cf471cd4357e34df6fa7f937d765564b01734fa38256996a499e3646c80f90"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/assessment-record.schema.json",
+      "sha256": "51824f3a83544dc55ac2161966503cba5b5885b1b454ace64fc3f8260288c38d"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/calibration-comparison.schema.json",
+      "sha256": "909788bf2351064db5ec473dfed1e8277188a72d302d0b014219c619c2987a77"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/calibration-report.schema.json",
+      "sha256": "2c44ae4a14a70631aee683519db232e100fb0f58cff344c64f291384f8874fb9"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/calibration-request.schema.json",
+      "sha256": "57e29423dc34d531bb65df30e12d4e797a90c200e1da8a0700e18f47902ad974"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/calibration-retest-plan.schema.json",
+      "sha256": "940ce52cd69eff5d9e9625975934ac6b801cbae61429688b0c6433ec92267b72"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/calibration-review.schema.json",
+      "sha256": "2dd698e63662012e29459ad51a62fd2491e527019539b9225dad0e29f5bba22d"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/federated-navigation.schema.json",
+      "sha256": "146feca082e63f1ef1c7be56f09d8a3daeb78d1f55f331d6c35dc13046c33e62"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/integration-catalogue-list.schema.json",
+      "sha256": "3a8c3c1f71329ceaecf82cd036af57cee8b9d9377095d76d781528cc12ae6622"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/integration-citation-check.schema.json",
+      "sha256": "d763889b8a5d17bbb88f1918d12eece1264e85da64bd2ae1bb895f3bbd3f5c8d"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/integration-operation-manifest.schema.json",
+      "sha256": "8debf3d99599aa61d355c53f96ee3703f474539141bdd056b7390a44ebf0864e"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/integration-readiness-manifest.schema.json",
+      "sha256": "44c634640a432f0efc2c56343675b46f61749f825ead276b0b1a7e085efea522"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/integration-request.schema.json",
+      "sha256": "5ea3d943eb7663d3d4a48a12626994d0d69a69df77785c55b5ed4d4b7917e389"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/integration-response.schema.json",
+      "sha256": "60835470b4ef8ffa667d48fc248112e541258c3ba8f67fcb2c69d3392254b8df"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/integration-test-detail.schema.json",
+      "sha256": "7f6529a3280d1d297ae066745d338c9c6a636191fc122d817ceb9e53f7faba2f"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/release-manifest.schema.json",
+      "sha256": "67efbf2394d5a6f4f70ba1ed246c52e4ea6291c9170a3fd0b8cf9b496d88c468"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/release-profile.schema.json",
+      "sha256": "cff6a7e6ad431185b193b7ef7d8530a0029b668a172e65e806a0ffc0e3057185"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/selection-plan.schema.json",
+      "sha256": "179723d491b0b3fb319a3aa1263ad1e018b4697a6505b40eb91c738b6faed5f7"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/selection-request.schema.json",
+      "sha256": "b0e02a766e36ccd519028dd957114cbd519ed2319f49acc29e0848361c08d5ab"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/test-definition-manifest.schema.json",
+      "sha256": "469aa37011911d1b522428cbd6825629bb3c62bac2d73554ef346cbfa77e0e6e"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/test-registry.schema.json",
+      "sha256": "744b72197f5622afcc5a4f4ac3ebd94b198e493c3cc07cab5039e0d8cd8baf57"
+    }
+  ],
+  "audience": "authorised_test_manager",
+  "default_retrieval": false,
+  "ingestion_candidates": false,
+  "package_version": "1.0.0-review.1",
+  "production_approved": false,
+  "profile": "test-manager",
+  "purpose": "routing_and_read_only_review",
+  "revision_binding": "consumer_must_pin_trusted_git_revision",
+  "schema_version": "1.0.0"
+}

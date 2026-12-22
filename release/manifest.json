@@ -1,0 +1,63 @@
+{
+  "assessment_model_allowed": false,
+  "compatibility": {
+    "baseline_revision": "4ab267a7f926602e66cd57c0e3762da66887fa44",
+    "baseline_sha256": "c7d9a46bbaea817e363f31a8bc958b6220538eb296a76ffcd355b3725f8c44f2",
+    "unchanged_existing_contracts": 20
+  },
+  "counts": {
+    "catalogue_records": 87,
+    "current_review_sources": 2,
+    "executable": 43,
+    "operations": 11,
+    "proposal_only": 44,
+    "readiness_assets": 113
+  },
+  "historical_benchmarks": {
+    "expected_current_drift": [
+      "README.md"
+    ],
+    "federated_lock_sha256": "95da2212d3bb0dd84ec951ae9930b3c5adf786221dd52f6285ff5c642c0cc991",
+    "federated_repository_count": 20,
+    "files": {
+      "Source_Inventory.json": "69df9b1a6031a491d46a208de4cba045d488ab7aada1eac90951fc225b8e6877",
+      "chunk_manifest.json": "06ffdf869673496de41e4530e44834282885b838b8ed60ec14fa75c163ac6090",
+      "chunks.jsonl": "28bae1a044420908d9a9aa2c6a61fa82fb03db5c1bae4c69680fdde744f99129",
+      "source_selection.json": "5cebf61ef41b4aab264edb484a421f3929aa624e7c8d391ceea1d9c7e021baa0",
+      "task_routing.json": "efdff5cd8a8ddf67afe68568b7e0f83eaaea4cfc9ecb6e1e9eca577e52ba359d"
+    },
+    "scope": "frozen_evaluator_benchmark_not_current_retrieval",
+    "source_count": 8,
+    "source_revision": "5ed78f6487f92261fa6df5c0681893301f794e2e"
+  },
+  "package_version": "1.0.0-review.1",
+  "production_approved": false,
+  "profiles": {
+    "agent-assistance": {
+      "asset_count": 3,
+      "path": "release/agent-assistance.json",
+      "sha256": "01666bbb92e9c32b8a032fc1b27ac3be6dd179d83f3319b36bf96843f426785d"
+    },
+    "evaluator": {
+      "asset_count": 71,
+      "path": "release/evaluator.json",
+      "sha256": "9d022cad6b56224e9c55488f84ad2334e348820b6ef9b91c76944a0cfce83cc2"
+    },
+    "rag-review": {
+      "asset_count": 2,
+      "path": "release/rag-review.json",
+      "sha256": "8e8437efef0c10405982887ee25e2b9070477ee3f72d3f07e1d98078149bfb17"
+    },
+    "test-manager": {
+      "asset_count": 37,
+      "path": "release/test-manager.json",
+      "sha256": "cdc935d3aed8f34dfebd270b997330e7af1977ef77bef9958d030367dffe6c1b"
+    }
+  },
+  "readiness_sha256": "7a0e8557007405d4954d58df943a75533632ed056d6d697bb759739a024aaca1",
+  "revision_binding": "consumer_must_pin_trusted_git_revision",
+  "schema_version": "1.0.0",
+  "server_implemented": false,
+  "status": "review_candidate",
+  "version_config_sha256": "b54d9e0e8938544440b1840ab22a071c7fdf9cbd624879837e194a736dc85dcc"
+}

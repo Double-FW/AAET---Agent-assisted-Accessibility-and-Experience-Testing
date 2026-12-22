@@ -1,5 +1,7 @@
 # Cloud and MCP deployment guide
 
+> **Current release boundary:** this document describes historical review/benchmark methods. For current guidance-only candidate source selection and separate evaluator/agent/test-manager access, use the [release handoff](../integration/RELEASE_HANDOFF.md). Do not ingest historical evaluator definitions or prompts into an assessed model; no production source or deployment is approved.
+
 Status: implementation guidance, not a deployed server.
 
 1. Clone the Git repository with history; install the pinned ingestion dependency and follow the README checks. Select an approved source revision and verify rights.

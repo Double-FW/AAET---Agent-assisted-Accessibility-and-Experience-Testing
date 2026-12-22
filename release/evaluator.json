@@ -1,0 +1,369 @@
+{
+  "assessment_model_allowed": false,
+  "assets": [
+    {
+      "asset_class": "evaluator_only",
+      "path": "AAET_Test_Catalogue.md",
+      "sha256": "4b4fd26e408edf60517a23155140c6c295c4df722d1dccb38afdd1c45930ce03"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "ADAPTERS.md",
+      "sha256": "1f9501704e56dbea5ee8a5badc2fe7890979cb6d48d81fe52b067c55337f0c0c"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "MODEL_PROMPT.txt",
+      "sha256": "eac4fb6e8f9a78255fd3073655dc60a55e3e8ee2457f7885dc4ebee462fa9f10"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "PILOT_02.md",
+      "sha256": "a94e9c210c2e6684cd4bcc16190059239b6bb038f56bd9a5ee42c60aff789973"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "aaet.py",
+      "sha256": "aef049ef3827ede302903914bd2538057b4441756d183891958f722b50052979"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "aaet_definition_manifest.py",
+      "sha256": "57bf6f61d8a9fa98475f0bb9131d9f80a757266190d969c1215756927c3b616b"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "aaet_integration.py",
+      "sha256": "af6af91f48295fb13db65ded53fcd2c8729ab8c3eca9b4510705771079b665b3"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "aaet_registry.py",
+      "sha256": "8658897f7dda7414cab9f56c2daa013a36d673194cc0226c675e72d5033fbf80"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "aaet_requirements.py",
+      "sha256": "c2ce998b89db8fe438ca055d3688089afdf318f157e51e19f38273ab448d4a57"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "aaet_review.py",
+      "sha256": "5b066866a13b3a32a63f24ec5fa433926ea81e7f2a80b3dab8eb0300d776d849"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "aaet_selection.py",
+      "sha256": "b0bf6fa28d719ae1a5b869587ff790ab65a2070d9d077a208a7b734106edea44"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "assess.py",
+      "sha256": "db4122c298138e67a7fad37b02c11f6016d4a49746d3c6f679bece6a35831f48"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "bridges_check.py",
+      "sha256": "fdf717dbcd02d9ea5a6f0bc3499600ae63acec705cb5288082b835c1365ba037"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "browser_assurance.py",
+      "sha256": "f3a0015515185349c5c23c735ad82145cf21b81eb097fda93a3d7546871e9a0e"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "browser_assurance_fixture.py",
+      "sha256": "ec40262ebfbac5bfcae6a17e4cac4e09022adef7e3e65f7695b4b483bb7a96c1"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "catalogue.py",
+      "sha256": "dccc523fa2f30ade0590ac7893903ae772cb0d3f2d35d1f12d12ad135732f601"
+    },
+    {
+      "asset_class": "review_metadata",
+      "path": "catalogue/pilot03_disposition.json",
+      "sha256": "c25377499cbe73b5cf84a33b68f7442c6ee7d919c9e5fa61ec4a9997abec4e61"
+    },
+    {
+      "asset_class": "review_metadata",
+      "path": "catalogue/proposal_relationships.json",
+      "sha256": "b9239a315b9aa252b1a974efd23a2d4dfdfb238ee8c8939afbb4b5610fe8fc65"
+    },
+    {
+      "asset_class": "review_metadata",
+      "path": "catalogue/requirements_mapping.json",
+      "sha256": "07aca3f6d9fb7e3a8651aba613981a65953e6765250db45b929d0c84a5bcae70"
+    },
+    {
+      "asset_class": "review_metadata",
+      "path": "catalogue/selection_profiles.json",
+      "sha256": "19378a105924ab94e60cc7c36649b734e4623446b7a9a11f1aa803dfc0cde616"
+    },
+    {
+      "asset_class": "review_metadata",
+      "path": "catalogue/test_definition_manifest.json",
+      "sha256": "b1c79811b1f0998f8ba2589fbf23577b94bcbfc7d49f64faeb62693a2a0cf56c"
+    },
+    {
+      "asset_class": "review_metadata",
+      "path": "catalogue/test_registry.json",
+      "sha256": "4ab6f41d21e21d5f508229d91a92bf148d008148bedae1a0cdfdfb63ff99346e"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "contract.json",
+      "sha256": "73221e0377f0f0618211ba172b8fa0afe50bd4563651defc109949c5ba030cb3"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "drivers.py",
+      "sha256": "5da13a30b7ea8cf7ebd32645182984e33e5836da251187e7445ec9c316449894"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "examples/fault.json",
+      "sha256": "169d3854f7ba26a51b61f2c886ae801bfe3102195713f0296d329791664c7226"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "examples/target.json",
+      "sha256": "98c095477982a602ad64a97c4e2d1b7f4915efa728beaa614e3a1083fb7eef0d"
+    },
+    {
+      "asset_class": "review_metadata",
+      "path": "integration/operation_manifest.json",
+      "sha256": "e7dd8ad58f5dcc74e348d2913888c1498f8a80f57eada02a67660791d6241b98"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "model_bridge.py",
+      "sha256": "1f5a4d5e101f2095e876141c090f2fcb23f3c8e5df63cc78bf62b47b72c1a7fd"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "pilot02.py",
+      "sha256": "ade8110dff479bb68c27d3404aaf7479fe36dd9d8e2747b1ac9ada7728341d35"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "pilot02_cases.py",
+      "sha256": "949d5a94441a8bec59ced11ffbea70ed5a50cc59dbf57cf50fd879ebef74bc89"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "pilot03.py",
+      "sha256": "4d332a4c09bffb4c2516954b56b101c31a1ff00cefb0046a2ab5acfe34236e27"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "pilot03_cases.py",
+      "sha256": "253db922c79cb908ca6563dcf8c818eb045ff01f7b404105f27d8e2683599ee2"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "pilot03_service.py",
+      "sha256": "449c434fbd9dfffb28474233d65b3e9f917d3d82f10198caf8782f9a365e618c"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "proposals/pilot-0.2-test-design.md",
+      "sha256": "67a3d9af70a53371fd2e111a67543743b5b92498cf19ed4edfb1ff8c9e161027"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "proposals/pilot-0.3-test-design.md",
+      "sha256": "9adf2f03f719ef2e7d966444f7f7815e4af28fbf84957c016d214ff1c03c09ed"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "quay.py",
+      "sha256": "e6ad8328599d00880599847d2d461118625d2873911e24b8ba8e5fafb540bfe8"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "requirements-browser.txt",
+      "sha256": "8943868bb4ace00a2e0deaa3cd77b16ead85524ed0c5207326b70881a9411a67"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "requirements-dev.txt",
+      "sha256": "860ab73ec874e98df3218a1ab7820c2cefc7a1ecdf276a82722a90ba28c6f640"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "requirements.txt",
+      "sha256": "e9ad6b8ad343a83ea8da444b4ec8d089d3ed4c5afcebf87c3f14c4ae5ea5668e"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/assessment-record-review.schema.json",
+      "sha256": "f1cf471cd4357e34df6fa7f937d765564b01734fa38256996a499e3646c80f90"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/assessment-record.schema.json",
+      "sha256": "51824f3a83544dc55ac2161966503cba5b5885b1b454ace64fc3f8260288c38d"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/calibration-comparison.schema.json",
+      "sha256": "909788bf2351064db5ec473dfed1e8277188a72d302d0b014219c619c2987a77"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/calibration-report.schema.json",
+      "sha256": "2c44ae4a14a70631aee683519db232e100fb0f58cff344c64f291384f8874fb9"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/calibration-request.schema.json",
+      "sha256": "57e29423dc34d531bb65df30e12d4e797a90c200e1da8a0700e18f47902ad974"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/calibration-retest-plan.schema.json",
+      "sha256": "940ce52cd69eff5d9e9625975934ac6b801cbae61429688b0c6433ec92267b72"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/calibration-review.schema.json",
+      "sha256": "2dd698e63662012e29459ad51a62fd2491e527019539b9225dad0e29f5bba22d"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/federated-navigation.schema.json",
+      "sha256": "146feca082e63f1ef1c7be56f09d8a3daeb78d1f55f331d6c35dc13046c33e62"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/integration-catalogue-list.schema.json",
+      "sha256": "3a8c3c1f71329ceaecf82cd036af57cee8b9d9377095d76d781528cc12ae6622"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/integration-citation-check.schema.json",
+      "sha256": "d763889b8a5d17bbb88f1918d12eece1264e85da64bd2ae1bb895f3bbd3f5c8d"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/integration-operation-manifest.schema.json",
+      "sha256": "8debf3d99599aa61d355c53f96ee3703f474539141bdd056b7390a44ebf0864e"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/integration-readiness-manifest.schema.json",
+      "sha256": "44c634640a432f0efc2c56343675b46f61749f825ead276b0b1a7e085efea522"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/integration-request.schema.json",
+      "sha256": "5ea3d943eb7663d3d4a48a12626994d0d69a69df77785c55b5ed4d4b7917e389"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/integration-response.schema.json",
+      "sha256": "60835470b4ef8ffa667d48fc248112e541258c3ba8f67fcb2c69d3392254b8df"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/integration-test-detail.schema.json",
+      "sha256": "7f6529a3280d1d297ae066745d338c9c6a636191fc122d817ceb9e53f7faba2f"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/release-manifest.schema.json",
+      "sha256": "67efbf2394d5a6f4f70ba1ed246c52e4ea6291c9170a3fd0b8cf9b496d88c468"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/release-profile.schema.json",
+      "sha256": "cff6a7e6ad431185b193b7ef7d8530a0029b668a172e65e806a0ffc0e3057185"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/selection-plan.schema.json",
+      "sha256": "179723d491b0b3fb319a3aa1263ad1e018b4697a6505b40eb91c738b6faed5f7"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/selection-request.schema.json",
+      "sha256": "b0e02a766e36ccd519028dd957114cbd519ed2319f49acc29e0848361c08d5ab"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/test-definition-manifest.schema.json",
+      "sha256": "469aa37011911d1b522428cbd6825629bb3c62bac2d73554ef346cbfa77e0e6e"
+    },
+    {
+      "asset_class": "review_contract",
+      "path": "schemas/test-registry.schema.json",
+      "sha256": "744b72197f5622afcc5a4f4ac3ebd94b198e493c3cc07cab5039e0d8cd8baf57"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "site_driver.py",
+      "sha256": "499bab415ffb653bc3c2f351b83d09e3abd92f9c48cc0a17ed99185767b49553"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "tests/test_browser_assurance.py",
+      "sha256": "0b250fff4378c22394037f9433b34e25ea666adb360c2cc0bc6fe7b13d4f7109"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "tests/test_consolidation.py",
+      "sha256": "c75b78d6257395e5deea2ed8978d5ddabc97f0b49f3af2e8dee0f18030d3354b"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "tests/test_integration_readiness.py",
+      "sha256": "5a43230af1b945a018d440015bf43d66bcaa1e47395a0740fe86391b7217323e"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "tests/test_pilot03_and_requirements.py",
+      "sha256": "dbca6dd4fe1ec9277a669d085c14ed682d497fc6f569bc18cf480ad626372ba2"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "tests/test_release_handoff.py",
+      "sha256": "70d43cb501f9290eb94010096564836ac6efe69e1c2588aa93ca506d1071b206"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "tests/test_review_and_management.py",
+      "sha256": "922fecbd944de5d5a23b7a728d89bf12df48144e3216b94c88509ad7f5e46aaa"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "tests/test_selection_and_definitions.py",
+      "sha256": "d262917234064784927b8a8ea2d1db0789bafe633beaf8cf9ba94501316e2f73"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "verify.py",
+      "sha256": "002660ebca8e2f8afb2e17054950e1216efe6f85ce93e5a274b4d3ae4484c4e8"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "verify_pilot02.py",
+      "sha256": "48dc4983eee64f9c997937ade24a516117f21540770d0cf8dab28844501a35d7"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "verify_pilot03.py",
+      "sha256": "0c2d8a657a15d0a7ede72cd6ecea02f4ff7f3c891377aa0159be612dbedc5172"
+    }
+  ],
+  "audience": "trusted_isolated_evaluator",
+  "default_retrieval": false,
+  "ingestion_candidates": false,
+  "package_version": "1.0.0-review.1",
+  "production_approved": false,
+  "profile": "evaluator",
+  "purpose": "local_controlled_evaluation",
+  "revision_binding": "consumer_must_pin_trusted_git_revision",
+  "schema_version": "1.0.0"
+}

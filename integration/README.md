@@ -6,6 +6,7 @@ This is a review-only pilot knowledge and calibration package. It is not a runni
 
 | Task | Entry point |
 | --- | --- |
+| Prepare versioned profile-specific distribution | [Release handoff](RELEASE_HANDOFF.md) and [release manifest](../release/manifest.json) |
 | Discover any implemented case or candidate | [Generated registry](../catalogue/test_registry.json): exact IDs, scope, canonical source, status and limitations |
 | Calibrate all three implemented methods | `python aaet.py verify` then `python aaet.py run --output trial.json` |
 | Select an individual record | `python aaet.py catalogue --id I02`; `python aaet.py catalogue --id S19` |
