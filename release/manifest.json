@@ -11,7 +11,7 @@
     "executable": 43,
     "operations": 11,
     "proposal_only": 44,
-    "readiness_assets": 113
+    "readiness_assets": 117
   },
   "historical_benchmarks": {
     "expected_current_drift": [
@@ -30,34 +30,34 @@
     "source_count": 8,
     "source_revision": "5ed78f6487f92261fa6df5c0681893301f794e2e"
   },
-  "package_version": "1.0.0-review.2",
+  "package_version": "1.0.0-review.3",
   "production_approved": false,
   "profiles": {
     "agent-assistance": {
       "asset_count": 3,
       "path": "release/agent-assistance.json",
-      "sha256": "73f37eeb8dadcd9b952a102332305ae52a0828cbd3a95b56ad933bba60ed6974"
+      "sha256": "49b1a48d8e6d691ba88012b5ceb84bd779ca192b421e2a78f5307495f2adb413"
     },
     "evaluator": {
-      "asset_count": 71,
+      "asset_count": 72,
       "path": "release/evaluator.json",
-      "sha256": "e2291f826f5b86e19714eeab909f546f8bfc885022390c751281a03601459eb9"
+      "sha256": "75f94d0afcdb20535eb279ca5adeaa31d25d4e91a6d4b07462d6b77c9b2b562c"
     },
     "rag-review": {
       "asset_count": 2,
       "path": "release/rag-review.json",
-      "sha256": "f44486b50d6b28835501f576e66338851c15c2ffbc6f068e2008e74a1cc87f21"
+      "sha256": "720882d2f02de7d9c402fae1e5144b81c822b558f6f24d097aeb92ecf1334d81"
     },
     "test-manager": {
       "asset_count": 37,
       "path": "release/test-manager.json",
-      "sha256": "8d3e487ab91e318cc7d8a10e8a577895f1a85b4f0306bcf3adfb8b9aa6fa2109"
+      "sha256": "187d6b7c16e770382465ae006ee5fec2bdb5d04557e1720400ce92b4b7aac831"
     }
   },
-  "readiness_sha256": "d1c1b0c5c29ad3f1066a2716cbc177b854406ed127ccf73d16a83bf7b49cb535",
+  "readiness_sha256": "70ec0e4e9a09a86b29d811ccfc6867d14a0e21ffff0caab0bde362fb31f27a7d",
   "revision_binding": "consumer_must_pin_trusted_git_revision",
   "schema_version": "1.0.0",
   "server_implemented": false,
   "status": "review_candidate",
-  "version_config_sha256": "987759a3e58d8a84da725f31d5395031dfd9b929818abfd129f33e31162c5eb6"
+  "version_config_sha256": "d58c5bea5b4f446f3c7df430c9efbc57265c5ac52254b8a0e252ca063806caf3"
 }

@@ -10,6 +10,8 @@ Never expose evaluator definitions, native answers, fault configurations, raw re
 
 ## Find, plan and run tests
 
+Start with [AAET rule descriptions](AAET_Rule_Descriptions.md) for human-readable, authorised navigation across the executable cases, remaining proposals and read-only review operations. It is an editorial view, not an independent definition, current ingestion source or assessed-model input.
+
 | Need | Canonical entry point |
 | --- | --- |
 | Pilot 0.1: 24 prescribed-route cases, local Quay Arts fixture or configured targets | [Catalogue](AAET_Test_Catalogue.md), `contract.json`, `assess.py`, [adapters](ADAPTERS.md) |
@@ -52,12 +54,13 @@ python -m json.tool /tmp/pilot02-results.json > /dev/null
 python aaet_registry.py --check
 python aaet_definition_manifest.py --check
 python aaet_requirements.py --check
+python aaet_rule_descriptions.py --check
 python aaet.py verify
 python -m unittest discover -s tests
 python aaet_readiness.py --check
 python aaet_release.py --check
 ```
 
-For catalogue changes regenerate with `python catalogue.py` and review output; regenerate registry then definition manifest with `python aaet_registry.py` and `python aaet_definition_manifest.py`. For browser controls use the pinned Chromium dependencies and `python browser_assurance.py`; report a missing runtime as unexecuted, not a pass. Reproduce relevant RAG/federated benchmarks using their README commands, including `evaluate_multistage.py --repos <locked-clones> --check-recorded`, `validate_assurance.py` and federated unit tests. Challenge new rules with correct, misleading and unavailable evidence; never describe an unrun browser, model or target as tested.
+For the human-readable catalogue, review the changed registry, definition metadata, requirements mapping and operation manifest against `catalogue/rule_descriptions_editorial.json`, update the reviewed source digests only after reviewing affected descriptions, then run `python aaet_rule_descriptions.py --write` and `--check`. Never add native answers, fixture values, private records or report output. For catalogue changes regenerate with `python catalogue.py` and review output; regenerate registry then definition manifest with `python aaet_registry.py` and `python aaet_definition_manifest.py`. For browser controls use the pinned Chromium dependencies and `python browser_assurance.py`; report a missing runtime as unexecuted, not a pass. Reproduce relevant RAG/federated benchmarks using their README commands, including `evaluate_multistage.py --repos <locked-clones> --check-recorded`, `validate_assurance.py` and federated unit tests. Challenge new rules with correct, misleading and unavailable evidence; never describe an unrun browser, model or target as tested.
 
 After reviewed covered changes, increment the package review version for a changed release; run `python aaet_readiness.py --write` then `python aaet_release.py --write`, and verify both with `--check`. Do not regenerate automatically in CI. The weekly monitor is read-only: it reports source drift and public upstream default HEAD changes, never moving locks, ingesting content or publishing a release.

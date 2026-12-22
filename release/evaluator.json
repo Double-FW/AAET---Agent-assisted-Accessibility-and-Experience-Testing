@@ -338,6 +338,11 @@
     },
     {
       "asset_class": "evaluator_only",
+      "path": "tests/test_rule_descriptions.py",
+      "sha256": "502fa42997c7f32ad97b2b6dfe0c099a547e91a1251698399cbba60cec28b93f"
+    },
+    {
+      "asset_class": "evaluator_only",
       "path": "tests/test_selection_and_definitions.py",
       "sha256": "d262917234064784927b8a8ea2d1db0789bafe633beaf8cf9ba94501316e2f73"
     },
@@ -360,7 +365,7 @@
   "audience": "trusted_isolated_evaluator",
   "default_retrieval": false,
   "ingestion_candidates": false,
-  "package_version": "1.0.0-review.2",
+  "package_version": "1.0.0-review.3",
   "production_approved": false,
   "profile": "evaluator",
   "purpose": "local_controlled_evaluation",

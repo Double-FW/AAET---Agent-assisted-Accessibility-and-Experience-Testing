@@ -21,6 +21,7 @@ jobs:
           python aaet_registry.py --check
           python aaet_definition_manifest.py --check
           python aaet_requirements.py --check
+          python aaet_rule_descriptions.py --check
           python aaet_readiness.py --check
           if [ "${{ github.event_name }}" = pull_request ]; then
             python aaet_release.py --check --base "${{ github.event.pull_request.base.sha }}"
