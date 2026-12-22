@@ -1,6 +1,6 @@
 # Semantic retrieval trial results — AAET---Agent-assisted-Accessibility-and-Experience-Testing-
 
-Run: 20 December 2026. Local CPU inference using pinned pretrained model files, not simulated embeddings. [Trial protocol](Semantic_Trial.md) · [Machine-readable results](semantic_trial_results.json).
+Run: 20 December 2026. Local CPU inference using pinned pretrained model files, not simulated embeddings. [Trial protocol](Semantic_Trial.md) · [Machine-readable results](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-/blob/24e789da453f989afc69708eca96621b0942b930/RAG%20Server%20Documentation/semantic_trial_results.json).
 
 At the time of the trial, corpus and question hashes matched the then-current lexical baseline. The 22 December 2026 consolidation refreshed the AAET review corpus; this historical semantic trial has not been rerun on that new snapshot. No questions, evidence labels, chunks, regression floors or source selection were modified.
 

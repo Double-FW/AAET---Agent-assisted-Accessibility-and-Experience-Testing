@@ -2,7 +2,7 @@
 
 AAET is a pilot repository for investigating how agents operate services and convey information, alongside research into the experiences of people who direct, receive or are affected by those agents.
 
-**Current package:** [version 1.0.0-review.1](release/manifest.json), a review-only repository handoff, not a production release, a hosted RAG service or an MCP server. The package version is independent of pilot and JSON contract versions.
+**Current package:** [version 1.0.0-review.2](release/manifest.json), a review-only repository handoff, not a production release, a hosted RAG service or an MCP server. The package version is independent of pilot and JSON contract versions.
 
 ## Choose the right entry point
 

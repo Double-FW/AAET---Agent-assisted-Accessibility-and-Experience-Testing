@@ -1,5 +1,24 @@
 # Review package changes
 
+## 1.0.0-review.2 — repository consolidation
+
+- Removes six superseded, reproducible output snapshots from the current tree; the exact previously published bytes remain in Git history.
+- Consolidates agent, retrieval and integration navigation by task rather than implementation batch. The guidance-only review profile takes precedence over the frozen benchmark source selection.
+- Retains the native fault report required to generate the catalogue, all current executable definitions, frozen benchmark inputs and regression floors, existing schemas and permissions. No test, proposal, contract version or source eligibility changes.
+
+### Historical output index
+
+The links below identify the original results at the preceding merged release revision. They are not current test evidence, source candidates or assessed-model inputs. Reproduce a result with its documented matching revision, configuration and command; do not treat these old snapshots as current measurements.
+
+| Historical output | Exact archived file | Bytes |
+| --- | --- | ---: |
+| Earlier clean combined calibration output | [clean.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-/blob/24e789da453f989afc69708eca96621b0942b930/examples/clean.json) | 135,372 |
+| Earlier outage combined calibration output | [outage.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-/blob/24e789da453f989afc69708eca96621b0942b930/examples/outage.json) | 6,897 |
+| Local v2 retrieval evaluation | [eval_v2_results.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-/blob/24e789da453f989afc69708eca96621b0942b930/RAG%20Server%20Documentation/eval_v2_results.json) | 222,634 |
+| Optional semantic trial | [semantic_trial_results.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-/blob/24e789da453f989afc69708eca96621b0942b930/RAG%20Server%20Documentation/semantic_trial_results.json) | 64,193 |
+| 19-domain benchmark results | [results.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-/blob/24e789da453f989afc69708eca96621b0942b930/RAG%20Server%20Documentation/federated/baseline_19/results.json) | 123,184 |
+| 19-to-20-domain comparison | [comparison_19_to_20.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-/blob/24e789da453f989afc69708eca96621b0942b930/RAG%20Server%20Documentation/federated/comparison_19_to_20.json) | 42,570 |
+
 ## 1.0.0-review.1 — first versioned handoff candidate
 
 - Consolidates the original prescribed-route, synthetic-trace and graph/state methods in one review catalogue (87 records; 43 executable and 44 candidates).

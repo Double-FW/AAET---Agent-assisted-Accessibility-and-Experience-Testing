@@ -34,12 +34,12 @@
     {
       "asset_class": "operational_guidance",
       "path": "integration/BROWSER_ASSURANCE.md",
-      "sha256": "a82e357206118177ec498ab2f148597df428b4a7e7d30c8d473c57baf7f7fcdb"
+      "sha256": "1515861fdee5f57208e3307617552c76feca615225d36b353532e6a124a839d4"
     },
     {
       "asset_class": "operational_guidance",
       "path": "integration/CROSS_REPOSITORY_RETRIEVAL.md",
-      "sha256": "c674d09b0a49848f7d2abe55a0dcb8167c703b6767fc19728b42a6e22a0bee98"
+      "sha256": "0123b163d3f9c005260178ab832cbb69dd1157db4635ccb97e64535d4e7e9422"
     },
     {
       "asset_class": "operational_guidance",
@@ -49,17 +49,17 @@
     {
       "asset_class": "operational_guidance",
       "path": "integration/FINAL_READINESS.md",
-      "sha256": "02591b2b2d2ef7a1c917881494520d6f971798092dfd1ce147658561bdc48248"
+      "sha256": "c3a0c3779c21ce86b91248e4c2eafb2525eb659654503a7c43c72ffcf615bd35"
     },
     {
       "asset_class": "operational_guidance",
       "path": "integration/PILOT_03.md",
-      "sha256": "9933155c189ddb8eeb95af422356a680a86bcaa23d17e95b167ebb49c19b0a67"
+      "sha256": "e96c5424cef71b48d31e3186cbcf59532dc45301a3cfaba1aa8b2f01409f8161"
     },
     {
       "asset_class": "operational_guidance",
       "path": "integration/README.md",
-      "sha256": "1e1c02fd7dae40789d0f4111b42456d4fc02ca8ebf2149752bef714a76663208"
+      "sha256": "943b2591eabe6984d392a7a3125980d417118147810b107d1d190f09f12163c8"
     },
     {
       "asset_class": "operational_guidance",
@@ -190,7 +190,7 @@
   "audience": "authorised_test_manager",
   "default_retrieval": false,
   "ingestion_candidates": false,
-  "package_version": "1.0.0-review.1",
+  "package_version": "1.0.0-review.2",
   "production_approved": false,
   "profile": "test-manager",
   "purpose": "routing_and_read_only_review",

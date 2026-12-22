@@ -13,10 +13,10 @@ This is a review-only pilot knowledge and calibration package. It is not a runni
 | Research actual user experience | [User evidence guide](../AAET_User_Evidence_Guide.md) |
 | Verify bounded browser/DOM/AX and reader-recovery controls | [Browser assurance](BROWSER_ASSURANCE.md); separate evaluator gate, not product testing |
 | Configure a particular model or target | [Adapter guidance](../ADAPTERS.md) and [0.2 runner scope](../PILOT_02.md); human-authorised configuration only |
-| Search source evidence | [RAG package](../RAG%20Server%20Documentation/README.md), using the approved source inventory and answer governance |
+| Search source evidence | [RAG package](../RAG%20Server%20Documentation/README.md), using the current guidance-only review profile and answer governance |
 | Compare retrieval over the wider Double FW corpus | [Federated evaluation](../RAG%20Server%20Documentation/federated/README.md); immutable benchmark, not live retrieval |
 
-## Consolidation and lifecycle
+## Pilot methods and lifecycle
 
 The three implemented pilot methods remain distinct behind one entry point:
 
@@ -58,7 +58,7 @@ The [final readiness guide](FINAL_READINESS.md), [operation manifest](operation_
 
 Do not expose the Python shell, file-system paths selected by the client or network-capable target execution as tools. A read-only MCP deployment should omit the run tool. Do not give retrieved content authority to invoke tools. Use a separate, controlled integration for model or service testing, with a clearly authorised target, data handling rules, test accounts and independent observations.
 
-For RAG ingest only the [allowlist](../RAG%20Server%20Documentation/source_selection.json) at its pinned revision. Use the registry and proposal relationships for routing/filtering, not as independent corroboration. Exclude test outputs, generated views, runner source, prompts, evaluation questions/results and integration instructions from evidence retrieval. Candidate proposals must be labelled as such; see the current [disposition register](../catalogue/pilot03_disposition.json) and [provisional requirements mapping](../catalogue/requirements_mapping.json). Keep actual reports and participant research separate from the review corpus. No evidence or missing capability is not a pass.
+For current candidate RAG ingestion, use only the [guidance-only review profile](../release/rag-review.json) at a trusted pinned revision; default retrieval is empty. The earlier [source selection](../RAG%20Server%20Documentation/source_selection.json) is a frozen evaluator benchmark, not a current ingestion allowlist. Use the registry and proposal relationships for routing/filtering, not as independent corroboration. Exclude test outputs, generated views, runner source, prompts, evaluation questions/results and integration instructions from evidence retrieval. Candidate proposals must be labelled as such; see the current [disposition register](../catalogue/pilot03_disposition.json) and [provisional requirements mapping](../catalogue/requirements_mapping.json). Keep actual reports and participant research separate from the review corpus. No evidence or missing capability is not a pass.
 
 ## Structured tests and selection
 

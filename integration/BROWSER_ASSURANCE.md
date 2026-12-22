@@ -1,4 +1,4 @@
-# Batch 7 — automated browser and interface assurance
+# Automated browser and interface assurance
 
 This is a **separate evaluator calibration gate**, not a new set of product test IDs, a WCAG assessment, or an MCP operation. It strengthens confidence in the measurement method before assessing a real service, model or user experience. The 43 executable catalogue cases and 44 remaining proposals retain their existing definitions, evidence requirements and statuses. The original pilots and native report formats are unchanged.
 

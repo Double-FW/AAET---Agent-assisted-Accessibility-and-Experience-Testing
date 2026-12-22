@@ -2,7 +2,7 @@
 import copy
 import json
 import re
-from urllib.parse import unquote
+from urllib.parse import quote, unquote
 import subprocess
 import unittest
 from unittest.mock import Mock, patch
@@ -155,7 +155,14 @@ class ReleaseHandoff(unittest.TestCase):
 
     def test_new_navigation_links_resolve(self):
         for path in ("README.md", "guidance/Testing_and_Evidence.md", "guidance/Agent_Planning.md",
-                     "integration/RELEASE_HANDOFF.md"):
+                     "integration/RELEASE_HANDOFF.md", "AGENTS.md", "integration/README.md",
+                     "RAG Server Documentation/README.md", "RAG Server Documentation/Task_Prompts.md",
+                     "RAG Server Documentation/Evaluation_V2_Results.md",
+                     "RAG Server Documentation/Semantic_Trial_Results.md",
+                     "RAG Server Documentation/federated/README.md",
+                     "RAG Server Documentation/federated/Baseline_Results.md",
+                     "RAG Server Documentation/federated/baseline_19/README.md",
+                     "release/CHANGELOG.md"):
             source = release.ROOT / path
             for link in re.findall(r"\]\(([^)]+)\)", source.read_text(encoding="utf-8")):
                 if "://" in link or link.startswith("#"):
@@ -163,6 +170,26 @@ class ReleaseHandoff(unittest.TestCase):
                 target = source.parent / unquote(link.split("#")[0])
                 with self.subTest(path=path, link=link):
                     self.assertTrue(target.exists())
+
+    def test_archived_outputs_are_not_current_package_assets(self):
+        base = ("https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-"
+                "/blob/24e789da453f989afc69708eca96621b0942b930/")
+        changelog = (release.RELEASE / "CHANGELOG.md").read_text(encoding="utf-8")
+        profile_paths = {asset["path"] for profile in self.profiles.values()
+                         for asset in profile["assets"]}
+        for path in (
+            "examples/clean.json", "examples/outage.json",
+            "RAG Server Documentation/eval_v2_results.json",
+            "RAG Server Documentation/semantic_trial_results.json",
+            "RAG Server Documentation/federated/baseline_19/results.json",
+            "RAG Server Documentation/federated/comparison_19_to_20.json",
+        ):
+            with self.subTest(path=path):
+                self.assertFalse((release.ROOT / path).exists())
+                self.assertNotIn(path, profile_paths)
+                self.assertIn(base + quote(path) + ")", changelog)
+        self.assertTrue((release.ROOT / "examples/fault.json").is_file())
+        self.assertIn("examples/fault.json", profile_paths)
 
     def test_release_files_rebuild_exactly(self):
         outputs = release.build()
