@@ -1,0 +1,201 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Citation locator verification only",
+  "$defs": {
+    "repository": {
+      "type": "string",
+      "pattern": "^Double-FW/[A-Za-z0-9_.-]+$"
+    },
+    "commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "locator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "chunk_id",
+        "repository",
+        "source_revision",
+        "export_revision",
+        "source_id",
+        "scoped_source_id",
+        "canonical_record_id",
+        "source_path",
+        "source_blob",
+        "line_start",
+        "line_end",
+        "structured_pointer",
+        "source_map",
+        "authority",
+        "status",
+        "approval_status",
+        "licence",
+        "selection_role",
+        "permalink"
+      ],
+      "properties": {
+        "chunk_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repository": {
+          "$ref": "#/$defs/repository"
+        },
+        "source_revision": {
+          "$ref": "#/$defs/commit"
+        },
+        "export_revision": {
+          "$ref": "#/$defs/commit"
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scoped_source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonical_record_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_blob": {
+          "$ref": "#/$defs/commit"
+        },
+        "line_start": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "line_end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "structured_pointer": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_map": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "authority": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approval_status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "licence": {
+          "type": "string",
+          "minLength": 1
+        },
+        "selection_role": {
+          "const": "review_only"
+        },
+        "permalink": {
+          "type": "string",
+          "pattern": "^https://github\\.com/Double-FW/[^/]+/blob/[a-f0-9]{40}/.+#L[0-9]+-L[0-9]+$"
+        }
+      }
+    },
+    "route_domain": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "role",
+        "source_revision",
+        "export_revision",
+        "package_path"
+      ],
+      "properties": {
+        "repository": {
+          "$ref": "#/$defs/repository"
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_revision": {
+          "$ref": "#/$defs/commit"
+        },
+        "export_revision": {
+          "$ref": "#/$defs/commit"
+        },
+        "package_path": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "scope",
+    "lock_sha256",
+    "verified_locator_count",
+    "locators",
+    "evidence_sufficiency",
+    "answer_decision"
+  ],
+  "properties": {
+    "scope": {
+      "const": "locator_integrity_only"
+    },
+    "lock_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "verified_locator_count": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20
+    },
+    "locators": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/locator"
+      },
+      "minItems": 1,
+      "maxItems": 20,
+      "uniqueItems": false
+    },
+    "evidence_sufficiency": {
+      "const": "not_assessed"
+    },
+    "answer_decision": {
+      "const": null
+    }
+  }
+}

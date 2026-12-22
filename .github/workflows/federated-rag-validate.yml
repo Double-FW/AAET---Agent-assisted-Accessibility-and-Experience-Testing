@@ -7,6 +7,12 @@ on:
       - 'RAG Server Documentation/eval_retrieval.py'
       - 'schemas/federated-navigation.schema.json'
       - 'integration/CROSS_REPOSITORY_RETRIEVAL.md'
+      - 'integration/FINAL_READINESS.md'
+      - 'integration/operation_manifest.json'
+      - 'integration/readiness_manifest.json'
+      - 'aaet_integration.py'
+      - 'aaet_readiness.py'
+      - 'schemas/integration-*.schema.json'
       - 'requirements-dev.txt'
       - '.github/workflows/federated-rag-validate.yml'
   workflow_dispatch:
@@ -34,3 +40,4 @@ jobs:
           python document_trial.py --repos "$RUNNER_TEMP/double-fw-public" --check-recorded --json "$RUNNER_TEMP/document-trial-results.json"
           python evaluate_complementary.py --repos "$RUNNER_TEMP/double-fw-public" --check-floor
           python validate_navigation.py --repos "$RUNNER_TEMP/double-fw-public"
+          python validate_integration.py --repos "$RUNNER_TEMP/double-fw-public"

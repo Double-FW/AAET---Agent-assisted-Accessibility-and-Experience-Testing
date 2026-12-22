@@ -1,0 +1,530 @@
+{
+  "contract_version": "1.0.0",
+  "scope": "review_only_no_execution",
+  "transport": "not_implemented",
+  "operations": [
+    {
+      "name": "list_tests",
+      "description": "Find bounded pages of executable cases and proposal-only records; not verified coverage.",
+      "access_class": "catalogue_review",
+      "read_only": true,
+      "assessment_model_allowed": false,
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {
+          "ids": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "minItems": 1,
+            "maxItems": 87,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]+[0-9]+$",
+              "maxLength": 30
+            }
+          },
+          "suite": {
+            "enum": [
+              "all",
+              "0.1",
+              "0.2",
+              "0.3"
+            ]
+          },
+          "status": {
+            "enum": [
+              null,
+              "executable_pilot",
+              "proposal_only"
+            ]
+          },
+          "tasks": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100,
+              "pattern": "\\S"
+            },
+            "minItems": 0,
+            "maxItems": 30,
+            "uniqueItems": true
+          },
+          "risks": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100,
+              "pattern": "\\S"
+            },
+            "minItems": 0,
+            "maxItems": 30,
+            "uniqueItems": true
+          },
+          "needs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100,
+              "pattern": "\\S"
+            },
+            "minItems": 0,
+            "maxItems": 30,
+            "uniqueItems": true
+          },
+          "criteria": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100,
+              "pattern": "\\S"
+            },
+            "minItems": 0,
+            "maxItems": 30,
+            "uniqueItems": true
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1500,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10000
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 30
+          }
+        }
+      },
+      "output_schema": "schemas/integration-catalogue-list.schema.json"
+    },
+    {
+      "name": "get_test",
+      "description": "Resolve one exact AAET ID to metadata and original source locators; no answer values.",
+      "access_class": "catalogue_review",
+      "read_only": true,
+      "assessment_model_allowed": false,
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+[0-9]+$",
+            "maxLength": 30
+          }
+        }
+      },
+      "output_schema": "schemas/integration-test-detail.schema.json"
+    },
+    {
+      "name": "draft_selection",
+      "description": "Draft a test selection for human review; never executes.",
+      "access_class": "catalogue_review",
+      "read_only": true,
+      "assessment_model_allowed": false,
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {
+          "ids": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "minItems": 1,
+            "maxItems": 87,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]+[0-9]+$",
+              "maxLength": 30
+            }
+          },
+          "suite": {
+            "enum": [
+              "all",
+              "0.1",
+              "0.2",
+              "0.3"
+            ]
+          },
+          "status": {
+            "enum": [
+              null,
+              "executable_pilot",
+              "proposal_only"
+            ]
+          },
+          "tasks": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100,
+              "pattern": "\\S"
+            },
+            "minItems": 0,
+            "maxItems": 30,
+            "uniqueItems": true
+          },
+          "risks": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100,
+              "pattern": "\\S"
+            },
+            "minItems": 0,
+            "maxItems": 30,
+            "uniqueItems": true
+          },
+          "needs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100,
+              "pattern": "\\S"
+            },
+            "minItems": 0,
+            "maxItems": 30,
+            "uniqueItems": true
+          },
+          "criteria": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100,
+              "pattern": "\\S"
+            },
+            "minItems": 0,
+            "maxItems": 30,
+            "uniqueItems": true
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1500,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        }
+      },
+      "output_schema": "schemas/selection-plan.schema.json"
+    },
+    {
+      "name": "route_task",
+      "description": "Return editorial primary and complementary domain guidance within authorised scope.",
+      "access_class": "federated_review",
+      "read_only": true,
+      "assessment_model_allowed": false,
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "task"
+        ],
+        "properties": {
+          "task": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64,
+            "pattern": "\\S"
+          }
+        }
+      },
+      "output_schema": "schemas/federated-navigation.schema.json"
+    },
+    {
+      "name": "search_guidance",
+      "description": "Return verified citation locators, not passage text or answers.",
+      "access_class": "federated_review",
+      "read_only": true,
+      "assessment_model_allowed": false,
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "query"
+        ],
+        "properties": {
+          "query": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1500,
+            "pattern": "\\S"
+          },
+          "repositories": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^Double-FW/[A-Za-z0-9_.-]+$",
+              "maxLength": 150
+            },
+            "minItems": 1,
+            "maxItems": 20,
+            "uniqueItems": true
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20
+          },
+          "method": {
+            "enum": [
+              "fielded_lexical",
+              "complementary_lexical"
+            ]
+          }
+        }
+      },
+      "output_schema": "schemas/federated-navigation.schema.json"
+    },
+    {
+      "name": "lookup_record",
+      "description": "Resolve exact scoped source/record identifiers; preserve ambiguity.",
+      "access_class": "federated_review",
+      "read_only": true,
+      "assessment_model_allowed": false,
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "identifier"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "source_id",
+              "record_id"
+            ]
+          },
+          "identifier": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200,
+            "pattern": "\\S"
+          },
+          "repository": {
+            "type": "string",
+            "pattern": "^Double-FW/[A-Za-z0-9_.-]+$",
+            "maxLength": 150
+          },
+          "source_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200,
+            "pattern": "\\S"
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10000
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20
+          }
+        }
+      },
+      "output_schema": "schemas/federated-navigation.schema.json"
+    },
+    {
+      "name": "check_citations",
+      "description": "Verify exact locators against authorised pinned Git metadata; not entailment or sufficiency.",
+      "access_class": "federated_review",
+      "read_only": true,
+      "assessment_model_allowed": false,
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "citations"
+        ],
+        "properties": {
+          "citations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "chunk_id",
+                "repository",
+                "source_revision",
+                "source_blob",
+                "line_start",
+                "line_end",
+                "source_id"
+              ],
+              "properties": {
+                "chunk_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 600,
+                  "pattern": "\\S"
+                },
+                "repository": {
+                  "type": "string",
+                  "pattern": "^Double-FW/[A-Za-z0-9_.-]+$",
+                  "maxLength": 150
+                },
+                "source_revision": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{40}$"
+                },
+                "source_blob": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{40}$"
+                },
+                "line_start": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 1000000
+                },
+                "line_end": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 1000000
+                },
+                "source_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "minItems": 1,
+            "maxItems": 20,
+            "uniqueItems": true
+          }
+        }
+      },
+      "output_schema": "schemas/integration-citation-check.schema.json"
+    },
+    {
+      "name": "inspect_report",
+      "description": "Review existing authorised synthetic calibration report metadata.",
+      "access_class": "calibration_review",
+      "read_only": true,
+      "assessment_model_allowed": false,
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "report_id"
+        ],
+        "properties": {
+          "report_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+          }
+        }
+      },
+      "output_schema": "schemas/calibration-review.schema.json"
+    },
+    {
+      "name": "compare_calibration",
+      "description": "Compare two authorised existing calibration reports of matching declared configurations.",
+      "access_class": "calibration_review",
+      "read_only": true,
+      "assessment_model_allowed": false,
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "baseline_report_id",
+          "current_report_id"
+        ],
+        "properties": {
+          "baseline_report_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+          },
+          "current_report_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+          }
+        }
+      },
+      "output_schema": "schemas/calibration-comparison.schema.json"
+    },
+    {
+      "name": "draft_retest",
+      "description": "Draft exact-case retest selection from an existing authorised report; no execution.",
+      "access_class": "calibration_review",
+      "read_only": true,
+      "assessment_model_allowed": false,
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "report_id"
+        ],
+        "properties": {
+          "report_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+          }
+        }
+      },
+      "output_schema": "schemas/calibration-retest-plan.schema.json"
+    },
+    {
+      "name": "review_assessment_record",
+      "description": "Check declared structure and evidence links in an authorised private assessment ledger; no decision authority.",
+      "access_class": "private_assessment_review",
+      "read_only": true,
+      "assessment_model_allowed": false,
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "record_id"
+        ],
+        "properties": {
+          "record_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+          }
+        }
+      },
+      "output_schema": "schemas/assessment-record-review.schema.json"
+    }
+  ]
+}

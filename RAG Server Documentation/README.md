@@ -51,3 +51,7 @@ The [test-management guide](../integration/TEST_MANAGEMENT.md) provides separate
 ## Task-based cross-repository navigation
 
 The [cross-repository test-management guide](../integration/CROSS_REPOSITORY_RETRIEVAL.md) adds editorial task routes, scoped exact-ID lookup, citation locators and a selectable experimental ranking method across the same frozen public corpus. The route metadata, tool contracts and evaluation outputs are not source evidence. The verified metadata projection retains original repository, source revision, blob, span, declared status, approval and authority without repeating passage text or answer values. The local AAET source allowlist, generated chunks and source pin are unchanged; the historical federated pin is not silently refreshed. See the [measured trial](federated/Complementary_Results.md) for both improvements and remaining evidence gaps.
+
+## Final integration boundary
+
+The [final readiness guide](../integration/FINAL_READINESS.md) specifies the local review-only operation contracts and checked package fingerprint. A future host must enforce independent access control, isolate the assessment model from the review corpus and evaluator, validate citation identity and independently review evidence sufficiency. The reference returns metadata-only locators and no answer decision. The operation manifest, integration schemas and readiness fingerprint are not additional RAG source evidence. The historical locks, current local source selection and generated chunks are unchanged.
