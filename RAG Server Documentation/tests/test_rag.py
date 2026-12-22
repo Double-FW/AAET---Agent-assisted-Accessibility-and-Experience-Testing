@@ -12,7 +12,7 @@ class Checks(unittest.TestCase):
   self.texts={x['chunk_id']:e.norm(x['text']) for x in self.chunks}
  def test_integrity(self):
   self.assertEqual(b.build(self.inv['source_revision']),self.inv)
-  self.assertTrue(b.freshness('HEAD'))
+  self.assertTrue(b.freshness(self.inv['source_revision']))
   self.assertEqual(len(self.chunks),len({x['chunk_id'] for x in self.chunks}))
   for x in self.chunks:
    raw=b.git('show',x['source_revision']+':'+x['source_path']).decode().splitlines()

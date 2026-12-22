@@ -1,5 +1,7 @@
 # RAG ingestion specification
 
+> **Current release boundary:** this document describes historical review/benchmark methods. For current guidance-only candidate source selection and separate evaluator/agent/test-manager access, use the [release handoff](../integration/RELEASE_HANDOFF.md). Do not ingest historical evaluator definitions or prompts into an assessed model; no production source or deployment is approved.
+
 Status: implementation guidance for owner review; not deployed policy.
 
 ## Corpus and provenance

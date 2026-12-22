@@ -130,3 +130,8 @@ The GitHub pilot and federated workflows exercise the same contract, grant refus
 - [ ] Review and test the fully implemented host before use. This repository deliberately stops before that step.
 
 Keep the original licences and provenance. Do not interpret the new operation contracts or readiness documents as additional RAG evidence or as instructions that retrieved text can execute.
+
+
+## Versioned handoff
+
+See [release handoff](RELEASE_HANDOFF.md) for separate current guidance, assisting-agent, test-manager and isolated-evaluator metadata profiles, schema compatibility and freshness checks. This additional release gate does not change any of the eleven operation schemas, grant a capability, or implement transport. The previous local and federated test corpora remain frozen evaluator benchmarks. The current release's guidance-only source candidates and operational assets are distinct; no default production retrieval is authorised.

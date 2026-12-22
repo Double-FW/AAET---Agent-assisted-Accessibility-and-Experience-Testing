@@ -1,0 +1,41 @@
+{
+  "assessment_model_allowed": false,
+  "assets": [
+    {
+      "asset_class": "canonical_guidance",
+      "authority": "pilot_guidance_not_assessment_evidence",
+      "declared_source_status": "unknown",
+      "path": "AAET_User_Evidence_Guide.md",
+      "selection_role": "review_only",
+      "sha256": "aa269068bcd8e929311a86872436f74086d0a650dd2f9bb44c5365eef0dc7e76",
+      "source_id": "AAET-S001"
+    },
+    {
+      "asset_class": "canonical_guidance",
+      "authority": "pilot_guidance_not_assessment_evidence",
+      "declared_source_status": "review guidance",
+      "path": "guidance/Agent_Planning.md",
+      "selection_role": "review_only",
+      "sha256": "78b1bf9dd9339d13090a15baf7c4c5a71f11ba0551099dfffb4304557c34de29",
+      "source_id": "AAET-G002"
+    },
+    {
+      "asset_class": "canonical_guidance",
+      "authority": "pilot_guidance_not_assessment_evidence",
+      "declared_source_status": "review guidance for the pilot programme",
+      "path": "guidance/Testing_and_Evidence.md",
+      "selection_role": "review_only",
+      "sha256": "b78127d2af6c08ad4d377a45a08a2919c4ab588c65739427a2e7263565559bbe",
+      "source_id": "AAET-G001"
+    }
+  ],
+  "audience": "authorised_assisting_agent",
+  "default_retrieval": false,
+  "ingestion_candidates": false,
+  "package_version": "1.0.0-review.1",
+  "production_approved": false,
+  "profile": "agent-assistance",
+  "purpose": "planning_guidance_only",
+  "revision_binding": "consumer_must_pin_trusted_git_revision",
+  "schema_version": "1.0.0"
+}

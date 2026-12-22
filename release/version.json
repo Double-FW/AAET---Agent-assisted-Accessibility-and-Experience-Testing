@@ -1,0 +1,9 @@
+{
+  "package_version": "1.0.0-review.1",
+  "status": "review_candidate",
+  "previous_baseline": "4ab267a7f926602e66cd57c0e3762da66887fa44",
+  "historical_expected_drift": [
+    "README.md"
+  ],
+  "historical_drift_reason": "The current root README describes three implemented pilots and the release profiles; the original source locator remains valid only at its pinned benchmark revision."
+}

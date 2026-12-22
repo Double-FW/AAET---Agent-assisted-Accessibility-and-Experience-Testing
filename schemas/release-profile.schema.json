@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "package_version",
+    "assessment_model_allowed",
+    "production_approved",
+    "revision_binding",
+    "profile",
+    "audience",
+    "purpose",
+    "default_retrieval",
+    "ingestion_candidates",
+    "assets"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "package_version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)-review\\.([1-9][0-9]*)$"
+    },
+    "assessment_model_allowed": {
+      "const": false
+    },
+    "production_approved": {
+      "const": false
+    },
+    "revision_binding": {
+      "const": "consumer_must_pin_trusted_git_revision"
+    },
+    "profile": {
+      "enum": [
+        "rag-review",
+        "agent-assistance",
+        "test-manager",
+        "evaluator"
+      ]
+    },
+    "audience": {
+      "enum": [
+        "authorised_guidance_reviewer",
+        "authorised_assisting_agent",
+        "authorised_test_manager",
+        "trusted_isolated_evaluator"
+      ]
+    },
+    "purpose": {
+      "enum": [
+        "current_guidance_source_candidates",
+        "planning_guidance_only",
+        "routing_and_read_only_review",
+        "local_controlled_evaluation"
+      ]
+    },
+    "default_retrieval": {
+      "const": false
+    },
+    "ingestion_candidates": {
+      "type": "boolean"
+    },
+    "assets": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "sha256",
+          "asset_class"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "asset_class": {
+            "enum": [
+              "canonical_guidance",
+              "operational_guidance",
+              "review_metadata",
+              "review_contract",
+              "evaluator_only"
+            ]
+          },
+          "source_id": {
+            "type": "string",
+            "pattern": "^AAET-[SG][0-9]{3}$"
+          },
+          "selection_role": {
+            "const": "review_only"
+          },
+          "authority": {
+            "const": "pilot_guidance_not_assessment_evidence"
+          },
+          "declared_source_status": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

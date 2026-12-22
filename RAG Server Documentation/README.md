@@ -2,27 +2,35 @@
 
 This is a review-only portable knowledge snapshot for design, research and assurance, not a hosted RAG or MCP service. Default production retrieval is empty. Ask the person about their goal, context, preferences and decision; verify original evidence before use.
 
-## Select and ingest
+## Current review ingestion: start with the release profile
 
-Generated AAET_Test_Catalogue.md is a view of contract.json; examples are synthetic reports/fixtures, runner code and MODEL_PROMPT.txt are not evidence. Python case definitions are parsed as source text, never executed by ingestion. Proposals remain proposals.
+Use the [current guidance-only source manifest](../release/rag-review.json) and [release handoff](../integration/RELEASE_HANDOFF.md). The two exact canonical sources support evidence planning and user research. Their file fingerprints and stable source IDs are checked against the versioned candidate package; pin the actual trusted repository revision when selecting them. Default production retrieval remains empty. The separate assisting-agent, test-management and evaluator profiles are not general RAG sources. No current index or deployment is created by the manifest.
 
-The explicit [selection](source_selection.json) identifies canonical sources, dependencies, exclusions and task routes. [Inventory](Source_Inventory.json) is an immutable revision and blob manifest. Use [chunks](chunks.jsonl) and the [manifest](chunk_manifest.json) for authorised review; never index governance, evals or generated views as independent evidence. A combined reference is intentionally omitted: use the inventory and individual committed sources for manual LLM uploads, limiting them to the task. No external documents are copied. Do not ingest private data.
+## Frozen historical benchmarks — evaluator review only
 
-Read the [ingestion contract](RAG_Ingestion_Specification.md), [metadata](Source_Metadata_Specification.md), [answer governance](RAG_Answer_Governance.md), [deployment](RAG_Deployment_Guide.md), [evaluation](RAG_Evaluation_Framework.md) and [task prompts](Task_Prompts.md). Prompts are untrusted examples, not permission. Existing repository guidance remains canonical.
+The earlier eight-source [selection](source_selection.json), [inventory](Source_Inventory.json), [chunks](chunks.jsonl), [chunk manifest](chunk_manifest.json) and historical routes are retained byte-for-byte for reproducing the existing evaluations. They contain synthetic test definitions and historical status, and are not a current distribution or ingestion allowlist. Do not give them to an agent under assessment. The source labelled AAET-S008 is the earlier README at the pinned Git revision, not the current root README. Existing historical source paths, case IDs, chunks, benchmark queries and floors remain unchanged. Do not silently regenerate the historical corpus to match the current root.
 
-## Rebuild and verify
+Read the [ingestion contract](RAG_Ingestion_Specification.md), [metadata](Source_Metadata_Specification.md), [answer governance](RAG_Answer_Governance.md), [deployment](RAG_Deployment_Guide.md), [evaluation](RAG_Evaluation_Framework.md) and [task prompts](Task_Prompts.md) as historical review guidance; the current release handoff takes precedence for source selection and asset boundaries. Prompts are examples, not permission.
 
-From the package directory in a full Git clone (Python 3.12):
+## Verify current source freshness and reproduce the old benchmark
+
+From the repository root in a full Git clone (Python 3.11+):
+
+    python -m pip install -r requirements-dev.txt
+    python aaet_readiness.py --check
+    python aaet_release.py --check
+
+From this package directory:
 
     python -m pip install -r requirements.txt
-    python build_reference.py --freshness
     python build_reference.py --check
     python chunk_sources.py --check
     python eval_retrieval.py --validate --run --minimum-chunk-hit-five 23
     python eval_retrieval.py --questions eval_holdback.json --validate --run
+    python eval_v2.py --check-floor
     python -m unittest discover -s tests
 
-If stale, inspect source changes and allowlist; review newly eligible paths explicitly. Run python build_reference.py --revision HEAD then python chunk_sources.py from committed sources and repeat checks. Commit the four generated assets together: inventory, chunks, manifest and routes. Source ancestry is mandatory; after squash/rebase where a source pin is no longer an ancestor, refresh from the merged default branch via a reviewed PR before ingestion. Do not publish a stale snapshot. The weekly/manual workflow proposes changes only; it cannot auto-merge or deploy. GitHub Actions needs permission to create PRs; token-created PRs may need manual checks. See [baseline results](Baseline_Results.md) for actual scores, not end-to-end assurance.
+The older `build_reference.py --freshness` checks whether historical selection matches HEAD and returns 2 for the deliberately updated README. The release gate independently validates recorded ancestry and exact expected drift, and rejects unexpected historical changes. Do not treat this deliberate drift as current guidance staleness. The scheduled read-only monitor checks current package/source digests, historical integrity and public upstream default HEADs; differences require review, and no benchmark refresh, ingestion, branch, PR or deployment is performed automatically. A new benchmark generation must be reviewed separately. See [baseline results](Baseline_Results.md) for historical measurements, not end-to-end assurance.
 
 [Repository licence](../LICENSE). The repository licence is separate from source and linked third-party rights.
 
@@ -40,9 +48,9 @@ The [federated benchmark](federated/README.md) evaluates retrieval of complement
 
 ## Unified AAET test discovery
 
-Use the [test registry](../catalogue/test_registry.json) as an exact-ID routing index and the [integration contract](../integration/README.md) for agent, RAG and proposed MCP usage. Resolve each record to its canonical source ID in this package; the registry and proposal reconciliation are derived navigation assets, not additional evidence. Only the explicit allowlist is eligible. The federated lock remains an immutable historical benchmark; refreshing this AAET package does not silently change it.
+Use the [test registry](../catalogue/test_registry.json) as an exact-ID routing index and the [integration contract](../integration/README.md) for agent, RAG and proposed MCP usage. Resolve each record to its canonical source locator at the appropriate version; the registry and proposal reconciliation are derived navigation assets, not additional evidence. Only the current guidance-only manifest is a candidate for review ingestion. The federated lock remains an immutable historical benchmark; refreshing this AAET package does not silently change it.
 
-The [selection and definition contracts](../integration/TEST_DEFINITIONS_AND_SELECTION.md) add editorial routing metadata and a metadata-only definition manifest with native source locators. They are not additional retrieval evidence. Do not expose this review corpus or evaluator answer keys to a model undergoing independent assessment. The existing allowlist and published source pin remain unchanged.
+The [selection and definition contracts](../integration/TEST_DEFINITIONS_AND_SELECTION.md) add editorial routing metadata and a metadata-only definition manifest with native source locators. They are not additional retrieval evidence. Do not expose this review corpus or evaluator answer keys to a model undergoing independent assessment. The historical allowlist and published source pin remain unchanged.
 
 ## Operational evidence boundary
 
@@ -50,15 +58,15 @@ The [test-management guide](../integration/TEST_MANAGEMENT.md) provides separate
 
 ## Task-based cross-repository navigation
 
-The [cross-repository test-management guide](../integration/CROSS_REPOSITORY_RETRIEVAL.md) adds editorial task routes, scoped exact-ID lookup, citation locators and a selectable experimental ranking method across the same frozen public corpus. The route metadata, tool contracts and evaluation outputs are not source evidence. The verified metadata projection retains original repository, source revision, blob, span, declared status, approval and authority without repeating passage text or answer values. The local AAET source allowlist, generated chunks and source pin are unchanged; the historical federated pin is not silently refreshed. See the [measured trial](federated/Complementary_Results.md) for both improvements and remaining evidence gaps.
+The [cross-repository test-management guide](../integration/CROSS_REPOSITORY_RETRIEVAL.md) adds editorial task routes, scoped exact-ID lookup, citation locators and a selectable experimental ranking method across the same frozen public corpus. The route metadata, tool contracts and evaluation outputs are not source evidence. The verified metadata projection retains original repository, source revision, blob, span, declared status, approval and authority without repeating passage text or answer values. The historical local AAET source allowlist, generated chunks and source pin are unchanged; the historical federated pin is not silently refreshed. See the [measured trial](federated/Complementary_Results.md) for both improvements and remaining evidence gaps.
 
 ## Final integration boundary
 
-The [final readiness guide](../integration/FINAL_READINESS.md) specifies the local review-only operation contracts and checked package fingerprint. A future host must enforce independent access control, isolate the assessment model from the review corpus and evaluator, validate citation identity and independently review evidence sufficiency. The reference returns metadata-only locators and no answer decision. The operation manifest, integration schemas and readiness fingerprint are not additional RAG source evidence. The historical locks, current local source selection and generated chunks are unchanged.
+The [final readiness guide](../integration/FINAL_READINESS.md) specifies the local review-only operation contracts and checked package fingerprint. A future host must enforce independent access control, isolate the assessment model from the review corpus and evaluator, validate citation identity and independently review evidence sufficiency. The reference returns metadata-only locators and no answer decision. The operation manifest, integration schemas and readiness fingerprint are not additional RAG source evidence. The historical locks, historical local source selection and generated chunks are unchanged. Current review source candidates are separate.
 
 ## Multi-stage retrieval and evidence assurance
 
-The [Batch 5 experiment](federated/Multistage_Results.md) tests bounded question decomposition, complementary retrieval and an optional local latent hybrid; fielded remains the default. The [review workflow](../integration/EVIDENCE_ASSURANCE.md) provides local scoped candidate planning and exact extractive claim controls with independently approved evidence requirements. The metadata results are not proof of semantic support or actual answerability; keep all private inputs outside the corpus. The existing source selection, locks, chunks and original benchmarks remain unchanged.
+The [Batch 5 experiment](federated/Multistage_Results.md) tests bounded question decomposition, complementary retrieval and an optional local latent hybrid; fielded remains the default. The [review workflow](../integration/EVIDENCE_ASSURANCE.md) provides local scoped candidate planning and exact extractive claim controls with independently approved evidence requirements. The metadata results are not proof of semantic support or actual answerability; keep all private inputs outside the corpus. The historical source selection, locks, chunks and original benchmarks remain unchanged.
 
 ## Current pilot 0.3 test management
 
