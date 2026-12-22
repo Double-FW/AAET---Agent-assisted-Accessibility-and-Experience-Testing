@@ -2,7 +2,7 @@
 
 Run: 20 December 2026. Local CPU inference using pinned pretrained model files, not simulated embeddings. [Trial protocol](Semantic_Trial.md) · [Machine-readable results](semantic_trial_results.json).
 
-Corpus and question hashes match the checked-in lexical baseline. No questions, evidence labels, chunks, regression floors or source selection were modified.
+At the time of the trial, corpus and question hashes matched the then-current lexical baseline. The 22 December 2026 consolidation refreshed the AAET review corpus; this historical semantic trial has not been rerun on that new snapshot. No questions, evidence labels, chunks, regression floors or source selection were modified.
 
 ## Development
 

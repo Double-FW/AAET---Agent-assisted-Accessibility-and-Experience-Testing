@@ -37,3 +37,7 @@ See [Semantic_Trial.md](Semantic_Trial.md) for reproducible local pretrained emb
 ## Cross-repository retrieval assurance
 
 The [federated benchmark](federated/README.md) evaluates retrieval of complementary evidence across the twenty public Double FW review packages. It pins reviewed Git exports (including the Little Book alignment PR until merged), keeps original evidence authority and scopes IDs by repository. It does not expand ordinary AAET ingestion or establish live model, service or user outcomes.
+
+## Unified AAET test discovery
+
+Use the [test registry](../catalogue/test_registry.json) as an exact-ID routing index and the [integration contract](../integration/README.md) for agent, RAG and proposed MCP usage. Resolve each record to its canonical source ID in this package; the registry and proposal reconciliation are derived navigation assets, not additional evidence. Only the explicit allowlist is eligible. The federated lock remains an immutable historical benchmark; refreshing this AAET package does not silently change it.

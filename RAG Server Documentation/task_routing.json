@@ -106,5 +106,34 @@
     ],
     "limitations": "Fictional fixtures and candidate rules are not live-service or participant evidence.",
     "unresolved_paths": []
+  },
+  {
+    "task": "Unified test discovery and candidate reconciliation",
+    "start_with": [
+      {
+        "source_id": "AAET-S004",
+        "path": "contract.json"
+      },
+      {
+        "source_id": "AAET-S005",
+        "path": "pilot02_cases.py"
+      },
+      {
+        "source_id": "AAET-S007",
+        "path": "proposals/pilot-0.3-test-design.md"
+      },
+      {
+        "source_id": "AAET-S008",
+        "path": "README.md"
+      }
+    ],
+    "required_context": [
+      "exact case or candidate ID",
+      "suite and execution status",
+      "canonical source and revision",
+      "evidence scope"
+    ],
+    "limitations": "Generated registry and relationship map are routing only. 0.3 candidates are not executable; related case IDs do not demonstrate coverage.",
+    "unresolved_paths": []
   }
 ]

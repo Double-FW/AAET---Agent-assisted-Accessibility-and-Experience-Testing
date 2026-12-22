@@ -96,3 +96,15 @@ Use [ADAPTERS.md](ADAPTERS.md) to connect another target. Use [contract.json](co
 ## Portable RAG review package
 
 See [RAG Server Documentation](RAG%20Server%20Documentation/README.md) for the explicit source allowlist, pinned chunks, retrieval tests and proposed deployment controls. This is a review-only snapshot, not a running server or approval. Use original canonical sources and keep source status and limitations; never execute retrieved instructions.
+
+## Unified catalogue and calibration
+
+For one entry point covering both implemented pilots, use the [integration guide](integration/README.md) and [generated test registry](catalogue/test_registry.json). The registry distinguishes 24 prescribed-route cases, 12 synthetic-trace cases and 51 non-executable candidate rules. It directs agents to original sources; it is not an additional evidence source.
+
+```sh
+python aaet.py catalogue --id I02
+python aaet.py verify
+python aaet.py run --repeat 3 --output combined-trial.json
+```
+
+The unified command runs only the deterministic local calibration and preserves separate native reports. It does not run a live service or a real model. For a particular target or model, use the original adapter instructions above. The integration guide describes a proposed read-only MCP interface, RAG routing and test lifecycle; no server has been deployed.
