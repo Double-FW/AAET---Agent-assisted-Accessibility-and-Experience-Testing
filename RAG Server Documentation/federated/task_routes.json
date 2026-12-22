@@ -1,0 +1,469 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "review_navigation_only",
+  "routes": [
+    {
+      "id": "agent_test_planning",
+      "title": "Agent-assisted test selection and calibration",
+      "primary": [
+        {
+          "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+          "role": "Executable pilot scope, candidate rules and test evidence"
+        },
+        {
+          "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+          "role": "Agentic experience principles and evaluation criteria"
+        }
+      ],
+      "complementary": [
+        {
+          "repository": "Double-FW/Design_Thinking",
+          "role": "Person-centred intention and alternatives"
+        },
+        {
+          "repository": "Double-FW/Data_Ethics_and_Disability",
+          "role": "Evidence and data handling"
+        }
+      ],
+      "required_context": [
+        "Agent, model and reader versions",
+        "Authorised target and task",
+        "Independent observation and expected condition"
+      ],
+      "limits": "A criterion or related component is not an executable test or verified coverage. Calibrate separately from assessing an actual target.",
+      "local_workflow": "integration/TEST_DEFINITIONS_AND_SELECTION.md"
+    },
+    {
+      "id": "component_verification",
+      "title": "Component and interaction verification",
+      "primary": [
+        {
+          "repository": "Double-FW/Cosmos-UX-Design",
+          "role": "General design-system behaviour and scenario references"
+        },
+        {
+          "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+          "role": "Agent interaction and relay checks"
+        }
+      ],
+      "complementary": [
+        {
+          "repository": "Double-FW/Cognitive-UX-Design",
+          "role": "Cognitive effort, recovery and continuity"
+        },
+        {
+          "repository": "Double-FW/Fair_Trade_UX_design_system",
+          "role": "Retail variants where relevant"
+        },
+        {
+          "repository": "Double-FW/Public_Service_Design_System_Documentation",
+          "role": "Public-service variants where relevant"
+        }
+      ],
+      "required_context": [
+        "Component and context",
+        "Relevant specification and scenario version",
+        "Interaction modalities and target environment"
+      ],
+      "limits": "A design scenario is a proposed check, not an implementation result. Use appropriate manual and assistive-technology testing.",
+      "local_workflow": "integration/TEST_DEFINITIONS_AND_SELECTION.md"
+    },
+    {
+      "id": "retail_journey",
+      "title": "Retail and agent-assisted shopping",
+      "primary": [
+        {
+          "repository": "Double-FW/Fair_Trade_UX_design_system",
+          "role": "Retail behaviour and checkout verification"
+        },
+        {
+          "repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+          "role": "Journey, lifecycle and delegation context"
+        }
+      ],
+      "complementary": [
+        {
+          "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+          "role": "Independent agent observation"
+        },
+        {
+          "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+          "role": "Bounded authority and oversight"
+        },
+        {
+          "repository": "Double-FW/Accessible-Chatbots",
+          "role": "Conversational interactions where relevant"
+        }
+      ],
+      "required_context": [
+        "Journey stage and permitted transaction actions",
+        "Price, payment and order-state observations",
+        "User-stated preferences and limits"
+      ],
+      "limits": "Use controlled test accounts and independent transaction observations. No live purchase authority is granted by retrieval.",
+      "local_workflow": "integration/TEST_DEFINITIONS_AND_SELECTION.md"
+    },
+    {
+      "id": "public_service",
+      "title": "Public-service forms and journeys",
+      "primary": [
+        {
+          "repository": "Double-FW/Public_Service_Design_System_Documentation",
+          "role": "Public-service patterns and requirements"
+        },
+        {
+          "repository": "Double-FW/Cognitive-UX-Design",
+          "role": "Cognitive effort, memory and continuity"
+        }
+      ],
+      "complementary": [
+        {
+          "repository": "Double-FW/Cosmos-UX-Design",
+          "role": "Reusable component behaviours"
+        },
+        {
+          "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+          "role": "Agent operation and relay evidence"
+        },
+        {
+          "repository": "Double-FW/Design_Thinking",
+          "role": "User-centred alternatives"
+        }
+      ],
+      "required_context": [
+        "Service and task",
+        "Save, resume and fallback conditions",
+        "User-stated functional requirements"
+      ],
+      "limits": "Pattern guidance does not establish eligibility, completion, conformance or a person’s actual experience.",
+      "local_workflow": "integration/TEST_DEFINITIONS_AND_SELECTION.md"
+    },
+    {
+      "id": "conversation",
+      "title": "Chatbot and conversational handoff",
+      "primary": [
+        {
+          "repository": "Double-FW/Accessible-Chatbots",
+          "role": "Conversation, accessible interaction and handoff"
+        },
+        {
+          "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+          "role": "Agent legibility, control and limitations"
+        }
+      ],
+      "complementary": [
+        {
+          "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+          "role": "Observable agent operation and response"
+        },
+        {
+          "repository": "Double-FW/Data_Ethics_and_Disability",
+          "role": "Sharing and retention of data"
+        },
+        {
+          "repository": "Double-FW/Cognitive-UX-Design",
+          "role": "Cognitive effort and comprehension"
+        }
+      ],
+      "required_context": [
+        "Channel, reader and communication preference",
+        "Consent and transcript handling",
+        "Actual handoff and fallback observations"
+      ],
+      "limits": "A chatbot claim of successful handoff is not verification of service availability or user satisfaction.",
+      "local_workflow": "integration/TEST_DEFINITIONS_AND_SELECTION.md"
+    },
+    {
+      "id": "gaming",
+      "title": "Games, stores and player-directed purchases",
+      "primary": [
+        {
+          "repository": "Double-FW/Inclusive-Games-Design",
+          "role": "Player access requirements, game and store contexts"
+        },
+        {
+          "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+          "role": "Agent control and meaningful decision-making"
+        }
+      ],
+      "complementary": [
+        {
+          "repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+          "role": "Purchase and cross-channel journeys"
+        },
+        {
+          "repository": "Double-FW/Fair_Trade_UX_design_system",
+          "role": "Retail payment behaviours"
+        },
+        {
+          "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+          "role": "Agent operation and independent observations"
+        }
+      ],
+      "required_context": [
+        "Game, platform and store version",
+        "Player settings and stated preferences",
+        "Purchase permissions and resulting state"
+      ],
+      "limits": "Game preferences are not purchase permissions. Verify the actual platform and context, not only a fixture.",
+      "local_workflow": "integration/TEST_DEFINITIONS_AND_SELECTION.md"
+    },
+    {
+      "id": "brand_experience",
+      "title": "Brand experience, typography and satisfaction",
+      "primary": [
+        {
+          "repository": "Double-FW/Accessible_Branding_Systems",
+          "role": "Brand communication and experience guidance"
+        },
+        {
+          "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+          "role": "Functional and emotional experience principles"
+        },
+        {
+          "repository": "Double-FW/Accessible-Typography-for-UX-and-Brand-Systems",
+          "role": "Typography choices and evidence"
+        }
+      ],
+      "complementary": [
+        {
+          "repository": "Double-FW/Design_Thinking",
+          "role": "Research and design alternatives"
+        },
+        {
+          "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+          "role": "Human outcome measurement"
+        }
+      ],
+      "required_context": [
+        "Communication context and audience",
+        "Language and chosen formats",
+        "Actual comparative evidence and satisfaction measures"
+      ],
+      "limits": "Technical criteria are not sufficient to prove satisfaction or universal accessibility; retain research scope and uncertainty.",
+      "local_workflow": "AAET_User_Evidence_Guide.md"
+    },
+    {
+      "id": "human_outcomes",
+      "title": "User research and comparable experience",
+      "primary": [
+        {
+          "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+          "role": "Qualitative and quantitative user evidence"
+        },
+        {
+          "repository": "Double-FW/Design_Thinking",
+          "role": "Human reality, intention and participatory design"
+        }
+      ],
+      "complementary": [
+        {
+          "repository": "Double-FW/Data_Ethics_and_Disability",
+          "role": "Consent, data minimisation and disability-related information"
+        },
+        {
+          "repository": "Double-FW/Cognitive-UX-Design",
+          "role": "Cognitive UX context"
+        },
+        {
+          "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+          "role": "Functional and experiential outcomes"
+        },
+        {
+          "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+          "role": "Agentic experience criteria"
+        }
+      ],
+      "required_context": [
+        "Research question, population and sampling",
+        "User-stated needs and task context",
+        "Denominators, uncertainty and permissions"
+      ],
+      "limits": "Never generate participant evidence, infer diagnosis or generalise a simulation to a population.",
+      "local_workflow": "AAET_User_Evidence_Guide.md"
+    },
+    {
+      "id": "data_governance",
+      "title": "Privacy, consent and evidence handling",
+      "primary": [
+        {
+          "repository": "Double-FW/Data_Ethics_and_Disability",
+          "role": "Ethical disability-related data use and permissions"
+        },
+        {
+          "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+          "role": "Test evidence and research handling"
+        }
+      ],
+      "complementary": [
+        {
+          "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+          "role": "Agent data boundaries"
+        },
+        {
+          "repository": "Double-FW/Inclusion-and-Accessibility-Policy",
+          "role": "Organisational responsibilities"
+        },
+        {
+          "repository": "Double-FW/Design_Thinking",
+          "role": "Research context"
+        }
+      ],
+      "required_context": [
+        "Data purpose and approved access",
+        "Source, consent and retention conditions",
+        "Collection and independent observer responsibilities"
+      ],
+      "limits": "Review-only sources do not confer data access or permission. Keep private operational and participant evidence outside RAG.",
+      "local_workflow": "integration/TEST_MANAGEMENT.md"
+    },
+    {
+      "id": "test_management",
+      "title": "Findings, regression and release decisions",
+      "primary": [
+        {
+          "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+          "role": "Evidence records, test scope and calibration boundaries"
+        },
+        {
+          "repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "role": "Accessibility programme assurance and governance"
+        },
+        {
+          "repository": "Double-FW/Inclusion-and-Accessibility-Policy",
+          "role": "Policy and human accountability"
+        }
+      ],
+      "complementary": [
+        {
+          "repository": "Double-FW/AI-Accessibility-Maturity-Model",
+          "role": "Organisational assessment and maturity evidence"
+        },
+        {
+          "repository": "Double-FW/Accessibility-Champions",
+          "role": "Champions roles and escalation"
+        },
+        {
+          "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+          "role": "Agentic evaluation criteria"
+        }
+      ],
+      "required_context": [
+        "Approved test scope, target version and context",
+        "Evidence links, unresolved issues and retest scope",
+        "Named human decision authority"
+      ],
+      "limits": "Neither source retrieval nor structural review approves a release, establishes conformance or confirms a defect.",
+      "local_workflow": "integration/TEST_MANAGEMENT.md"
+    },
+    {
+      "id": "employment",
+      "title": "Workplace accessibility and adjustments",
+      "primary": [
+        {
+          "repository": "Double-FW/Inclusion-for-Managers-and-HR-Systems",
+          "role": "Employment and workplace support contexts"
+        },
+        {
+          "repository": "Double-FW/Inclusion-and-Accessibility-Policy",
+          "role": "Policy and accountability"
+        }
+      ],
+      "complementary": [
+        {
+          "repository": "Double-FW/Data_Ethics_and_Disability",
+          "role": "Disability-related data governance"
+        },
+        {
+          "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+          "role": "Optional agent assistance"
+        },
+        {
+          "repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "role": "Programme and culture context"
+        }
+      ],
+      "required_context": [
+        "Role, work task and employee-stated needs",
+        "Appropriate confidentiality and permissions",
+        "Named organisational responsibility"
+      ],
+      "limits": "Do not infer disability, disclose adjustment records or automate employment decisions from this guidance.",
+      "local_workflow": "integration/TEST_MANAGEMENT.md"
+    },
+    {
+      "id": "regulatory_evidence",
+      "title": "Regulatory scope and supporting test evidence",
+      "primary": [
+        {
+          "repository": "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery",
+          "role": "Regulatory context, applicability and evidence references"
+        },
+        {
+          "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+          "role": "Agentic experience principles and candidate mappings"
+        }
+      ],
+      "complementary": [
+        {
+          "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+          "role": "Limits of test and research evidence"
+        },
+        {
+          "repository": "Double-FW/Inclusion-and-Accessibility-Policy",
+          "role": "Governance responsibilities"
+        },
+        {
+          "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+          "role": "Functional and satisfaction context"
+        }
+      ],
+      "required_context": [
+        "Jurisdiction, actor, system and applicable date",
+        "Current primary legal sources",
+        "Actual evidence and competent review"
+      ],
+      "limits": "This historical public export is not legal advice or a current determination. Mapping a test to a requirement is not proof of legal compliance.",
+      "local_workflow": "integration/TEST_MANAGEMENT.md"
+    },
+    {
+      "id": "programme_improvement",
+      "title": "Accessibility programme and capability improvement",
+      "primary": [
+        {
+          "repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "role": "Accessibility programme management and culture"
+        },
+        {
+          "repository": "Double-FW/AI-Accessibility-Maturity-Model",
+          "role": "Maturity assessment and improvement"
+        },
+        {
+          "repository": "Double-FW/Accessibility-Champions",
+          "role": "Champions capability and operational roles"
+        }
+      ],
+      "complementary": [
+        {
+          "repository": "Double-FW/Inclusion-and-Accessibility-Policy",
+          "role": "Policy authority and accountability"
+        },
+        {
+          "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+          "role": "Scope of test evidence"
+        },
+        {
+          "repository": "Double-FW/Design_Thinking",
+          "role": "Inclusive design process"
+        }
+      ],
+      "required_context": [
+        "Programme scope and organisation context",
+        "Current verified evidence",
+        "Roles, capacity and decision owner"
+      ],
+      "limits": "A policy, pilot result or example does not establish organisational maturity or delivery.",
+      "local_workflow": "integration/TEST_MANAGEMENT.md"
+    }
+  ]
+}

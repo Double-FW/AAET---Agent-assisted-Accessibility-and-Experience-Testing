@@ -5,6 +5,9 @@ on:
       - 'RAG Server Documentation/federated/**'
       - 'RAG Server Documentation/eval_v2.py'
       - 'RAG Server Documentation/eval_retrieval.py'
+      - 'schemas/federated-navigation.schema.json'
+      - 'integration/CROSS_REPOSITORY_RETRIEVAL.md'
+      - 'requirements-dev.txt'
       - '.github/workflows/federated-rag-validate.yml'
   workflow_dispatch:
 permissions:
@@ -25,6 +28,9 @@ jobs:
           GIT_TERMINAL_PROMPT: '0'
           PYTHONDONTWRITEBYTECODE: '1'
         run: |
+          python -m pip install -r ../../requirements-dev.txt
           python -m unittest discover -s tests
           python federated.py --repos "$RUNNER_TEMP/double-fw-public" --fetch --check-floor --json "$RUNNER_TEMP/federated-results.json"
           python document_trial.py --repos "$RUNNER_TEMP/double-fw-public" --check-recorded --json "$RUNNER_TEMP/document-trial-results.json"
+          python evaluate_complementary.py --repos "$RUNNER_TEMP/double-fw-public" --check-floor
+          python validate_navigation.py --repos "$RUNNER_TEMP/double-fw-public"

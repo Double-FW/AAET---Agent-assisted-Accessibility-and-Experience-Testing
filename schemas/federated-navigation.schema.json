@@ -1,0 +1,468 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AAET public snapshot navigation responses",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "scope",
+        "operation",
+        "lock_sha256",
+        "limits",
+        "task",
+        "title",
+        "primary",
+        "complementary",
+        "required_context",
+        "task_limit",
+        "local_workflow",
+        "route_status"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "scope": {
+          "const": "review_navigation_only"
+        },
+        "operation": {
+          "const": "route"
+        },
+        "lock_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "maxItems": 20,
+          "uniqueItems": false
+        },
+        "task": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "primary": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/route_domain"
+          },
+          "minItems": 1,
+          "maxItems": 20,
+          "uniqueItems": false
+        },
+        "complementary": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/route_domain"
+          },
+          "minItems": 0,
+          "maxItems": 20,
+          "uniqueItems": false
+        },
+        "required_context": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "maxItems": 30,
+          "uniqueItems": false
+        },
+        "task_limit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "local_workflow": {
+          "enum": [
+            "integration/TEST_DEFINITIONS_AND_SELECTION.md",
+            "integration/TEST_MANAGEMENT.md",
+            "AAET_User_Evidence_Guide.md"
+          ]
+        },
+        "route_status": {
+          "const": "editorial_suggestions_not_coverage"
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "scope",
+        "operation",
+        "lock_sha256",
+        "limits",
+        "method",
+        "searched_repositories",
+        "candidate_status",
+        "limit",
+        "hits",
+        "answer_decision"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "scope": {
+          "const": "review_navigation_only"
+        },
+        "operation": {
+          "const": "search"
+        },
+        "lock_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "maxItems": 20,
+          "uniqueItems": false
+        },
+        "method": {
+          "enum": [
+            "fielded_lexical",
+            "complementary_lexical"
+          ]
+        },
+        "searched_repositories": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/repository"
+          },
+          "minItems": 1,
+          "maxItems": 20,
+          "uniqueItems": true
+        },
+        "candidate_status": {
+          "enum": [
+            "candidates_for_review",
+            "no_lexical_match"
+          ]
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20
+        },
+        "hits": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/locator"
+          },
+          "minItems": 0,
+          "maxItems": 20,
+          "uniqueItems": false
+        },
+        "answer_decision": {
+          "const": null
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "scope",
+        "operation",
+        "lock_sha256",
+        "limits",
+        "identifier_kind",
+        "repository",
+        "source_qualifier",
+        "lookup_status",
+        "candidate_repositories",
+        "candidate_source_ids",
+        "total_matches",
+        "offset",
+        "limit",
+        "has_more",
+        "hits",
+        "answer_decision"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "scope": {
+          "const": "review_navigation_only"
+        },
+        "operation": {
+          "const": "lookup"
+        },
+        "lock_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "maxItems": 20,
+          "uniqueItems": false
+        },
+        "identifier_kind": {
+          "enum": [
+            "source_id",
+            "record_id"
+          ]
+        },
+        "repository": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/repository"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_qualifier": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "lookup_status": {
+          "enum": [
+            "scope_required",
+            "source_scope_required",
+            "matched",
+            "not_found"
+          ]
+        },
+        "candidate_repositories": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/repository"
+          },
+          "minItems": 0,
+          "maxItems": 20,
+          "uniqueItems": true
+        },
+        "candidate_source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "maxItems": 10000,
+          "uniqueItems": true
+        },
+        "total_matches": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20
+        },
+        "has_more": {
+          "type": "boolean"
+        },
+        "hits": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/locator"
+          },
+          "minItems": 0,
+          "maxItems": 20,
+          "uniqueItems": false
+        },
+        "answer_decision": {
+          "const": null
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "repository": {
+      "type": "string",
+      "pattern": "^Double-FW/[A-Za-z0-9_.-]+$"
+    },
+    "commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "locator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "chunk_id",
+        "repository",
+        "source_revision",
+        "export_revision",
+        "source_id",
+        "scoped_source_id",
+        "canonical_record_id",
+        "source_path",
+        "source_blob",
+        "line_start",
+        "line_end",
+        "structured_pointer",
+        "source_map",
+        "authority",
+        "status",
+        "approval_status",
+        "licence",
+        "selection_role",
+        "permalink"
+      ],
+      "properties": {
+        "chunk_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repository": {
+          "$ref": "#/$defs/repository"
+        },
+        "source_revision": {
+          "$ref": "#/$defs/commit"
+        },
+        "export_revision": {
+          "$ref": "#/$defs/commit"
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scoped_source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonical_record_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_blob": {
+          "$ref": "#/$defs/commit"
+        },
+        "line_start": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "line_end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "structured_pointer": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_map": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "authority": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approval_status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "licence": {
+          "type": "string",
+          "minLength": 1
+        },
+        "selection_role": {
+          "const": "review_only"
+        },
+        "permalink": {
+          "type": "string",
+          "pattern": "^https://github\\.com/Double-FW/[^/]+/blob/[a-f0-9]{40}/.+#L[0-9]+-L[0-9]+$"
+        }
+      }
+    },
+    "route_domain": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "role",
+        "source_revision",
+        "export_revision",
+        "package_path"
+      ],
+      "properties": {
+        "repository": {
+          "$ref": "#/$defs/repository"
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_revision": {
+          "$ref": "#/$defs/commit"
+        },
+        "export_revision": {
+          "$ref": "#/$defs/commit"
+        },
+        "package_path": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}
