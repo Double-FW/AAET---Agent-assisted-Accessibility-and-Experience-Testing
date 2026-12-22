@@ -48,7 +48,7 @@ class IntegrationReadiness(unittest.TestCase):
 
     def test_package_manifest_and_operation_inventory(self):
         package, sha = readiness.checked_package()
-        self.assertEqual(package["counts"], {"executable": 36, "proposal_only": 51,
+        self.assertEqual(package["counts"], {"executable": 43, "proposal_only": 44,
             "federated_repositories": 20, "task_routes": 13, "review_operations": 11})
         self.assertFalse(package["server_implemented"])
         self.assertEqual(len(sha), 64)
@@ -98,9 +98,13 @@ class IntegrationReadiness(unittest.TestCase):
         case = self.success(s,"get_test",{"id":"I02"})
         self.assertTrue(case["record"]["executable"])
         self.assertFalse(case["definition"]["contains_answer_values"])
-        candidate = self.success(s,"get_test",{"id":"S19"})
+        candidate = self.success(s,"get_test",{"id":"S20"})
         self.assertFalse(candidate["record"]["executable"])
         self.assertIsNone(candidate["definition"])
+        promoted = self.success(s,"get_test",{"id":"S19"})
+        self.assertTrue(promoted["record"]["executable"])
+        self.assertFalse(promoted["definition"]["contains_answer_values"])
+        self.assertEqual(promoted["definition"]["method"],"synthetic_graph")
         self.refusal(s,"get_test",{"id":"ZZ999"},"not_found_or_not_authorised")
         for key in ("expect", "expected", "audit", "fault", "trap", "phases", "actions"):
             self.assertNotIn(key, case["definition"])
@@ -111,9 +115,9 @@ class IntegrationReadiness(unittest.TestCase):
     def test_draft_selection_does_not_execute_or_echo_query(self):
         s = reviewer("catalogue_review")
         with patch.object(aaet,"run_local",side_effect=AssertionError("Must not execute")):
-            result = self.success(s,"draft_selection",{"ids":["I02","S19"]})
+            result = self.success(s,"draft_selection",{"ids":["I02","S20"]})
             self.assertEqual([r["id"] for r in result["selected"]],["I02"])
-            self.assertEqual([r["id"] for r in result["candidate_only"]],["S19"])
+            self.assertEqual([r["id"] for r in result["candidate_only"]],["S20"])
             q = self.success(s,"draft_selection",{"query":"PRIVATE_SENTINEL_NOT_A_MATCH"})
             self.assertTrue(q["filters"]["query_supplied"])
             self.assertNotIn("PRIVATE_SENTINEL_NOT_A_MATCH",json.dumps(q))

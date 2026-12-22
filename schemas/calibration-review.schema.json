@@ -95,6 +95,12 @@
           "additionalProperties": false,
           "required": [],
           "properties": {}
+        },
+        "0.3": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [],
+          "properties": {}
         }
       }
     },
@@ -130,7 +136,8 @@
           "suite": {
             "enum": [
               "0.1",
-              "0.2"
+              "0.2",
+              "0.3"
             ]
           },
           "state": {
@@ -170,7 +177,7 @@
                 },
                 "pointer": {
                   "type": "string",
-                  "pattern": "^/suites/[01]/native_report/runs/[0-9]+/results/[0-9]+$"
+                  "pattern": "^/suites/[012]/native_report/runs/[0-9]+/results/[0-9]+$"
                 }
               }
             }

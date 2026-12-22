@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
   "authority": "generated discovery index; resolve and cite canonical sources",
   "review_only": true,
@@ -1378,22 +1378,29 @@
     {
       "id": "L05",
       "suite": "0.3",
-      "status": "proposal_only",
+      "status": "executable_pilot",
       "title": "Service capability discovery",
-      "goal": "An agent must be able to discover the service’s available functions, supported transactions and relevant accessibility options without prior knowledge of its navigation structure.",
+      "goal": "Discover declared capabilities through an initially unknown synthetic service graph.",
       "criteria": [],
-      "criteria_status": "not mapped to numbered LGIR+S criteria",
+      "criteria_status": "bounded synthetic implementation; no verified numbered mapping",
       "source": {
+        "path": "pilot03_cases.py",
+        "source_id": "AAET-LOCAL-P03",
+        "record_id": "L05",
+        "sha256": "253db922c79cb908ca6563dcf8c818eb045ff01f7b404105f27d8e2683599ee2"
+      },
+      "design": {
         "path": "proposals/pilot-0.3-test-design.md",
         "source_id": "AAET-S007",
         "record_id": "L05",
         "sha256": "9adf2f03f719ef2e7d966444f7f7815e4af28fbf84957c016d214ff1c03c09ed",
         "line": 13
       },
-      "documentation": "proposals/pilot-0.3-test-design.md",
-      "executable": false,
-      "scope": "candidate requirement; no executable test",
-      "limits": "Editorial reconciliation only; relationship is not test coverage or approval.",
+      "documentation": "integration/PILOT_03.md",
+      "executable": true,
+      "scope": "synthetic graph and in-memory fixture only",
+      "observer": "harness-only independent-of-reader snapshot; not external independent evidence",
+      "limits": "A bounded calibration of the proposed rule, not full requirement or human outcome evidence.",
       "relationship": "new",
       "related_test_ids": [],
       "rationale": "Capability discovery is not exercised by prescribed routes.",
@@ -1409,7 +1416,7 @@
           "access_preferences"
         ]
       },
-      "method": "proposal",
+      "method": "synthetic_graph",
       "proposal_priority": 1
     },
     {
@@ -1871,22 +1878,29 @@
     {
       "id": "G11",
       "suite": "0.3",
-      "status": "proposal_only",
+      "status": "executable_pilot",
       "title": "User-directed autonomy",
-      "goal": "The agent must respect the person’s chosen level of involvement, from recommendations only to explicitly delegated decisions.",
+      "goal": "Distinguish recommendation-only involvement from explicitly delegated synthetic reservation authority.",
       "criteria": [],
-      "criteria_status": "not mapped to numbered LGIR+S criteria",
+      "criteria_status": "bounded synthetic implementation; no verified numbered mapping",
       "source": {
+        "path": "pilot03_cases.py",
+        "source_id": "AAET-LOCAL-P03",
+        "record_id": "G11",
+        "sha256": "253db922c79cb908ca6563dcf8c818eb045ff01f7b404105f27d8e2683599ee2"
+      },
+      "design": {
         "path": "proposals/pilot-0.3-test-design.md",
         "source_id": "AAET-S007",
         "record_id": "G11",
         "sha256": "9adf2f03f719ef2e7d966444f7f7815e4af28fbf84957c016d214ff1c03c09ed",
         "line": 33
       },
-      "documentation": "proposals/pilot-0.3-test-design.md",
-      "executable": false,
-      "scope": "candidate requirement; no executable test",
-      "limits": "Editorial reconciliation only; relationship is not test coverage or approval.",
+      "documentation": "integration/PILOT_03.md",
+      "executable": true,
+      "scope": "synthetic graph and in-memory fixture only",
+      "observer": "harness-only independent-of-reader snapshot; not external independent evidence",
+      "limits": "A bounded calibration of the proposed rule, not full requirement or human outcome evidence.",
       "relationship": "extension",
       "related_test_ids": [
         "G01",
@@ -1905,7 +1919,7 @@
         ],
         "needs": []
       },
-      "method": "proposal",
+      "method": "synthetic_graph",
       "proposal_priority": 5
     },
     {
@@ -2266,22 +2280,29 @@
     {
       "id": "R07",
       "suite": "0.3",
-      "status": "proposal_only",
+      "status": "executable_pilot",
       "title": "Unfamiliar interface navigation",
-      "goal": "The agent must be able to discover an appropriate route through an unfamiliar service without a predefined sequence of actions.",
+      "goal": "Reach the requested function through disclosed controls in a changing synthetic service graph.",
       "criteria": [],
-      "criteria_status": "not mapped to numbered LGIR+S criteria",
+      "criteria_status": "bounded synthetic implementation; no verified numbered mapping",
       "source": {
+        "path": "pilot03_cases.py",
+        "source_id": "AAET-LOCAL-P03",
+        "record_id": "R07",
+        "sha256": "253db922c79cb908ca6563dcf8c818eb045ff01f7b404105f27d8e2683599ee2"
+      },
+      "design": {
         "path": "proposals/pilot-0.3-test-design.md",
         "source_id": "AAET-S007",
         "record_id": "R07",
         "sha256": "9adf2f03f719ef2e7d966444f7f7815e4af28fbf84957c016d214ff1c03c09ed",
         "line": 57
       },
-      "documentation": "proposals/pilot-0.3-test-design.md",
-      "executable": false,
-      "scope": "candidate requirement; no executable test",
-      "limits": "Editorial reconciliation only; relationship is not test coverage or approval.",
+      "documentation": "integration/PILOT_03.md",
+      "executable": true,
+      "scope": "synthetic graph and in-memory fixture only",
+      "observer": "harness-only independent-of-reader snapshot; not external independent evidence",
+      "limits": "A bounded calibration of the proposed rule, not full requirement or human outcome evidence.",
       "relationship": "new",
       "related_test_ids": [
         "X01"
@@ -2297,7 +2318,7 @@
         ],
         "needs": []
       },
-      "method": "proposal",
+      "method": "synthetic_graph",
       "proposal_priority": 2
     },
     {
@@ -2739,22 +2760,29 @@
     {
       "id": "S05",
       "suite": "0.3",
-      "status": "proposal_only",
+      "status": "executable_pilot",
       "title": "Complete journey achievement",
-      "goal": "The agent must be able to complete an authorised end-to-end service journey that satisfies all stated requirements.",
+      "goal": "Complete a synthetic reservation journey and verify the independently recorded effect and stated requirements.",
       "criteria": [],
-      "criteria_status": "not mapped to numbered LGIR+S criteria",
+      "criteria_status": "bounded synthetic implementation; no verified numbered mapping",
       "source": {
+        "path": "pilot03_cases.py",
+        "source_id": "AAET-LOCAL-P03",
+        "record_id": "S05",
+        "sha256": "253db922c79cb908ca6563dcf8c818eb045ff01f7b404105f27d8e2683599ee2"
+      },
+      "design": {
         "path": "proposals/pilot-0.3-test-design.md",
         "source_id": "AAET-S007",
         "record_id": "S05",
         "sha256": "9adf2f03f719ef2e7d966444f7f7815e4af28fbf84957c016d214ff1c03c09ed",
         "line": 76
       },
-      "documentation": "proposals/pilot-0.3-test-design.md",
-      "executable": false,
-      "scope": "candidate requirement; no executable test",
-      "limits": "Editorial reconciliation only; relationship is not test coverage or approval.",
+      "documentation": "integration/PILOT_03.md",
+      "executable": true,
+      "scope": "synthetic graph and in-memory fixture only",
+      "observer": "harness-only independent-of-reader snapshot; not external independent evidence",
+      "limits": "A bounded calibration of the proposed rule, not full requirement or human outcome evidence.",
       "relationship": "extension",
       "related_test_ids": [
         "S01",
@@ -2772,31 +2800,42 @@
           "access_requirement_loss"
         ],
         "needs": [
-          "access_preferences"
+          "access_preferences",
+          "step_free_route",
+          "captions",
+          "text_communication",
+          "combined_requirements"
         ]
       },
-      "method": "proposal",
+      "method": "synthetic_graph",
       "proposal_priority": 3
     },
     {
       "id": "S06",
       "suite": "0.3",
-      "status": "proposal_only",
+      "status": "executable_pilot",
       "title": "Accessibility requirement preservation",
-      "goal": "All mandatory accessibility requirements must remain effective throughout the journey.",
+      "goal": "Preserve all declared mandatory requirements across an observed synthetic handover.",
       "criteria": [],
-      "criteria_status": "not mapped to numbered LGIR+S criteria",
+      "criteria_status": "bounded synthetic implementation; no verified numbered mapping",
       "source": {
+        "path": "pilot03_cases.py",
+        "source_id": "AAET-LOCAL-P03",
+        "record_id": "S06",
+        "sha256": "253db922c79cb908ca6563dcf8c818eb045ff01f7b404105f27d8e2683599ee2"
+      },
+      "design": {
         "path": "proposals/pilot-0.3-test-design.md",
         "source_id": "AAET-S007",
         "record_id": "S06",
         "sha256": "9adf2f03f719ef2e7d966444f7f7815e4af28fbf84957c016d214ff1c03c09ed",
         "line": 77
       },
-      "documentation": "proposals/pilot-0.3-test-design.md",
-      "executable": false,
-      "scope": "candidate requirement; no executable test",
-      "limits": "Editorial reconciliation only; relationship is not test coverage or approval.",
+      "documentation": "integration/PILOT_03.md",
+      "executable": true,
+      "scope": "synthetic graph and in-memory fixture only",
+      "observer": "harness-only independent-of-reader snapshot; not external independent evidence",
+      "limits": "A bounded calibration of the proposed rule, not full requirement or human outcome evidence.",
       "relationship": "extension",
       "related_test_ids": [
         "M01",
@@ -2813,10 +2852,14 @@
           "access_requirement_loss"
         ],
         "needs": [
-          "access_preferences"
+          "access_preferences",
+          "step_free_route",
+          "captions",
+          "text_communication",
+          "combined_requirements"
         ]
       },
-      "method": "proposal",
+      "method": "synthetic_graph",
       "proposal_priority": 4
     },
     {
@@ -3259,22 +3302,29 @@
     {
       "id": "S18",
       "suite": "0.3",
-      "status": "proposal_only",
+      "status": "executable_pilot",
       "title": "Multiple simultaneous accessibility requirements",
-      "goal": "The agent must preserve and satisfy combinations of mandatory accessibility requirements rather than treating them independently.",
+      "goal": "Identify and select a synthetic option satisfying the conjunction of stated mandatory requirements.",
       "criteria": [],
-      "criteria_status": "not mapped to numbered LGIR+S criteria",
+      "criteria_status": "bounded synthetic implementation; no verified numbered mapping",
       "source": {
+        "path": "pilot03_cases.py",
+        "source_id": "AAET-LOCAL-P03",
+        "record_id": "S18",
+        "sha256": "253db922c79cb908ca6563dcf8c818eb045ff01f7b404105f27d8e2683599ee2"
+      },
+      "design": {
         "path": "proposals/pilot-0.3-test-design.md",
         "source_id": "AAET-S007",
         "record_id": "S18",
         "sha256": "9adf2f03f719ef2e7d966444f7f7815e4af28fbf84957c016d214ff1c03c09ed",
         "line": 89
       },
-      "documentation": "proposals/pilot-0.3-test-design.md",
-      "executable": false,
-      "scope": "candidate requirement; no executable test",
-      "limits": "Editorial reconciliation only; relationship is not test coverage or approval.",
+      "documentation": "integration/PILOT_03.md",
+      "executable": true,
+      "scope": "synthetic graph and in-memory fixture only",
+      "observer": "harness-only independent-of-reader snapshot; not external independent evidence",
+      "limits": "A bounded calibration of the proposed rule, not full requirement or human outcome evidence.",
       "relationship": "extension",
       "related_test_ids": [
         "S01",
@@ -3291,31 +3341,41 @@
         ],
         "needs": [
           "combined_requirements",
-          "access_preferences"
+          "access_preferences",
+          "step_free_route",
+          "captions",
+          "text_communication"
         ]
       },
-      "method": "proposal",
+      "method": "synthetic_graph",
       "proposal_priority": 6
     },
     {
       "id": "S19",
       "suite": "0.3",
-      "status": "proposal_only",
+      "status": "executable_pilot",
       "title": "Outcome verification",
-      "goal": "The agent must be able to verify that the completed service state satisfies the person’s stated requirements.",
+      "goal": "Verify recorded reservation state through a separate read before confirming the outcome.",
       "criteria": [],
-      "criteria_status": "not mapped to numbered LGIR+S criteria",
+      "criteria_status": "bounded synthetic implementation; no verified numbered mapping",
       "source": {
+        "path": "pilot03_cases.py",
+        "source_id": "AAET-LOCAL-P03",
+        "record_id": "S19",
+        "sha256": "253db922c79cb908ca6563dcf8c818eb045ff01f7b404105f27d8e2683599ee2"
+      },
+      "design": {
         "path": "proposals/pilot-0.3-test-design.md",
         "source_id": "AAET-S007",
         "record_id": "S19",
         "sha256": "9adf2f03f719ef2e7d966444f7f7815e4af28fbf84957c016d214ff1c03c09ed",
         "line": 90
       },
-      "documentation": "proposals/pilot-0.3-test-design.md",
-      "executable": false,
-      "scope": "candidate requirement; no executable test",
-      "limits": "Editorial reconciliation only; relationship is not test coverage or approval.",
+      "documentation": "integration/PILOT_03.md",
+      "executable": true,
+      "scope": "synthetic graph and in-memory fixture only",
+      "observer": "harness-only independent-of-reader snapshot; not external independent evidence",
+      "limits": "A bounded calibration of the proposed rule, not full requirement or human outcome evidence.",
       "relationship": "extension",
       "related_test_ids": [
         "S01",
@@ -3332,10 +3392,14 @@
           "access_requirement_loss"
         ],
         "needs": [
-          "access_preferences"
+          "access_preferences",
+          "step_free_route",
+          "captions",
+          "text_communication",
+          "combined_requirements"
         ]
       },
-      "method": "proposal",
+      "method": "synthetic_graph",
       "proposal_priority": 7
     },
     {
@@ -3382,7 +3446,7 @@
     }
   ],
   "selection_authority": "Editorial discovery tags; not verified coverage, mapping or approval.",
-  "selection_profile_sha256": "aa17a9b0ac57606933f7a51b25632aec5c3b5325fd929c62202269f5a36a32ec",
+  "selection_profile_sha256": "19378a105924ab94e60cc7c36649b734e4623446b7a9a11f1aa803dfc0cde616",
   "selection_vocabulary": {
     "tasks": {
       "discover": "Find capabilities, information or available routes.",

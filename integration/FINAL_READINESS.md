@@ -4,7 +4,7 @@
 
 ## 1. Choose the correct boundary
 
-Begin with [test definitions and selection](TEST_DEFINITIONS_AND_SELECTION.md), [test management](TEST_MANAGEMENT.md), and [cross-repository discovery](CROSS_REPOSITORY_RETRIEVAL.md). The current AAET catalogue has 36 executable synthetic pilot cases and 51 non-executable proposals. The federated benchmark contains a distinct historical public review snapshot of twenty domains, not a live updated index or a complete accessibility standard.
+Begin with [test definitions and selection](TEST_DEFINITIONS_AND_SELECTION.md), [test management](TEST_MANAGEMENT.md), and [cross-repository discovery](CROSS_REPOSITORY_RETRIEVAL.md). The current AAET catalogue has 43 executable synthetic pilot cases and 44 non-executable proposals. The federated benchmark contains a distinct historical public review snapshot of twenty domains, not a live updated index or a complete accessibility standard.
 
 | Boundary | Intended consumer | Content and decisions |
 | --- | --- | --- |

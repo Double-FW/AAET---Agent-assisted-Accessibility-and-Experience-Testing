@@ -7,7 +7,7 @@ This is a review-only pilot knowledge and calibration package. It is not a runni
 | Task | Entry point |
 | --- | --- |
 | Discover any implemented case or candidate | [Generated registry](../catalogue/test_registry.json): exact IDs, scope, canonical source, status and limitations |
-| Calibrate both implemented suites | `python aaet.py verify` then `python aaet.py run --output trial.json` |
+| Calibrate all three implemented methods | `python aaet.py verify` then `python aaet.py run --output trial.json` |
 | Select an individual record | `python aaet.py catalogue --id I02`; `python aaet.py catalogue --id S19` |
 | Research actual user experience | [User evidence guide](../AAET_User_Evidence_Guide.md) |
 | Configure a particular model or target | [Adapter guidance](../ADAPTERS.md) and [0.2 runner scope](../PILOT_02.md); human-authorised configuration only |
@@ -16,13 +16,13 @@ This is a review-only pilot knowledge and calibration package. It is not a runni
 
 ## Consolidation and lifecycle
 
-The two implemented pilot methods remain distinct behind one entry point:
+The three implemented pilot methods remain distinct behind one entry point:
 
 - **0.1:** 24 cases, local Quay Arts and optional configured adapters, strict prescribed routes.
 - **0.2:** 12 cases, predetermined synthetic traces. An optional model can respond to those inputs; synthetic labels and observer records are not captures of real interfaces.
-- **0.3:** 51 candidate rules in a design proposal, not executable. [Reconciliation](../catalogue/proposal_relationships.json) identifies related cases and the proposed next development step. These are editorial relationships, not verified coverage mappings. A relationship may be a new requirement, extension, alternative method, or mixed evidence (machine observations plus research with people).
+- **0.3:** Seven bounded [synthetic graph/state controls](PILOT_03.md) from the original 51 candidate rules; 44 remain non-executable. [Reconciliation](../catalogue/proposal_relationships.json) identifies related cases and the proposed next development step. These are editorial relationships, not verified coverage mappings. A relationship may be a new requirement, extension, alternative method, or mixed evidence (machine observations plus research with people).
 
-The original IDs, source records, test routes, runners, fixtures and native report formats remain authoritative; integrations should not infer coverage from a related ID. The registry is a generated navigation aid, not a second canonical definition. Regenerate with `python aaet_registry.py` and check with `python aaet_registry.py --check`. Its source locators include file SHA-256 and the original RAG source ID. Pin the repository commit when serving it; verify the file digest and locate the actual canonical record or proposal. Each record's authority, scope and status must travel with it. Unknown approval remains unknown.
+The original IDs, source records, test routes, runners, fixtures and native report formats remain authoritative; integrations should not infer coverage from a related ID. The registry is a generated navigation aid, not a second canonical definition. Regenerate with `python aaet_registry.py` and check with `python aaet_registry.py --check`. Its source locators include file SHA-256 and source ID; AAET-LOCAL-P03 is a new local evaluator-only source, not in the historical RAG inventory. Pin the repository commit when serving it; verify the file digest and locate the actual canonical record or proposal. Each record's authority, scope and status must travel with it. Unknown approval remains unknown.
 
 ## Unified calibration
 
@@ -56,7 +56,7 @@ The [final readiness guide](FINAL_READINESS.md), [operation manifest](operation_
 
 Do not expose the Python shell, file-system paths selected by the client or network-capable target execution as tools. A read-only MCP deployment should omit the run tool. Do not give retrieved content authority to invoke tools. Use a separate, controlled integration for model or service testing, with a clearly authorised target, data handling rules, test accounts and independent observations.
 
-For RAG ingest only the [allowlist](../RAG%20Server%20Documentation/source_selection.json) at its pinned revision. Use the registry and proposal relationships for routing/filtering, not as independent corroboration. Exclude test outputs, generated views, runner source, prompts, evaluation questions/results and integration instructions from evidence retrieval. Candidate proposals must be labelled as such. Keep actual reports and participant research separate from the review corpus. No evidence or missing capability is not a pass.
+For RAG ingest only the [allowlist](../RAG%20Server%20Documentation/source_selection.json) at its pinned revision. Use the registry and proposal relationships for routing/filtering, not as independent corroboration. Exclude test outputs, generated views, runner source, prompts, evaluation questions/results and integration instructions from evidence retrieval. Candidate proposals must be labelled as such; see the current [disposition register](../catalogue/pilot03_disposition.json) and [provisional requirements mapping](../catalogue/requirements_mapping.json). Keep actual reports and participant research separate from the review corpus. No evidence or missing capability is not a pass.
 
 ## Structured tests and selection
 

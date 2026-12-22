@@ -21,10 +21,14 @@ class Consolidation(unittest.TestCase):
         for row in data["records"]:
             loc = row["source"]
             path = registry.ROOT / loc["path"]
-            self.assertEqual(paths[loc["source_id"]], loc["path"])
+            if row["suite"] == "0.3" and row["executable"]:
+                self.assertNotIn(loc["source_id"], paths)
+                self.assertEqual(paths[row["design"]["source_id"]], row["design"]["path"])
+            else:
+                self.assertEqual(paths[loc["source_id"]], loc["path"])
             self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), loc["sha256"])
             self.assertTrue((registry.ROOT / row["documentation"]).is_file())
-            if row["suite"] == "0.3":
+            if row["suite"] == "0.3" and not row["executable"]:
                 self.assertFalse(row["executable"])
                 self.assertEqual(row["status"], "proposal_only")
                 self.assertIn(row["id"], path.read_text().splitlines()[loc["line"]-1])
@@ -60,14 +64,14 @@ class Consolidation(unittest.TestCase):
             with self.subTest(mode=mode):
                 report = aaet.run_local(list(aaet.RUNNERS), mode, 1)
                 self.assertEqual(report["exit_code"], code)
-                for item, count in zip(report["suites"], (24, 12), strict=True):
+                for item, count in zip(report["suites"], (24, 12, 7), strict=True):
                     self.assertEqual(item["execution"], "reported")
                     self.assertEqual(item["native_report"]["runs"][0]["counts"], {status: count})
-                self.assertEqual(len(report["proposal_ids_not_executable"]), 51)
+                self.assertEqual(len(report["proposal_ids_not_executable"]), 44)
 
     def test_catalogue_and_output_guard(self):
         command = [sys.executable, str(registry.ROOT / "aaet.py")]
-        result = subprocess.run(command + ["catalogue", "--id", "S19"],
+        result = subprocess.run(command + ["catalogue", "--id", "S20"],
                                 capture_output=True, text=True, check=True)
         rows = json.loads(result.stdout)["records"]
         self.assertEqual(len(rows), 1)

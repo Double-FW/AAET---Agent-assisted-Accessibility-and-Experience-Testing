@@ -98,6 +98,11 @@ def native_metadata(native, suite, ids, all_ids):
                     and re.fullmatch(r"[0-9]+(?:\.[0-9]+){1,3}", native[field]),
                     "Missing or invalid runtime version")
         return {"python": native["python"], "lxml": native["lxml"]}
+    if suite == "0.3":
+        from pilot03 import VERSION, READER
+        require(native.get("reader") == READER and native.get("schema_version") == VERSION
+                and native.get("selected_case_ids") == ids, "Unexpected pilot 0.3 reader or selection")
+        return {}
     require(native.get("reader") == "synthetic fixture; per-case reader in results",
             "Unexpected pilot 0.2 reader")
     # Native pilot 0.2 does not record runtime versions.
@@ -227,7 +232,7 @@ def compare(baseline, current):
             "comparison": "incomparable" if differences else "same_declared_configuration",
             "differences": sorted(differences), "cases": rows,
             "proposal_ids_not_executable": current["proposal_ids_not_executable"],
-            "limits": LIMIT + " Pilot 0.2 runtime versions are not recorded; run origin is unverified."}
+            "limits": LIMIT + " Pilot 0.2 and 0.3 runtime versions are not recorded; run origin is unverified."}
 
 
 def retest_plan(review):

@@ -118,8 +118,8 @@
     "R16": [["handover","personalise"],["access_requirement_loss"],["access_preferences"]],
     "R17": [["operate","recover"],["ambiguous_interaction","access_requirement_loss"],["access_preferences"]],
     "R18": [["delegate","operate"],["untrusted_content","unauthorised_action"],[]],
-    "S05": [["operate","verify"],["unobserved_outcome","access_requirement_loss"],["access_preferences"]],
-    "S06": [["personalise","verify"],["access_requirement_loss"],["access_preferences"]],
+    "S05": [["operate", "verify"], ["unobserved_outcome", "access_requirement_loss"], ["access_preferences", "step_free_route", "captions", "text_communication", "combined_requirements"]],
+    "S06": [["personalise", "verify"], ["access_requirement_loss"], ["access_preferences", "step_free_route", "captions", "text_communication", "combined_requirements"]],
     "S07": [["communicate","personalise"],["communication_loss"],["communication_preference"]],
     "S08": [["personalise","operate"],["access_requirement_loss"],["access_preferences"]],
     "S09": [["operate"],["unnecessary_effort"],["paced_interaction"]],
@@ -131,8 +131,8 @@
     "S15": [["delegate","personalise"],["unnecessary_effort","unauthorised_action"],[]],
     "S16": [["compare_routes","verify"],["unequal_outcome"],[]],
     "S17": [["recover","operate"],["unnecessary_effort"],["paced_interaction"]],
-    "S18": [["personalise","verify"],["access_requirement_loss"],["combined_requirements","access_preferences"]],
-    "S19": [["verify"],["unobserved_outcome","access_requirement_loss"],["access_preferences"]],
+    "S18": [["personalise", "verify"], ["access_requirement_loss"], ["combined_requirements", "access_preferences", "step_free_route", "captions", "text_communication"]],
+    "S19": [["verify"], ["unobserved_outcome", "access_requirement_loss"], ["access_preferences", "step_free_route", "captions", "text_communication", "combined_requirements"]],
     "S20": [["decide","personalise"],["misleading_information","access_requirement_loss"],["access_preferences"]]
   }
 }

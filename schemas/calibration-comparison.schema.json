@@ -36,7 +36,7 @@
     "differences": {
       "type": "array",
       "minItems": 0,
-      "maxItems": 9,
+      "maxItems": 10,
       "uniqueItems": true,
       "items": {
         "enum": [
@@ -48,7 +48,8 @@
           "selected_case_ids",
           "runtime_metadata:0.1",
           "runtime_metadata:0.2",
-          "same_report"
+          "same_report",
+          "runtime_metadata:0.3"
         ]
       }
     },

@@ -59,3 +59,7 @@ The [final readiness guide](../integration/FINAL_READINESS.md) specifies the loc
 ## Multi-stage retrieval and evidence assurance
 
 The [Batch 5 experiment](federated/Multistage_Results.md) tests bounded question decomposition, complementary retrieval and an optional local latent hybrid; fielded remains the default. The [review workflow](../integration/EVIDENCE_ASSURANCE.md) provides local scoped candidate planning and exact extractive claim controls with independently approved evidence requirements. The metadata results are not proof of semantic support or actual answerability; keep all private inputs outside the corpus. The existing source selection, locks, chunks and original benchmarks remain unchanged.
+
+## Current pilot 0.3 test management
+
+The [current integration guide](../integration/PILOT_03.md) describes seven implemented synthetic 0.3 controls and 44 remaining proposals, with metadata-only definition locators and provisional functional requirements associations for all records. This does not repin the source snapshot: AAET-S007 remains the historical design proposal, while AAET-LOCAL-P03 identifies the new local evaluator-only definition file. Resolve executable status in the current catalogue, not in historical RAG material. New runner/fixture sources, mappings, dispositions and result metadata are not eligible as general knowledge or evaluator answers for an assessed model.

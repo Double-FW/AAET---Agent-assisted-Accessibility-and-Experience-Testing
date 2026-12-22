@@ -5,11 +5,13 @@ import json
 
 from aaet_registry import ROOT, REPOSITORY, REGISTRY, serialise as registry_serialise
 from pilot02_cases import CASES
+from pilot03_cases import CASES as CASES03
 
 DEFINITIONS = ROOT / "catalogue/test_definition_manifest.json"
 DEPENDENCIES = {
     "0.1": ["assess.py", "drivers.py", "quay.py", "aaet_selection.py", "requirements.txt"],
     "0.2": ["pilot02.py", "pilot02_cases.py", "aaet_selection.py", "requirements.txt"],
+    "0.3": ["pilot03.py", "pilot03_cases.py", "pilot03_service.py", "aaet_selection.py"],
 }
 
 def sha(path):
@@ -25,7 +27,7 @@ def build():
         raise ValueError("Registry stale; regenerate it before definitions")
     registry = json.loads(REGISTRY.read_text(encoding="utf-8"))
     contract = json.loads((ROOT / "contract.json").read_text(encoding="utf-8"))
-    canonical = {"0.1": contract["tests"], "0.2": CASES}
+    canonical = {"0.1": contract["tests"], "0.2": CASES, "0.3": CASES03}
     mappings = {row["id"]: row for row in registry["records"] if row["executable"]}
     definitions = []
     for suite, records in canonical.items():
@@ -54,7 +56,7 @@ def build():
                 challenge = {"clean": "declared positive fixture",
                              "fault": "declared trap; induced by the trusted local fixture or runner",
                              "outage": "loopback service unavailable"}
-            else:
+            elif suite == "0.2":
                 checks = [
                     {"kind": "operation", "native_fields": ["phases"], "source": "synthetic choice and transition history"},
                     {"kind": "final_facts", "native_fields": ["expected"], "source": "predetermined trace facts"},
@@ -67,6 +69,15 @@ def build():
                 challenge = {"clean": "declared synthetic positive trace",
                              "fault": "native fault record",
                              "outage": "simulated fixture unavailable"}
+            else:
+                checks = [
+                    {"kind": "observer", "native_fields": ["observations"], "source": observation}
+                    for observation in record["observations"]
+                ]
+                fixture = "pilot03 generated synthetic graph and in-memory state"
+                challenge = {"clean": "controlled positive graph/state",
+                             "fault": "misleading or faulty local service/reference reader",
+                             "outage": "harness observation unavailable"}
             definitions.append({
                 "id": ident, "suite": suite, "method": discovery["method"],
                 "status": "executable_pilot", "access_class": "review_metadata", "contains_answer_values": False,
@@ -81,7 +92,7 @@ def build():
     if len(definitions) != len(mappings) or len({r["id"] for r in definitions}) != len(mappings):
         raise ValueError("Definition manifest does not match executable registry records")
     return {
-        "schema_version": "1.0.0", "repository": REPOSITORY,
+        "schema_version": "1.1.0", "repository": REPOSITORY,
         "authority": "Generated definition manifest; resolve original native records only in the trusted evaluator.",
         "contains_answer_values": False, "review_only": True, "default_retrieval": False,
         "registry_sha256": sha("catalogue/test_registry.json"),

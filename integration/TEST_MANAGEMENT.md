@@ -11,7 +11,7 @@ Status: review-only integration guidance and local validation. This is not a com
 | Evaluate people's experience | [User evidence guide](../AAET_User_Evidence_Guide.md), appropriate consent and research design | What the actual evidence supports about people and the contexts sampled |
 | Decide whether to release | Human-owned assessment, defect review, risk and release decision | A recorded scoped decision, not proof of WCAG or legal compliance |
 
-Start with the [definition and selection guide](TEST_DEFINITIONS_AND_SELECTION.md). Keep 0.1 and 0.2 methods distinct. The 0.3 proposals are not tests that can be run. Do not treat a matching message, correct final answer alone, or an absent observation as evidence of successful interaction. No test results or user data should be indexed as general guidance or made available to the model being assessed.
+Start with the [definition and selection guide](TEST_DEFINITIONS_AND_SELECTION.md). Keep the three methods distinct. Seven bounded 0.3 controls can be run; 44 proposals cannot. See [pilot 0.3](PILOT_03.md). Do not treat a matching message, correct final answer alone, or an absent observation as evidence of successful interaction. No test results or user data should be indexed as general guidance or made available to the model being assessed.
 
 ## 2. Review a local calibration report
 
@@ -32,7 +32,7 @@ python aaet_review.py retest-plan baseline.json
 | fault | FAIL | The selected reference control detected the induced discrepancy. |
 | outage | INCONCLUSIVE | The selected reference control did not claim a result when evidence was unavailable. |
 
-The review checks the combined report schema, checkout hashes, case selection and exclusion partitions, runner and declared dependency versions, reference identities, configured reader, native run/count consistency and exit codes. For 0.1 it also checks the full and (when present) selected contract digest. It rejects stale or malformed reports rather than treating them as passes; interpret historical reports in their original trusted checkout. A digest identifies bytes; it does not prove that the run happened, that the report was not forged, or that the collector was independent. The native 0.2 report does not declare runtime versions.
+The review checks the combined report schema, checkout hashes, case selection and exclusion partitions, runner and declared dependency versions, reference identities, configured reader, native run/count consistency and exit codes. For 0.1 it also checks the full and (when present) selected contract digest. It rejects stale or malformed reports rather than treating them as passes; interpret historical reports in their original trusted checkout. A digest identifies bytes; it does not prove that the run happened, that the report was not forged, or that the collector was independent. The native 0.2 and 0.3 reports do not declare runtime versions. The combined report is version 1.2.0 with three partitions; review old versions with their original pinned checkout. Pilot 0.3 check-level verdicts are validated for native consistency without exposing original state.
 
 For every executable case exactly one review state is reported:
 

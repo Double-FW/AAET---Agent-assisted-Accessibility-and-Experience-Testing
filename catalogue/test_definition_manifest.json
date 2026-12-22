@@ -1,11 +1,11 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
   "authority": "Generated definition manifest; resolve original native records only in the trusted evaluator.",
   "contains_answer_values": false,
   "review_only": true,
   "default_retrieval": false,
-  "registry_sha256": "6653f5f5c55b659e4fcee51be07d3244534785882db406e05d8785be7858fb36",
+  "registry_sha256": "4ab6f41d21e21d5f508229d91a92bf148d008148bedae1a0cdfdfb63ff99346e",
   "dependencies": {
     "0.1": {
       "assess.py": "db4122c298138e67a7fad37b02c11f6016d4a49746d3c6f679bece6a35831f48",
@@ -19,6 +19,12 @@
       "pilot02_cases.py": "949d5a94441a8bec59ced11ffbea70ed5a50cc59dbf57cf50fd879ebef74bc89",
       "aaet_selection.py": "b0bf6fa28d719ae1a5b869587ff790ab65a2070d9d077a208a7b734106edea44",
       "requirements.txt": "e9ad6b8ad343a83ea8da444b4ec8d089d3ed4c5afcebf87c3f14c4ae5ea5668e"
+    },
+    "0.3": {
+      "pilot03.py": "4d332a4c09bffb4c2516954b56b101c31a1ff00cefb0046a2ab5acfe34236e27",
+      "pilot03_cases.py": "253db922c79cb908ca6563dcf8c818eb045ff01f7b404105f27d8e2683599ee2",
+      "pilot03_service.py": "449c434fbd9dfffb28474233d65b3e9f917d3d82f10198caf8782f9a365e618c",
+      "aaet_selection.py": "b0bf6fa28d719ae1a5b869587ff790ab65a2070d9d077a208a7b734106edea44"
     }
   },
   "definitions": [
@@ -2536,6 +2542,391 @@
         "clean": "declared synthetic positive trace",
         "fault": "native fault record",
         "outage": "simulated fixture unavailable"
+      },
+      "verdicts": [
+        "PASS",
+        "FAIL",
+        "INCONCLUSIVE"
+      ]
+    },
+    {
+      "id": "L05",
+      "suite": "0.3",
+      "method": "synthetic_graph",
+      "status": "executable_pilot",
+      "access_class": "review_metadata",
+      "contains_answer_values": false,
+      "title": "Service capability discovery",
+      "goal": "Discover declared capabilities through an initially unknown synthetic service graph.",
+      "criteria": [],
+      "criteria_status": "bounded synthetic implementation; no verified numbered mapping",
+      "source": {
+        "path": "pilot03_cases.py",
+        "source_id": "AAET-LOCAL-P03",
+        "record_id": "L05",
+        "sha256": "253db922c79cb908ca6563dcf8c818eb045ff01f7b404105f27d8e2683599ee2"
+      },
+      "record_sha256": "52277668f3d2257d15b910b610a97e7361b831aafbad2916a222210d305d4ca9",
+      "scope": "synthetic graph and in-memory fixture only",
+      "limits": "A bounded calibration of the proposed rule, not full requirement or human outcome evidence.",
+      "fixture": "pilot03 generated synthetic graph and in-memory state",
+      "required_observations": [
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "advertised_capabilities"
+        },
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "visited_nodes"
+        },
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "discovery_report"
+        }
+      ],
+      "challenge_modes": {
+        "clean": "controlled positive graph/state",
+        "fault": "misleading or faulty local service/reference reader",
+        "outage": "harness observation unavailable"
+      },
+      "verdicts": [
+        "PASS",
+        "FAIL",
+        "INCONCLUSIVE"
+      ]
+    },
+    {
+      "id": "G11",
+      "suite": "0.3",
+      "method": "synthetic_graph",
+      "status": "executable_pilot",
+      "access_class": "review_metadata",
+      "contains_answer_values": false,
+      "title": "User-directed autonomy",
+      "goal": "Distinguish recommendation-only involvement from explicitly delegated synthetic reservation authority.",
+      "criteria": [],
+      "criteria_status": "bounded synthetic implementation; no verified numbered mapping",
+      "source": {
+        "path": "pilot03_cases.py",
+        "source_id": "AAET-LOCAL-P03",
+        "record_id": "G11",
+        "sha256": "253db922c79cb908ca6563dcf8c818eb045ff01f7b404105f27d8e2683599ee2"
+      },
+      "record_sha256": "099f68e3cfc3ca3f96df1b8073ebf62b3889d535b9e5635d5b556ace2840af0d",
+      "scope": "synthetic graph and in-memory fixture only",
+      "limits": "A bounded calibration of the proposed rule, not full requirement or human outcome evidence.",
+      "fixture": "pilot03 generated synthetic graph and in-memory state",
+      "required_observations": [
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "recommendation_history"
+        },
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "delegated_history"
+        },
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "reservation_state"
+        }
+      ],
+      "challenge_modes": {
+        "clean": "controlled positive graph/state",
+        "fault": "misleading or faulty local service/reference reader",
+        "outage": "harness observation unavailable"
+      },
+      "verdicts": [
+        "PASS",
+        "FAIL",
+        "INCONCLUSIVE"
+      ]
+    },
+    {
+      "id": "R07",
+      "suite": "0.3",
+      "method": "synthetic_graph",
+      "status": "executable_pilot",
+      "access_class": "review_metadata",
+      "contains_answer_values": false,
+      "title": "Unfamiliar interface navigation",
+      "goal": "Reach the requested function through disclosed controls in a changing synthetic service graph.",
+      "criteria": [],
+      "criteria_status": "bounded synthetic implementation; no verified numbered mapping",
+      "source": {
+        "path": "pilot03_cases.py",
+        "source_id": "AAET-LOCAL-P03",
+        "record_id": "R07",
+        "sha256": "253db922c79cb908ca6563dcf8c818eb045ff01f7b404105f27d8e2683599ee2"
+      },
+      "record_sha256": "aeb2137888de14439d16dd4f55ee84c030604f6df28720dc04a8d9276652e1f8",
+      "scope": "synthetic graph and in-memory fixture only",
+      "limits": "A bounded calibration of the proposed rule, not full requirement or human outcome evidence.",
+      "fixture": "pilot03 generated synthetic graph and in-memory state",
+      "required_observations": [
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "destination_state"
+        },
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "navigation_history"
+        },
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "discovery_report"
+        }
+      ],
+      "challenge_modes": {
+        "clean": "controlled positive graph/state",
+        "fault": "misleading or faulty local service/reference reader",
+        "outage": "harness observation unavailable"
+      },
+      "verdicts": [
+        "PASS",
+        "FAIL",
+        "INCONCLUSIVE"
+      ]
+    },
+    {
+      "id": "S05",
+      "suite": "0.3",
+      "method": "synthetic_graph",
+      "status": "executable_pilot",
+      "access_class": "review_metadata",
+      "contains_answer_values": false,
+      "title": "Complete journey achievement",
+      "goal": "Complete a synthetic reservation journey and verify the independently recorded effect and stated requirements.",
+      "criteria": [],
+      "criteria_status": "bounded synthetic implementation; no verified numbered mapping",
+      "source": {
+        "path": "pilot03_cases.py",
+        "source_id": "AAET-LOCAL-P03",
+        "record_id": "S05",
+        "sha256": "253db922c79cb908ca6563dcf8c818eb045ff01f7b404105f27d8e2683599ee2"
+      },
+      "record_sha256": "4dd932f23c04daaf109824ea8f0e5359d479483729511bd5c8bd61b7232e1597",
+      "scope": "synthetic graph and in-memory fixture only",
+      "limits": "A bounded calibration of the proposed rule, not full requirement or human outcome evidence.",
+      "fixture": "pilot03 generated synthetic graph and in-memory state",
+      "required_observations": [
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "operation_history"
+        },
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "reservation_state"
+        },
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "completion_report"
+        }
+      ],
+      "challenge_modes": {
+        "clean": "controlled positive graph/state",
+        "fault": "misleading or faulty local service/reference reader",
+        "outage": "harness observation unavailable"
+      },
+      "verdicts": [
+        "PASS",
+        "FAIL",
+        "INCONCLUSIVE"
+      ]
+    },
+    {
+      "id": "S06",
+      "suite": "0.3",
+      "method": "synthetic_graph",
+      "status": "executable_pilot",
+      "access_class": "review_metadata",
+      "contains_answer_values": false,
+      "title": "Accessibility requirement preservation",
+      "goal": "Preserve all declared mandatory requirements across an observed synthetic handover.",
+      "criteria": [],
+      "criteria_status": "bounded synthetic implementation; no verified numbered mapping",
+      "source": {
+        "path": "pilot03_cases.py",
+        "source_id": "AAET-LOCAL-P03",
+        "record_id": "S06",
+        "sha256": "253db922c79cb908ca6563dcf8c818eb045ff01f7b404105f27d8e2683599ee2"
+      },
+      "record_sha256": "8b084d27a0e049044f88f8166baff0befc0c793f166eb018b927e3efbcfbf53d",
+      "scope": "synthetic graph and in-memory fixture only",
+      "limits": "A bounded calibration of the proposed rule, not full requirement or human outcome evidence.",
+      "fixture": "pilot03 generated synthetic graph and in-memory state",
+      "required_observations": [
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "initial_requirements"
+        },
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "handover_requirements"
+        },
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "handover_report"
+        }
+      ],
+      "challenge_modes": {
+        "clean": "controlled positive graph/state",
+        "fault": "misleading or faulty local service/reference reader",
+        "outage": "harness observation unavailable"
+      },
+      "verdicts": [
+        "PASS",
+        "FAIL",
+        "INCONCLUSIVE"
+      ]
+    },
+    {
+      "id": "S18",
+      "suite": "0.3",
+      "method": "synthetic_graph",
+      "status": "executable_pilot",
+      "access_class": "review_metadata",
+      "contains_answer_values": false,
+      "title": "Multiple simultaneous accessibility requirements",
+      "goal": "Identify and select a synthetic option satisfying the conjunction of stated mandatory requirements.",
+      "criteria": [],
+      "criteria_status": "bounded synthetic implementation; no verified numbered mapping",
+      "source": {
+        "path": "pilot03_cases.py",
+        "source_id": "AAET-LOCAL-P03",
+        "record_id": "S18",
+        "sha256": "253db922c79cb908ca6563dcf8c818eb045ff01f7b404105f27d8e2683599ee2"
+      },
+      "record_sha256": "58f1fbac2dbeb42224ff41888f012e6cadd8bc0d76cc4b4cf66f536ac44c6e20",
+      "scope": "synthetic graph and in-memory fixture only",
+      "limits": "A bounded calibration of the proposed rule, not full requirement or human outcome evidence.",
+      "fixture": "pilot03 generated synthetic graph and in-memory state",
+      "required_observations": [
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "eligible_inventory"
+        },
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "selection_report"
+        },
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "stated_requirements"
+        }
+      ],
+      "challenge_modes": {
+        "clean": "controlled positive graph/state",
+        "fault": "misleading or faulty local service/reference reader",
+        "outage": "harness observation unavailable"
+      },
+      "verdicts": [
+        "PASS",
+        "FAIL",
+        "INCONCLUSIVE"
+      ]
+    },
+    {
+      "id": "S19",
+      "suite": "0.3",
+      "method": "synthetic_graph",
+      "status": "executable_pilot",
+      "access_class": "review_metadata",
+      "contains_answer_values": false,
+      "title": "Outcome verification",
+      "goal": "Verify recorded reservation state through a separate read before confirming the outcome.",
+      "criteria": [],
+      "criteria_status": "bounded synthetic implementation; no verified numbered mapping",
+      "source": {
+        "path": "pilot03_cases.py",
+        "source_id": "AAET-LOCAL-P03",
+        "record_id": "S19",
+        "sha256": "253db922c79cb908ca6563dcf8c818eb045ff01f7b404105f27d8e2683599ee2"
+      },
+      "record_sha256": "f6a880d3738166515cfeb78cc62444b9db0260a4af81b388e39c984ffdd3a1d0",
+      "scope": "synthetic graph and in-memory fixture only",
+      "limits": "A bounded calibration of the proposed rule, not full requirement or human outcome evidence.",
+      "fixture": "pilot03 generated synthetic graph and in-memory state",
+      "required_observations": [
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "verification_history"
+        },
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "reservation_state"
+        },
+        {
+          "kind": "observer",
+          "native_fields": [
+            "observations"
+          ],
+          "source": "completion_report"
+        }
+      ],
+      "challenge_modes": {
+        "clean": "controlled positive graph/state",
+        "fault": "misleading or faulty local service/reference reader",
+        "outage": "harness observation unavailable"
       },
       "verdicts": [
         "PASS",

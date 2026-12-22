@@ -99,7 +99,10 @@ def federated_modules():
 def asset_paths():
     # Digest metadata only. Original evaluator contents and answer values are not exported.
     paths = [
-        "aaet.py", "aaet_registry.py", "aaet_selection.py",
+        "aaet.py", "aaet_registry.py", "aaet_selection.py", "aaet_requirements.py",
+        "pilot03.py", "pilot03_cases.py", "pilot03_service.py", "verify_pilot03.py",
+        "catalogue/requirements_mapping.json", "catalogue/pilot03_disposition.json",
+        "catalogue/selection_profiles.json", "integration/PILOT_03.md", "tests/test_pilot03_and_requirements.py",
         "aaet_definition_manifest.py", "aaet_review.py", "aaet_integration.py", "aaet_readiness.py",
         "requirements.txt", "requirements-dev.txt", "catalogue/test_registry.json",
         "catalogue/test_definition_manifest.json", "catalogue/proposal_relationships.json",
