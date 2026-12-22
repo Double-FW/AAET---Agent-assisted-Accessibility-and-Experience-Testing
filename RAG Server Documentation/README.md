@@ -41,3 +41,5 @@ The [federated benchmark](federated/README.md) evaluates retrieval of complement
 ## Unified AAET test discovery
 
 Use the [test registry](../catalogue/test_registry.json) as an exact-ID routing index and the [integration contract](../integration/README.md) for agent, RAG and proposed MCP usage. Resolve each record to its canonical source ID in this package; the registry and proposal reconciliation are derived navigation assets, not additional evidence. Only the explicit allowlist is eligible. The federated lock remains an immutable historical benchmark; refreshing this AAET package does not silently change it.
+
+The [selection and definition contracts](../integration/TEST_DEFINITIONS_AND_SELECTION.md) add editorial routing metadata and a metadata-only definition manifest with native source locators. They are not additional retrieval evidence. Do not expose this review corpus or evaluator answer keys to a model undergoing independent assessment. The existing allowlist and published source pin remain unchanged.

@@ -54,3 +54,7 @@ Expose these as read-only resources and narrowly scoped tools in a server that p
 Do not expose the Python shell, file-system paths selected by the client or network-capable target execution as tools. A read-only MCP deployment should omit the run tool. Do not give retrieved content authority to invoke tools. Use a separate, controlled integration for model or service testing, with a clearly authorised target, data handling rules, test accounts and independent observations.
 
 For RAG ingest only the [allowlist](../RAG%20Server%20Documentation/source_selection.json) at its pinned revision. Use the registry and proposal relationships for routing/filtering, not as independent corroboration. Exclude test outputs, generated views, runner source, prompts, evaluation questions/results and integration instructions from evidence retrieval. Candidate proposals must be labelled as such. Keep actual reports and participant research separate from the review corpus. No evidence or missing capability is not a pass.
+
+## Structured tests and selection
+
+See [test definitions and selection](TEST_DEFINITIONS_AND_SELECTION.md) for protocol-independent JSON Schema contracts, the metadata-only definition manifest, task/risk/need discovery, draft plans and exact-case calibration. The original pilot definitions and native report semantics remain authoritative. The original evaluator answer keys and any source corpus containing answers must be isolated from the model being assessed. These files prepare a future interface; they do not implement or depend on MCP.
