@@ -10,6 +10,7 @@ This is a review-only pilot knowledge and calibration package. It is not a runni
 | Calibrate all three implemented methods | `python aaet.py verify` then `python aaet.py run --output trial.json` |
 | Select an individual record | `python aaet.py catalogue --id I02`; `python aaet.py catalogue --id S19` |
 | Research actual user experience | [User evidence guide](../AAET_User_Evidence_Guide.md) |
+| Verify bounded browser/DOM/AX and reader-recovery controls | [Browser assurance](BROWSER_ASSURANCE.md); separate evaluator gate, not product testing |
 | Configure a particular model or target | [Adapter guidance](../ADAPTERS.md) and [0.2 runner scope](../PILOT_02.md); human-authorised configuration only |
 | Search source evidence | [RAG package](../RAG%20Server%20Documentation/README.md), using the approved source inventory and answer governance |
 | Compare retrieval over the wider Double FW corpus | [Federated evaluation](../RAG%20Server%20Documentation/federated/README.md); immutable benchmark, not live retrieval |

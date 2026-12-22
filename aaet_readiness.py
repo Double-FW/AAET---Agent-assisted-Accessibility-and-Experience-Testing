@@ -101,6 +101,9 @@ def asset_paths():
     paths = [
         "aaet.py", "aaet_registry.py", "aaet_selection.py", "aaet_requirements.py",
         "pilot03.py", "pilot03_cases.py", "pilot03_service.py", "verify_pilot03.py",
+        "browser_assurance.py", "browser_assurance_fixture.py", "requirements-browser.txt",
+        "integration/BROWSER_ASSURANCE.md", "tests/test_browser_assurance.py",
+        ".github/workflows/browser-assurance.yml",
         "catalogue/requirements_mapping.json", "catalogue/pilot03_disposition.json",
         "catalogue/selection_profiles.json", "integration/PILOT_03.md", "tests/test_pilot03_and_requirements.py",
         "aaet_definition_manifest.py", "aaet_review.py", "aaet_integration.py", "aaet_readiness.py",
