@@ -1,7 +1,7 @@
 {
-  "package_version": "1.0.0-review.1",
+  "package_version": "1.0.0-review.2",
   "status": "review_candidate",
-  "previous_baseline": "4ab267a7f926602e66cd57c0e3762da66887fa44",
+  "previous_baseline": "24e789da453f989afc69708eca96621b0942b930",
   "historical_expected_drift": [
     "README.md"
   ],

@@ -47,7 +47,7 @@ For lock refresh: review repository visibility and selected-source changes, run 
 
 ## Previous generation
 
-The original 19-repository lock, questions, profiles, floors and observed results remain in [baseline_19](baseline_19/README.md). All 42 original questions are unchanged; the 20-repository run includes three new paired Little Book cross-domain families. To reproduce the original regression baseline, run from this directory: python federated.py --generation-dir baseline_19 --repos /path/to/clones --check-floor. The [comparison](comparison_19_to_20.json) isolates the unchanged questions, because comparing changed denominators as if they were the same evaluation is misleading. New floors describe a new generation, not relaxed approval standards.
+The original 19-repository lock, questions, profiles, floors and links to archived observed results remain in [baseline_19](baseline_19/README.md). All 42 original questions are unchanged; the 20-repository run includes three new paired Little Book cross-domain families. To reproduce the original regression baseline, run from this directory: python federated.py --generation-dir baseline_19 --repos /path/to/clones --check-floor. The [comparison](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-/blob/24e789da453f989afc69708eca96621b0942b930/RAG%20Server%20Documentation/federated/comparison_19_to_20.json) isolates the unchanged questions, because comparing changed denominators as if they were the same evaluation is misleading. New floors describe a new generation, not relaxed approval standards.
 
 ## Document-level retrieval trial
 
@@ -63,7 +63,7 @@ A correct document alone does not satisfy an evidence group. The compact observe
 results are versioned in `document_trial_results.json`; full scoped ranking and
 diagnostic traces are emitted by the runner.
 
-## Batch 3: review navigation and complementary retrieval
+## Scoped review navigation and complementary retrieval
 
 The [cross-repository integration guide](../../integration/CROSS_REPOSITORY_RETRIEVAL.md) describes the 13 explicit test-management task routes across all twenty reviewed domains, the local `discovery.py` search and exact scoped lookup, metadata-only response contract and permission boundaries. The new operation preserves collision ambiguity and source/commit/span identity; it does not generate answers or copy raw excerpts. Editorial task routes are suggestions, not rank filters, test equivalences or evidence of coverage. The current AAET test registry and management contracts remain separate from this historical corpus.
 
@@ -73,6 +73,6 @@ The [complementary lexical trial](Complementary_Results.md) records the measured
 
 Use the [final readiness guide](../../integration/FINAL_READINESS.md) for operator-owned review grants, strict versioned requests, scoped search/lookup and citation integrity checks. Verify the actual pinned corpus through `python validate_integration.py --repos /path/to/pinned-public-clones`; this checks the known identifier collision, permitted domains, citation tampering and no answer decision. It complements both experimental comparisons without changing the baseline, and does not exercise an MCP host or validate claim support.
 
-## Batch 5: multi-stage retrieval and evidence-support controls
+## Multi-stage retrieval and evidence-support controls
 
 [Measured results](Multistage_Results.md) compare literal clause/domain fusion against the unchanged baseline and complementary experiment. The selected `conservative_clause` candidate is available as an explicit experimental search method; the default remains fielded. The optional development-only latent semantic trial uses local numerical dependencies, not a downloaded model. Run `python evaluate_multistage.py --repos <locked-clones> --check-recorded` and `python validate_assurance.py --repos <locked-clones>`. The [evidence assurance workflow](../../integration/EVIDENCE_ASSURANCE.md) separates candidate searches for independently specified requirements from exact extractive claim checking over operator-approved groups. It emits metadata only, not semantic or completeness approval for a real answer. Do not ingest or publish approved evidence mappings, draft claims or raw sources. No server or additional remote tool is implemented.

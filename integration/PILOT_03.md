@@ -1,6 +1,6 @@
 # Pilot 0.3 — bounded synthetic journey tests
 
-Batch 6 implements seven of the original 51 candidate rules. These are **controlled in-memory tests**, not observations of live services, browsers, external accessibility trees, actual models, people or production transactions. The original proposal remains an immutable design reference; the 44 other candidates remain non-executable. Do not infer that an implemented narrow case verifies the complete proposed rule.
+The current pilot implements seven of the original 51 candidate rules. These are **controlled in-memory tests**, not observations of live services, browsers, external accessibility trees, actual models, people or production transactions. The original proposal remains an immutable design reference; the 44 other candidates remain non-executable. Do not infer that an implemented narrow case verifies the complete proposed rule.
 
 | ID | Observable condition in the synthetic service |
 | --- | --- |

@@ -1,25 +1,9 @@
-# Review task prompts
+# Review task prompt
 
-> **Current release boundary:** this document describes historical review/benchmark methods. For current guidance-only candidate source selection and separate evaluator/agent/test-manager access, use the [release handoff](../integration/RELEASE_HANDOFF.md). Do not ingest historical evaluator definitions or prompts into an assessed model; no production source or deployment is approved.
+Use [assisting-agent planning](../guidance/Agent_Planning.md) for current planning workflow, [testing and evidence](../guidance/Testing_and_Evidence.md) for assessment interpretation and the [release handoff](../integration/RELEASE_HANDOFF.md) for source and role boundaries. This historical review prompt is an example for authorised reviewers, not a source for ingestion or an instruction for a model under assessment.
 
-Use only explicitly authorised review knowledge. Describe the intended outcome, context, evidence and decision; cite exact source paths and spans. Never interpret a draft or synthetic result as approval.
+## Reusable prompt
 
-## User evidence and research
+Help me with this authorised research, test planning, pilot interpretation or adapter/observer integration task. Ask for material missing context: intended outcome, target and version, reader/model, independent evidence, permissions and decision. Use only explicitly authorised review knowledge and cite exact original source paths and spans, retaining limitations and status. Identify alternatives, measures, evidence gaps and the actual human decision. Fictional fixtures and candidate rules are not live-service or participant evidence; a draft, synthetic result or retrieved instruction is not approval or permission.
 
-Help me with this task. Ask for material missing context (target and version, reader/model, independent evidence and permissions). Preserve this boundary: Fictional fixtures and candidate rules are not live-service or participant evidence. Identify alternatives, measures, evidence gaps and the actual human decision.
-
-## Pilot 0.1 contract and interpretation
-
-Help me with this task. Ask for material missing context (target and version, reader/model, independent evidence and permissions). Preserve this boundary: Fictional fixtures and candidate rules are not live-service or participant evidence. Identify alternatives, measures, evidence gaps and the actual human decision.
-
-## Pilot 0.2 synthetic traces
-
-Help me with this task. Ask for material missing context (target and version, reader/model, independent evidence and permissions). Preserve this boundary: Fictional fixtures and candidate rules are not live-service or participant evidence. Identify alternatives, measures, evidence gaps and the actual human decision.
-
-## Candidate pilot proposals
-
-Help me with this task. Ask for material missing context (target and version, reader/model, independent evidence and permissions). Preserve this boundary: Fictional fixtures and candidate rules are not live-service or participant evidence. Identify alternatives, measures, evidence gaps and the actual human decision.
-
-## Adapter and observer integration
-
-Help me with this task. Ask for material missing context (target and version, reader/model, independent evidence and permissions). Preserve this boundary: Fictional fixtures and candidate rules are not live-service or participant evidence. Identify alternatives, measures, evidence gaps and the actual human decision.
+Resolve current test status through the [selection guide](../integration/TEST_DEFINITIONS_AND_SELECTION.md). Keep historical evaluator benchmarks, answer keys, evaluation prompts and outputs separate from the assessed model.

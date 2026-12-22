@@ -329,7 +329,7 @@
     {
       "asset_class": "evaluator_only",
       "path": "tests/test_release_handoff.py",
-      "sha256": "70d43cb501f9290eb94010096564836ac6efe69e1c2588aa93ca506d1071b206"
+      "sha256": "d39b04135d22a955155e05393d51e9b769b48d57a1cf98c925d5076317a0c350"
     },
     {
       "asset_class": "evaluator_only",
@@ -360,7 +360,7 @@
   "audience": "trusted_isolated_evaluator",
   "default_retrieval": false,
   "ingestion_candidates": false,
-  "package_version": "1.0.0-review.1",
+  "package_version": "1.0.0-review.2",
   "production_approved": false,
   "profile": "evaluator",
   "purpose": "local_controlled_evaluation",

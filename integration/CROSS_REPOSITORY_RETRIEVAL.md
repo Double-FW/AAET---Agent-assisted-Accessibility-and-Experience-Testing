@@ -83,7 +83,7 @@ The machine-readable response deliberately contains no passage text, actual evid
 | Describe a testing task | `route_plan(task, lock, lock_sha256, routes)` | Exact editorial task ID and operator-pinned metadata |
 | Search guidance locators | `Discovery.search(query, k, repositories, method)` | Review question, explicitly permitted domains and 1–20 results |
 | Resolve an identity | `Discovery.lookup(kind, identifier, repository, source_id, offset, limit)` | Exact source or record ID, owning repository and optional source qualifier |
-| Review actual tests and decisions | [Batch 2 review operations](TEST_MANAGEMENT.md) | Authorised report and ledger references; separate private storage |
+| Review actual tests and decisions | [test-management review operations](TEST_MANAGEMENT.md) | Authorised report and ledger references; separate private storage |
 
 Instantiate discovery only from the verified corpus returned by `federated.load_corpus` and the trusted lock/profile files. Reuse the full-corpus engines lazily within one verified snapshot instance; restricted scopes use isolated indexes that are not cached. Rebuild the instance when the approved generation changes; do not mutate its inputs or reuse its indexes across different access scopes. The CLI accepts an operator-controlled clone directory; a future tool must never let a client choose its own filesystem path, URL, lock, corpus, program or revision. Enforce permission independently, including before resolving any locator and returning an excerpt. Expose only reviewed, allowed operations; no arbitrary shell, Git or target execution. No MCP SDK, transport, service or deployment is included. Review actual evidence and release decisions separately; search neither creates issues nor runs tests.
 
