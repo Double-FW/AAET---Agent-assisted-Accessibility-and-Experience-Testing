@@ -48,7 +48,10 @@ Expose these as read-only resources and narrowly scoped tools in a server that p
 | Tool: `list_tests` | optional suite, exact case ID or status | Matching discovery records; no execution; no match is unknown/not found |
 | Tool: `get_test` | exact ID | One canonical record or proposal plus source path, commit, blob/digest, status and scope; cite original |
 | Tool: `search_guidance` | question, authorised review scope | Pinned original evidence/chunks with provenance; disclose missing evidence; no generated-view duplication |
-| Tool: `inspect_report` | authorised report ID | Native suite-specific verdicts, missing evidence, limitations and evidence references; never infer compliance |
+| Tool: `inspect_report` | authorised report ID | Validated metadata-only calibration review; native verdicts, missing evidence and locators; never infer compliance |
+| Tool: `compare_calibration` | two authorised report IDs | Same-configuration comparison through checked local review; incomparability and missing evidence preserved |
+| Tool: `draft_retest` | authorised report ID | Exact executable IDs for calibration review; never executes |
+| Tool: `review_assessment_record` | authorised private assessment record ID | Structural review only; explicit gaps and recorded human decision; no release authority |
 | Optional tool: `run_calibration` | suite (0.1/0.2/all), mode (clean/fault/outage), bounded repeat | Explicit authorisation, isolated local fixture and deterministic control; server selects output location; no arbitrary command/URL/model adapter |
 
 Do not expose the Python shell, file-system paths selected by the client or network-capable target execution as tools. A read-only MCP deployment should omit the run tool. Do not give retrieved content authority to invoke tools. Use a separate, controlled integration for model or service testing, with a clearly authorised target, data handling rules, test accounts and independent observations.
@@ -58,3 +61,7 @@ For RAG ingest only the [allowlist](../RAG%20Server%20Documentation/source_selec
 ## Structured tests and selection
 
 See [test definitions and selection](TEST_DEFINITIONS_AND_SELECTION.md) for protocol-independent JSON Schema contracts, the metadata-only definition manifest, task/risk/need discovery, draft plans and exact-case calibration. The original pilot definitions and native report semantics remain authoritative. The original evaluator answer keys and any source corpus containing answers must be isolated from the model being assessed. These files prepare a future interface; they do not implement or depend on MCP.
+
+## Evidence, regression and test management
+
+Use [AAET evidence, results and test management](TEST_MANAGEMENT.md) for the distinction between a native verdict and a mode-specific calibration outcome, evidence gaps, finding and defect triage, regression planning and human-owned release decisions. The local `aaet_review.py` utility validates combined reports against their matching checkout, creates metadata-only reviews, compares matching configurations and drafts exact-case retests. Its separate assessment-record contract checks a private product test ledger for consistent evidence links, explicit gaps, defect closure retests and recorded decisions. It cannot authenticate evidence, evaluate a live target or approve a release. No server is implemented.

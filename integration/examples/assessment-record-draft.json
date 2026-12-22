@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "authorised_product_assessment",
+  "assessment_ref": "replace-with-local-assessment-reference",
+  "target_version": "replace-with-authorised-target-version",
+  "scope_ref": "replace-with-approved-test-plan-reference",
+  "limitations": "Blank planning template: no service, model or people tested.",
+  "evidence": [],
+  "assessments": [
+    {
+      "id": "A1",
+      "requirement_ref": "replace-with-reviewed-requirement-reference",
+      "context_ref": "replace-with-specified-task-and-environment-reference",
+      "measurement": "service_or_agent_observation",
+      "result": "not_evaluated",
+      "evidence_ids": [],
+      "reviewer_ref": "unassigned",
+      "rationale": "Pending selection, authorisation, execution and evidence review."
+    }
+  ],
+  "findings": [],
+  "defects": [],
+  "decision": {
+    "state": "not_decided",
+    "reviewer_ref": null,
+    "recorded_at": null,
+    "rationale": "No decision has been made.",
+    "exceptions": []
+  }
+}
