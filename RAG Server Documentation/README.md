@@ -47,3 +47,7 @@ The [selection and definition contracts](../integration/TEST_DEFINITIONS_AND_SEL
 ## Operational evidence boundary
 
 The [test-management guide](../integration/TEST_MANAGEMENT.md) provides separate local review and record contracts. Operational calibration outputs, private product assessment records, finding/defect records, research evidence and release decisions are not knowledge-base sources. Do not add integration instructions, schemas, draft templates or result projections to the existing allowlist. Retain the canonical guidance sources and their evidence limitations; never substitute an operational or synthetic result for evidence about actual users or conformance.
+
+## Task-based cross-repository navigation
+
+The [cross-repository test-management guide](../integration/CROSS_REPOSITORY_RETRIEVAL.md) adds editorial task routes, scoped exact-ID lookup, citation locators and a selectable experimental ranking method across the same frozen public corpus. The route metadata, tool contracts and evaluation outputs are not source evidence. The verified metadata projection retains original repository, source revision, blob, span, declared status, approval and authority without repeating passage text or answer values. The local AAET source allowlist, generated chunks and source pin are unchanged; the historical federated pin is not silently refreshed. See the [measured trial](federated/Complementary_Results.md) for both improvements and remaining evidence gaps.

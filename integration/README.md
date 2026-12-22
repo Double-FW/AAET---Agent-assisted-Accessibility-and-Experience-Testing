@@ -65,3 +65,7 @@ See [test definitions and selection](TEST_DEFINITIONS_AND_SELECTION.md) for prot
 ## Evidence, regression and test management
 
 Use [AAET evidence, results and test management](TEST_MANAGEMENT.md) for the distinction between a native verdict and a mode-specific calibration outcome, evidence gaps, finding and defect triage, regression planning and human-owned release decisions. The local `aaet_review.py` utility validates combined reports against their matching checkout, creates metadata-only reviews, compares matching configurations and drafts exact-case retests. Its separate assessment-record contract checks a private product test ledger for consistent evidence links, explicit gaps, defect closure retests and recorded decisions. It cannot authenticate evidence, evaluate a live target or approve a release. No server is implemented.
+
+## Cross-repository discovery and review
+
+The [cross-repository retrieval guide](CROSS_REPOSITORY_RETRIEVAL.md) documents 13 test-management routes over the twenty pinned Double FW public review domains, including scoped lookup of colliding record IDs, metadata-only search and the experimental complementary ranking comparison. A route is editorial guidance, not an executable-test mapping or permission. Keep the current AAET registry and local assessment workflows separate from the historical federated corpus. The new local navigation operations and JSON response contract can be adapted later to a read-only MCP interface; execution and private evidence require separate controls.
