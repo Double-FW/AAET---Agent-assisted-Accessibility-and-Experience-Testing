@@ -13,6 +13,7 @@ from urllib.parse import quote
 
 import federated as f
 from complementary import ComplementaryLexical
+from multistage import MultiStage
 from eval_retrieval import tokens
 
 HERE = Path(__file__).resolve().parent
@@ -140,7 +141,7 @@ class Discovery:
         require(isinstance(query, str) and 0 < len(query) <= 1500 and bool(tokens(query)),
                 "Use a nonempty bounded review question")
         require(type(k) is int and 1 <= k <= 20, "Search limit must be 1 to 20")
-        require(method in ("fielded_lexical", "complementary_lexical"), "Unsupported search method")
+        require(method in ("fielded_lexical", "complementary_lexical", "conservative_clause"), "Unsupported search method")
         repos = sorted(self.entries) if repositories is None else repositories
         require(isinstance(repos, list) and bool(repos) and all(isinstance(r, str) for r in repos)
                 and len(set(repos)) == len(repos) and set(repos) <= self.entries.keys(),
@@ -151,11 +152,16 @@ class Discovery:
         all_domains = set(repos) == self.entries.keys()
         engine = self._global_engines.get(method) if all_domains else None
         if engine is None:
-            engine = (f.v2.FieldedLexical(rows) if method == "fielded_lexical"
-                      else ComplementaryLexical(rows, profiles))
+            if method == "fielded_lexical":
+                engine = f.v2.FieldedLexical(rows)
+            elif method == "complementary_lexical":
+                engine = ComplementaryLexical(rows, profiles)
+            else:
+                engine = MultiStage(rows, profiles)
             if all_domains:
                 self._global_engines[method] = engine
-        ranked = engine.retrieve(query, k)
+        ranked = (engine.retrieve(query, k, method) if method == "conservative_clause"
+                  else engine.retrieve(query, k))
         return {**base(self.lock_sha256, "search"), "method": method, "searched_repositories": sorted(repos),
                 "candidate_status": "candidates_for_review" if ranked else "no_lexical_match",
                 "limit": k, "hits": [self.locator(self.by_id[cid]) for cid in ranked],
@@ -208,7 +214,7 @@ def main():
         if name == "search":
             cmd.add_argument("--query", required=True)
             cmd.add_argument("--repository", action="append")
-            cmd.add_argument("--method", choices=["fielded_lexical", "complementary_lexical"], default="fielded_lexical")
+            cmd.add_argument("--method", choices=["fielded_lexical", "complementary_lexical", "conservative_clause"], default="fielded_lexical")
             cmd.add_argument("--limit", type=int, default=10)
         else:
             cmd.add_argument("--kind", choices=["source_id", "record_id"], required=True)

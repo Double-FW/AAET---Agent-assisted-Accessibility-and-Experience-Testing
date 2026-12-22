@@ -41,3 +41,5 @@ jobs:
           python evaluate_complementary.py --repos "$RUNNER_TEMP/double-fw-public" --check-floor
           python validate_navigation.py --repos "$RUNNER_TEMP/double-fw-public"
           python validate_integration.py --repos "$RUNNER_TEMP/double-fw-public"
+          python evaluate_multistage.py --repos "$RUNNER_TEMP/double-fw-public" --check-recorded
+          python validate_assurance.py --repos "$RUNNER_TEMP/double-fw-public"
