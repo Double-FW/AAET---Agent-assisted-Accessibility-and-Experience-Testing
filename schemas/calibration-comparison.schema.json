@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Same-configuration calibration comparison",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "scope",
+    "baseline_report_sha256",
+    "current_report_sha256",
+    "comparison",
+    "differences",
+    "cases",
+    "proposal_ids_not_executable",
+    "limits"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "scope": {
+      "const": "synthetic_calibration_comparison"
+    },
+    "baseline_report_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "current_report_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "comparison": {
+      "enum": [
+        "incomparable",
+        "same_declared_configuration"
+      ]
+    },
+    "differences": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 9,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "registry_sha256",
+          "definition_manifest_sha256",
+          "wrapper_sha256",
+          "mode",
+          "repeat",
+          "selected_case_ids",
+          "runtime_metadata:0.1",
+          "runtime_metadata:0.2",
+          "same_report"
+        ]
+      }
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 10000,
+      "uniqueItems": false,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "baseline_state",
+          "current_state",
+          "change"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+[0-9]+$"
+          },
+          "baseline_state": {
+            "enum": [
+              "as_expected",
+              "unexpected",
+              "unstable",
+              "runner_unavailable",
+              "not_selected"
+            ]
+          },
+          "current_state": {
+            "enum": [
+              "as_expected",
+              "unexpected",
+              "unstable",
+              "runner_unavailable",
+              "not_selected"
+            ]
+          },
+          "change": {
+            "enum": [
+              "incomparable",
+              "not_selected",
+              "missing_evidence",
+              "unstable_review",
+              "unchanged_expected",
+              "new_discrepancy",
+              "cleared_discrepancy",
+              "persistent_discrepancy"
+            ]
+          }
+        }
+      }
+    },
+    "proposal_ids_not_executable": {
+      "$ref": "#/$defs/ids"
+    },
+    "limits": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4000,
+      "pattern": "\\S"
+    }
+  },
+  "$defs": {
+    "hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "ids": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 10000,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]+[0-9]+$"
+      }
+    }
+  }
+}

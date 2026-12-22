@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Draft AAET synthetic retest plan",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "scope",
+    "source_report_sha256",
+    "registry_sha256",
+    "definition_manifest_sha256",
+    "wrapper_sha256",
+    "mode",
+    "repeat",
+    "case_ids",
+    "status",
+    "not_selected_case_ids",
+    "proposal_ids_not_executable",
+    "limits"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "scope": {
+      "const": "draft_synthetic_retest"
+    },
+    "source_report_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "registry_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "definition_manifest_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "wrapper_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "mode": {
+      "enum": [
+        "clean",
+        "fault",
+        "outage"
+      ]
+    },
+    "repeat": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100
+    },
+    "case_ids": {
+      "$ref": "#/$defs/ids"
+    },
+    "status": {
+      "enum": [
+        "review_required",
+        "no_discrepancy_in_selected_controls"
+      ]
+    },
+    "not_selected_case_ids": {
+      "$ref": "#/$defs/ids"
+    },
+    "proposal_ids_not_executable": {
+      "$ref": "#/$defs/ids"
+    },
+    "limits": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4000,
+      "pattern": "\\S"
+    }
+  },
+  "$defs": {
+    "hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "ids": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 10000,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]+[0-9]+$"
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Assessment record structural review (not assurance)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "scope",
+    "source_record_sha256",
+    "validation",
+    "unresolved_assessment_ids",
+    "open_finding_ids",
+    "open_defect_ids",
+    "superseded_failed_assessment_ids",
+    "recorded_decision",
+    "human_review_required",
+    "limits"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "scope": {
+      "const": "assessment_record_review"
+    },
+    "source_record_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "validation": {
+      "const": "structure_and_references_only"
+    },
+    "unresolved_assessment_ids": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 10000,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/id"
+      }
+    },
+    "open_finding_ids": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 10000,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/id"
+      }
+    },
+    "open_defect_ids": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 10000,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/id"
+      }
+    },
+    "superseded_failed_assessment_ids": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 10000,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/id"
+      }
+    },
+    "recorded_decision": {
+      "enum": [
+        "not_decided",
+        "hold",
+        "approved",
+        "approved_with_exceptions"
+      ]
+    },
+    "human_review_required": {
+      "const": true
+    },
+    "limits": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4000,
+      "pattern": "\\S"
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"
+    },
+    "hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  }
+}

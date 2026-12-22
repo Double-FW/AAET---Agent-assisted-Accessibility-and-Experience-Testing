@@ -1,0 +1,210 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Metadata-only AAET calibration review",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "scope",
+    "source_report_sha256",
+    "registry_sha256",
+    "definition_manifest_sha256",
+    "wrapper_sha256",
+    "provenance",
+    "mode",
+    "repeat",
+    "expected_control_verdict",
+    "runtime_metadata",
+    "native_exit_code",
+    "selected_case_ids",
+    "cases",
+    "proposal_ids_not_executable",
+    "review_required_ids",
+    "limits"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "scope": {
+      "const": "synthetic_calibration_review"
+    },
+    "source_report_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "registry_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "definition_manifest_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "wrapper_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "provenance": {
+      "const": "matches_checkout_not_authenticated"
+    },
+    "mode": {
+      "enum": [
+        "clean",
+        "fault",
+        "outage"
+      ]
+    },
+    "repeat": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100
+    },
+    "expected_control_verdict": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "INCONCLUSIVE"
+      ]
+    },
+    "runtime_metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "0.1": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "python",
+            "lxml"
+          ],
+          "properties": {
+            "python": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 32,
+              "pattern": "\\S"
+            },
+            "lxml": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 32,
+              "pattern": "\\S"
+            }
+          }
+        },
+        "0.2": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [],
+          "properties": {}
+        }
+      }
+    },
+    "native_exit_code": {
+      "enum": [
+        0,
+        1,
+        2
+      ]
+    },
+    "selected_case_ids": {
+      "$ref": "#/$defs/ids"
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 10000,
+      "uniqueItems": false,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "suite",
+          "state",
+          "observations"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+[0-9]+$"
+          },
+          "suite": {
+            "enum": [
+              "0.1",
+              "0.2"
+            ]
+          },
+          "state": {
+            "enum": [
+              "as_expected",
+              "unexpected",
+              "unstable",
+              "runner_unavailable",
+              "not_selected"
+            ]
+          },
+          "observations": {
+            "type": "array",
+            "minItems": 0,
+            "maxItems": 100,
+            "uniqueItems": false,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "repeat",
+                "verdict",
+                "pointer"
+              ],
+              "properties": {
+                "repeat": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100
+                },
+                "verdict": {
+                  "enum": [
+                    "PASS",
+                    "FAIL",
+                    "INCONCLUSIVE"
+                  ]
+                },
+                "pointer": {
+                  "type": "string",
+                  "pattern": "^/suites/[01]/native_report/runs/[0-9]+/results/[0-9]+$"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "proposal_ids_not_executable": {
+      "$ref": "#/$defs/ids"
+    },
+    "review_required_ids": {
+      "$ref": "#/$defs/ids"
+    },
+    "limits": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4000,
+      "pattern": "\\S"
+    }
+  },
+  "$defs": {
+    "hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "ids": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 10000,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]+[0-9]+$"
+      }
+    }
+  }
+}
