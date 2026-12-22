@@ -55,3 +55,7 @@ The [cross-repository test-management guide](../integration/CROSS_REPOSITORY_RET
 ## Final integration boundary
 
 The [final readiness guide](../integration/FINAL_READINESS.md) specifies the local review-only operation contracts and checked package fingerprint. A future host must enforce independent access control, isolate the assessment model from the review corpus and evaluator, validate citation identity and independently review evidence sufficiency. The reference returns metadata-only locators and no answer decision. The operation manifest, integration schemas and readiness fingerprint are not additional RAG source evidence. The historical locks, current local source selection and generated chunks are unchanged.
+
+## Multi-stage retrieval and evidence assurance
+
+The [Batch 5 experiment](federated/Multistage_Results.md) tests bounded question decomposition, complementary retrieval and an optional local latent hybrid; fielded remains the default. The [review workflow](../integration/EVIDENCE_ASSURANCE.md) provides local scoped candidate planning and exact extractive claim controls with independently approved evidence requirements. The metadata results are not proof of semantic support or actual answerability; keep all private inputs outside the corpus. The existing source selection, locks, chunks and original benchmarks remain unchanged.

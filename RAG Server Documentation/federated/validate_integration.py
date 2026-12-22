@@ -49,7 +49,7 @@ def check(root):
         raise ValueError("Pinned integration acceptance check failed")
     if not (call(session,"check_citations",{"citations":[dict(locator,repository="Double-FW/Cosmos-UX-Design")]}) == error("not_authorised")):
         raise ValueError("Pinned integration acceptance check failed")
-    for method in ("fielded_lexical","complementary_lexical"):
+    for method in ("fielded_lexical","complementary_lexical","conservative_clause"):
         hits = result(session,"search_guidance",{"query":"agent handoff review","method":method,
                                                  "repositories":[chatbots],"limit":5})
         if not (hits["hits"] and set(r["repository"] for r in hits["hits"]) == {chatbots}):

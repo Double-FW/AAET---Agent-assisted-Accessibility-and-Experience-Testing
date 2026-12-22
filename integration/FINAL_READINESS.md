@@ -87,7 +87,7 @@ Use `check_citations` with exact locator fields (`chunk_id`, `repository`, `sour
 
 Before returning an evidence-supported answer or test plan, identify the separate evidence requirements for the person's task; confirm original qualified excerpts, complementary sources, relevant constraints and conflicting evidence; record gaps explicitly. Where a passage alone is insufficient, a reviewer may inspect surrounding canonical sections and verify new locators separately. Never let the generator nominate all of its own evidence requirements and then declare them satisfied. Missing evidence, absent identifiers, candidate proposals, stale versions and inconsistent evidence require clarification, further research or an appropriately limited response.
 
-The earlier document-first and complementary lexical experiments and original fielded baseline remain separate. Complete mandatory-group recovery on the fixed development set remains low (3/32 for the experimental complementary method at 20 results, 2/32 for fielded); the published challenge is not blind. Existing fielded retrieval remains the default. Before any production deployment, add independently judged unseen cases, review alternative valid evidence and qualifications, and test actual answer support/abstention/refusal, performance and data isolation in the intended host. Repository readiness is not proof of MCP runtime safety, retrieval quality for unseen questions or conformance.
+The earlier document-first and complementary lexical experiments and original fielded baseline remain separate. The [Batch 5 multi-stage experiment](../RAG%20Server%20Documentation/federated/Multistage_Results.md) adds an optional conservative-clause method (4/32 complete mandatory-group recovery at 20 results, versus 3/32 for complementary and 2/32 for fielded). Published challenge completeness remains 5/12; it is not blind. Existing fielded retrieval remains the default. The [evidence assurance workflow](EVIDENCE_ASSURANCE.md) adds scoped candidate planning and mechanical extractive checks; it does not establish semantic support or an independent judgement of generated answers. Before any production deployment, add independently judged unseen cases, review alternative valid evidence and qualifications, and test actual answer support/abstention/refusal, performance and data isolation in the intended host. Repository readiness is not proof of MCP runtime safety, retrieval quality for unseen questions or conformance.
 
 ## 5. Repeatable readiness check
 
@@ -113,6 +113,8 @@ python document_trial.py --repos /path/to/pinned-public-clones --check-recorded 
 python evaluate_complementary.py --repos /path/to/pinned-public-clones --check-floor
 python validate_navigation.py --repos /path/to/pinned-public-clones
 python validate_integration.py --repos /path/to/pinned-public-clones
+python evaluate_multistage.py --repos /path/to/pinned-public-clones --check-recorded
+python validate_assurance.py --repos /path/to/pinned-public-clones
 ```
 
 The GitHub pilot and federated workflows exercise the same contract, grant refusals, synthetic review boundaries, cross-domain collision handling, locator tampering and prior benchmark reproduction. See the previous trial results for actual metrics. All checks use synthetic/declared fixtures or immutable public review exports; they do not test a live MCP host or commercial model, real service, permission system, actual human outcome or legal requirement.

@@ -306,7 +306,8 @@
           "method": {
             "enum": [
               "fielded_lexical",
-              "complementary_lexical"
+              "complementary_lexical",
+              "conservative_clause"
             ]
           }
         }

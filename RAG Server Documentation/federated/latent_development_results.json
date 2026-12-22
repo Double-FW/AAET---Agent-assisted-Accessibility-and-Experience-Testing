@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "lock_sha256": "95da2212d3bb0dd84ec951ae9930b3c5adf786221dd52f6285ff5c642c0cc991",
+  "suite_sha256": {
+    "development": "281966277898f7f14c16de4c4c9457184ca75d3e68774b540511fb11b6c20e5a",
+    "challenge": "4b0b1ed2c890f44976fd147aa2562ed1cf30f0229e73d67bed4630245a4dac1e"
+  },
+  "domain_profiles_sha256": "6a375b916127051f297040efc280ece304f8916a4adce1736113bbed91dfe585",
+  "repository_count": 20,
+  "chunk_count": 8532,
+  "optional_latent_trial": {
+    "scope": "development_only_no_pretrained_model",
+    "method_sha256": "781cf6a0b999f9e44ed63804c8b3a812bff1a8c83b0c76d1080355babe803c11",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0",
+    "methods": {
+      "0.35": {
+        "recall@10": 0.322917,
+        "recall@20": 0.401042,
+        "complete@10": 0.03125,
+        "complete@20": 0.0625,
+        "repo_complete@10": 0.46875,
+        "source_complete@10": 0.125,
+        "mrr": 0.23263,
+        "misleading@10": null
+      },
+      "0.75": {
+        "recall@10": 0.286458,
+        "recall@20": 0.354167,
+        "complete@10": 0.03125,
+        "complete@20": 0.03125,
+        "repo_complete@10": 0.46875,
+        "source_complete@10": 0.15625,
+        "mrr": 0.202366,
+        "misleading@10": null
+      }
+    }
+  }
+}

@@ -118,7 +118,7 @@ class Discovery(unittest.TestCase):
         self.assertEqual(result["lookup_status"],"not_found")
 
     def test_search_global_fallback_and_explicit_narrowing(self):
-        for method in ("fielded_lexical","complementary_lexical"):
+        for method in ("fielded_lexical","complementary_lexical","conservative_clause"):
             result = self.check(self.discovery.search("shopping basket conversation handoff",4,method=method))
             self.assertEqual(result["searched_repositories"], ["Double-FW/A","Double-FW/B"])
             self.assertEqual({x["repository"] for x in result["hits"]}, {"Double-FW/A","Double-FW/B"})

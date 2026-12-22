@@ -90,3 +90,7 @@ Instantiate discovery only from the verified corpus returned by `federated.load_
 ## Retrieval quality and assurance
 
 The [complementary candidate results](../RAG%20Server%20Documentation/federated/Complementary_Results.md) compare the new experimental domain-local contribution with the existing fielded baseline using the same 20-repository lock, questions and mandatory evidence groups. Review the remaining incomplete evidence groups before interpreting any improvements; the published challenge is not independently unseen. The default ranking stays unchanged. Run all baseline and candidate checks, as well as schema and collision tests, from the federated package before adopting a new generation. The existing local AAET RAG allowlist, frozen 19/20 domain generations, and original pilot test definitions are preserved.
+
+## Multi-stage candidate retrieval
+
+The search method `conservative_clause` is now an explicit experimental alternative, with the same scope checks, locator-only responses and no answer decision. [Measured results](../RAG%20Server%20Documentation/federated/Multistage_Results.md) do not justify replacing fielded retrieval. For separately specified evidence needs and operator-side mechanical extractive checks, use the [evidence assurance workflow](EVIDENCE_ASSURANCE.md). Do not expose those local review classes to the assessment model or treat a citation/body match as semantic support.
