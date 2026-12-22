@@ -30,7 +30,7 @@ Use the route's required context and limitations, not just its repository names.
 
 Use the owning repository + original source ID for a source. Use the owning repository + canonical record ID for a test, criterion or scenario, and original source ID if the same record ID occurs in more than one source. Do not assume all repositories use AAET's ID syntax or semantics. For example, M01 occurs in both AAET and Accessible Chatbots in the pinned exports. They are different records, not interchangeable tests.
 
-The local AAET catalogue is the authority for what the current AAET runner accepts. In particular, the 51 proposals remain non-executable. A foreign scenario ID is never passed automatically into AAET execution. Use the owning repository's definitions and methods. Do not invent cross-repository test equivalences or coverage mappings from similar words.
+The local AAET catalogue is the authority for what the current AAET runner accepts. In particular, 44 of the 51 original 0.3 proposals remain non-executable; seven have bounded synthetic implementations. A foreign scenario ID is never passed automatically into AAET execution. Use the owning repository's definitions and methods. Do not invent cross-repository test equivalences or coverage mappings from similar words.
 
 ## Local review interface
 

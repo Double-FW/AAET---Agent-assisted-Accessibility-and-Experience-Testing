@@ -63,16 +63,16 @@ class CalibrationReview(unittest.TestCase):
             self.assertEqual(result["expected_control_verdict"], review.EXPECTED[mode])
             self.assertEqual(result["review_required_ids"], [])
             self.assertEqual(sum(r["state"] == "as_expected" for r in result["cases"]), 2)
-            self.assertEqual(sum(r["state"] == "not_selected" for r in result["cases"]), 34)
-            self.assertEqual(len(result["proposal_ids_not_executable"]), 51)
+            self.assertEqual(sum(r["state"] == "not_selected" for r in result["cases"]), 41)
+            self.assertEqual(len(result["proposal_ids_not_executable"]), 44)
             self.assertEqual(result["provenance"], "matches_checkout_not_authenticated")
             plan = review.retest_plan(result)
             review.validate_schema("calibration-retest-plan", plan)
             self.assertEqual(plan["case_ids"], [])
 
     def test_full_scope(self):
-        result = inspect(aaet.run_local(["0.1", "0.2"], "clean", 1))
-        self.assertEqual(len(result["selected_case_ids"]), 36)
+        result = inspect(aaet.run_local(list(aaet.RUNNERS), "clean", 1))
+        self.assertEqual(len(result["selected_case_ids"]), 43)
         self.assertFalse(result["review_required_ids"])
 
     def test_unexpected_and_unstable_are_distinct(self):

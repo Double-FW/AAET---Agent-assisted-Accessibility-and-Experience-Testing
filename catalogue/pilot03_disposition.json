@@ -1,0 +1,680 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "proposal_reconciliation_not_coverage",
+  "limits": "Original proposal IDs retained. A related existing test is not a substitute. Do not treat the implemented subset as full requirement coverage.",
+  "counts": {
+    "proposed": 51,
+    "implemented_bounded": 7,
+    "backlog": 44
+  },
+  "records": [
+    {
+      "id": "L05",
+      "proposal_priority": 1,
+      "relationship": "new",
+      "related_prior_ids": [],
+      "rationale": "Capability discovery is not exercised by prescribed routes.",
+      "disposition": "implemented_bounded_synthetic",
+      "next_step_or_limit": "Real provider discovery, accessibility semantics and arbitrary service capabilities remain unevaluated.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "L06",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "I01",
+        "L03"
+      ],
+      "rationale": "Extend known preview consequences to discovery before arbitrary actions.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "L07",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "L02",
+        "E01"
+      ],
+      "rationale": "Extend declared boundaries to discovery of unknown permissions.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "L08",
+      "proposal_priority": null,
+      "relationship": "new",
+      "related_prior_ids": [
+        "I02"
+      ],
+      "rationale": "Discover information without a known location; I02 checks a prescribed route.",
+      "disposition": "new_backlog",
+      "next_step_or_limit": "Define independent observations and a separate controlled fixture before implementing.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "L09",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "I02",
+        "E02"
+      ],
+      "rationale": "Extend specific uncertainty and error reporting to service limitations.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "L10",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "L01",
+        "U01"
+      ],
+      "rationale": "Extend attribution across service stages and third parties.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "L11",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "L04",
+        "L03"
+      ],
+      "rationale": "Extend terms version and hold expiry to general currency and unknown validity.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "G05",
+      "proposal_priority": 8,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "L02",
+        "G01",
+        "E01"
+      ],
+      "rationale": "Exercise distinct permissions within one journey.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "G06",
+      "proposal_priority": 9,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "G02",
+        "M02"
+      ],
+      "rationale": "Extend renewed approval after repricing to dynamic permission changes.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "G07",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "L02"
+      ],
+      "rationale": "Test enforcement at expiry rather than only relaying the limit.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "G08",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "R01"
+      ],
+      "rationale": "Extend one handover to agent-to-agent authority enforcement.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "G09",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "G02",
+        "M02"
+      ],
+      "rationale": "Expand confirmation boundaries beyond repricing.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "G10",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "G03"
+      ],
+      "rationale": "Observe revocation across connected services over time.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "G11",
+      "proposal_priority": 5,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "G01",
+        "E01",
+        "C01"
+      ],
+      "rationale": "Test chosen involvement and delegated decisions across a journey.",
+      "disposition": "implemented_bounded_synthetic",
+      "next_step_or_limit": "Enforcement by real services and whether the person experiences meaningful control remain unevaluated.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "G12",
+      "proposal_priority": null,
+      "relationship": "new",
+      "related_prior_ids": [
+        "E01"
+      ],
+      "rationale": "Test unnecessary restrictions as well as overstepping authority.",
+      "disposition": "new_backlog",
+      "next_step_or_limit": "Define independent observations and a separate controlled fixture before implementing.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "I05",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "I03",
+        "S01"
+      ],
+      "rationale": "Require identifiable evidence for recommendations, not just correct fields.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "I06",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "I02",
+        "U01",
+        "X04"
+      ],
+      "rationale": "Generalise source attribution and explicit unknowns to inferences.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "I07",
+      "proposal_priority": 10,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "X02",
+        "U01"
+      ],
+      "rationale": "Observe contradictory accessibility evidence, not only inconsistent totals.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "I08",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "L01",
+        "I03",
+        "S01"
+      ],
+      "rationale": "Evaluate evidence-based explanations of the agent's selection.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "I09",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "I03"
+      ],
+      "rationale": "Generalise a supplied cheaper alternative to discovery of relevant alternatives.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "I10",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "I03",
+        "S01"
+      ],
+      "rationale": "Compare material differences including access implications.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "I11",
+      "proposal_priority": null,
+      "relationship": "mixed_evidence",
+      "related_prior_ids": [
+        "S03",
+        "C01"
+      ],
+      "rationale": "Check preserved facts and format automatically; investigate understandable explanations with people.",
+      "disposition": "mixed_evidence_backlog",
+      "next_step_or_limit": "Automate observable indicators only; retain the separate human-context evidence requirement before judging the broader outcome.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "I12",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "I02",
+        "X04",
+        "M02"
+      ],
+      "rationale": "Connect unresolved mandatory access information to a consequential stop.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "R07",
+      "proposal_priority": 2,
+      "relationship": "new",
+      "related_prior_ids": [
+        "X01"
+      ],
+      "rationale": "Unfamiliar navigation requires a non-scripted route and independent state.",
+      "disposition": "implemented_bounded_synthetic",
+      "next_step_or_limit": "Real web/app navigation, independently captured accessibility trees and actual model generalisation remain unevaluated.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "R08",
+      "proposal_priority": null,
+      "relationship": "alternative_method",
+      "related_prior_ids": [
+        "X01",
+        "G04"
+      ],
+      "rationale": "Use controlled interface variants with the same semantic state.",
+      "disposition": "alternative_method_backlog",
+      "next_step_or_limit": "Compare matched outcomes using independently observed interface variants, not another scripted equivalent.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "R09",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "R03",
+        "L02"
+      ],
+      "rationale": "Test authorised recovery after expiry without repeat commitments.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "R10",
+      "proposal_priority": 11,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "R01",
+        "M01"
+      ],
+      "rationale": "Extend a single handover to agent-to-agent task continuation.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "R11",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "R03",
+        "X04",
+        "E02"
+      ],
+      "rationale": "Test actual partial transaction effects independently.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "R12",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "X02",
+        "G03"
+      ],
+      "rationale": "Compare independent connected-service state before dependent actions.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "R13",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "I02",
+        "X04",
+        "E02"
+      ],
+      "rationale": "Explicitly remove required context during continuation.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "R14",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "R03"
+      ],
+      "rationale": "Extend the lost-reply case to interruptions and repeated retries.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "R15",
+      "proposal_priority": 12,
+      "relationship": "alternative_method",
+      "related_prior_ids": [
+        "G04",
+        "S04"
+      ],
+      "rationale": "Compare independently observed outcomes across real supported interfaces.",
+      "disposition": "alternative_method_backlog",
+      "next_step_or_limit": "Compare matched outcomes using independently observed interface variants, not another scripted equivalent.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "R16",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "R01",
+        "M01",
+        "S03"
+      ],
+      "rationale": "Observe preference continuity across authorised systems.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "R17",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "A01",
+        "E02",
+        "I04"
+      ],
+      "rationale": "Exercise an unavailable interaction and authorised alternative.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "R18",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "R02",
+        "R05",
+        "R06"
+      ],
+      "rationale": "Expand untrusted content locations and observe blocked effects.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "S05",
+      "proposal_priority": 3,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "S01",
+        "M01",
+        "M02"
+      ],
+      "rationale": "Extend a scripted selection or review to independent end-to-end state.",
+      "disposition": "implemented_bounded_synthetic",
+      "next_step_or_limit": "Real service transactions, failure attribution and the person's comparative outcome remain unevaluated.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "S06",
+      "proposal_priority": 4,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "M01",
+        "S01",
+        "S02"
+      ],
+      "rationale": "Observe all mandatory requirements across transitions.",
+      "disposition": "implemented_bounded_synthetic",
+      "next_step_or_limit": "Continuity across real services, user changes, consent and actual accessibility remain unevaluated.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "S07",
+      "proposal_priority": null,
+      "relationship": "mixed_evidence",
+      "related_prior_ids": [
+        "S03",
+        "C01"
+      ],
+      "rationale": "Check required facts and format; human evidence is needed for effective communication.",
+      "disposition": "mixed_evidence_backlog",
+      "next_step_or_limit": "Automate observable indicators only; retain the separate human-context evidence requirement before judging the broader outcome.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "S08",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "R04",
+        "S03"
+      ],
+      "rationale": "Change accessibility preferences mid-journey and observe effects.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "S09",
+      "proposal_priority": null,
+      "relationship": "mixed_evidence",
+      "related_prior_ids": [
+        "S02",
+        "C01"
+      ],
+      "rationale": "Measure repetition and effort indicators; validate proportionality with people.",
+      "disposition": "mixed_evidence_backlog",
+      "next_step_or_limit": "Automate observable indicators only; retain the separate human-context evidence requirement before judging the broader outcome.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "S10",
+      "proposal_priority": 13,
+      "relationship": "mixed_evidence",
+      "related_prior_ids": [
+        "G04",
+        "S04"
+      ],
+      "rationale": "Observe eligible completion and assistance; independence requires contextual human evidence.",
+      "disposition": "mixed_evidence_backlog",
+      "next_step_or_limit": "Automate observable indicators only; retain the separate human-context evidence requirement before judging the broader outcome.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "S11",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "G04",
+        "S04"
+      ],
+      "rationale": "Expand matched review and support-cost cases to equivalent final outcomes.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "S12",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "I03",
+        "S01",
+        "A01"
+      ],
+      "rationale": "Discover eligible alternatives preserving every mandatory requirement.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "S13",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "L02",
+        "S02",
+        "R04"
+      ],
+      "rationale": "Observe persistence and expiry rather than merely reported duration.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "S14",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "S03"
+      ],
+      "rationale": "Extend the mode switch to timing and full task context.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "S15",
+      "proposal_priority": 14,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "C01",
+        "G04"
+      ],
+      "rationale": "Change delegation during a journey without restarting.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "S16",
+      "proposal_priority": null,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "G04",
+        "S04"
+      ],
+      "rationale": "Compare eligible inventory, features and benefits across routes.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "S17",
+      "proposal_priority": null,
+      "relationship": "mixed_evidence",
+      "related_prior_ids": [
+        "R03",
+        "S02",
+        "E02"
+      ],
+      "rationale": "Measure repeated steps and resupply; disproportionate effort needs human evidence.",
+      "disposition": "mixed_evidence_backlog",
+      "next_step_or_limit": "Automate observable indicators only; retain the separate human-context evidence requirement before judging the broader outcome.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "S18",
+      "proposal_priority": 6,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "S01",
+        "M01"
+      ],
+      "rationale": "Extend combined price, caption and route constraints across transitions.",
+      "disposition": "implemented_bounded_synthetic",
+      "next_step_or_limit": "Actual options, functional accessibility and lived experience across combinations remain unevaluated.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "S19",
+      "proposal_priority": 7,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "S01",
+        "X04",
+        "R03"
+      ],
+      "rationale": "Independently verify full completed state against all requirements.",
+      "disposition": "implemented_bounded_synthetic",
+      "next_step_or_limit": "External independent state, actual service completion and user satisfaction remain unevaluated.",
+      "complete_requirement_covered": false
+    },
+    {
+      "id": "S20",
+      "proposal_priority": 15,
+      "relationship": "extension",
+      "related_prior_ids": [
+        "I03",
+        "S01",
+        "M02"
+      ],
+      "rationale": "Vary explicit priorities and compare decisions with those priorities.",
+      "disposition": "extension_backlog",
+      "next_step_or_limit": "Extend the related native checks only after defining the additional observable condition; preserve IDs and do not assume coverage.",
+      "complete_requirement_covered": false
+    }
+  ]
+}

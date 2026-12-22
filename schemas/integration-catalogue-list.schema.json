@@ -148,7 +148,8 @@
           "enum": [
             "prescribed_route",
             "synthetic_trace",
-            "proposal"
+            "proposal",
+            "synthetic_graph"
           ]
         },
         "relationship": {
@@ -190,33 +191,95 @@
               "proposal_priority"
             ],
             "properties": {
-              "status": {
-                "const": "proposal_only"
-              },
-              "executable": {
-                "const": false
-              },
-              "method": {
-                "const": "proposal"
-              },
               "criteria": {
                 "maxItems": 0
               }
             },
-            "not": {
-              "anyOf": [
-                {
-                  "required": [
-                    "observer"
-                  ]
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "executable": {
+                      "const": true
+                    }
+                  }
                 },
-                {
+                "then": {
                   "required": [
+                    "observer",
                     "design"
-                  ]
+                  ],
+                  "properties": {
+                    "status": {
+                      "const": "executable_pilot"
+                    },
+                    "method": {
+                      "const": "synthetic_graph"
+                    },
+                    "source": {
+                      "properties": {
+                        "path": {
+                          "const": "pilot03_cases.py"
+                        },
+                        "source_id": {
+                          "const": "AAET-LOCAL-P03"
+                        }
+                      }
+                    },
+                    "design": {
+                      "required": [
+                        "line"
+                      ],
+                      "properties": {
+                        "path": {
+                          "const": "proposals/pilot-0.3-test-design.md"
+                        },
+                        "source_id": {
+                          "const": "AAET-S007"
+                        }
+                      }
+                    }
+                  }
+                },
+                "else": {
+                  "properties": {
+                    "status": {
+                      "const": "proposal_only"
+                    },
+                    "method": {
+                      "const": "proposal"
+                    },
+                    "source": {
+                      "required": [
+                        "line"
+                      ],
+                      "properties": {
+                        "path": {
+                          "const": "proposals/pilot-0.3-test-design.md"
+                        },
+                        "source_id": {
+                          "const": "AAET-S007"
+                        }
+                      }
+                    }
+                  },
+                  "not": {
+                    "anyOf": [
+                      {
+                        "required": [
+                          "observer"
+                        ]
+                      },
+                      {
+                        "required": [
+                          "design"
+                        ]
+                      }
+                    ]
+                  }
                 }
-              ]
-            }
+              }
+            ]
           },
           "else": {
             "required": [

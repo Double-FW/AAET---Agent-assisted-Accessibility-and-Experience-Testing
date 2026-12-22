@@ -3,41 +3,268 @@
   "title": "AAET combined local deterministic calibration report",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schema_version", "scope", "mode", "repeat", "registry_sha256", "definition_manifest_sha256", "wrapper_sha256", "started_utc", "limits", "suites", "selected_case_ids", "proposal_ids_not_executable", "exit_code"],
+  "required": [
+    "schema_version",
+    "scope",
+    "mode",
+    "repeat",
+    "registry_sha256",
+    "definition_manifest_sha256",
+    "wrapper_sha256",
+    "started_utc",
+    "limits",
+    "suites",
+    "selected_case_ids",
+    "proposal_ids_not_executable",
+    "exit_code"
+  ],
   "properties": {
-    "schema_version": {"const": "1.1.0"},
-    "scope": {"const": "synthetic calibration only"},
-    "mode": {"enum": ["clean", "fault", "outage"]},
-    "repeat": {"type": "integer", "minimum": 1, "maximum": 100},
-    "registry_sha256": {"$ref": "#/$defs/hash"},
-    "definition_manifest_sha256": {"$ref": "#/$defs/hash"},
-    "wrapper_sha256": {"$ref": "#/$defs/hash"},
-    "started_utc": {"type": "string", "format": "date-time"},
-    "limits": {"type": "string", "minLength": 1},
-    "suites": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/suite"}},
-    "selected_case_ids": {"$ref": "#/$defs/ids", "minItems": 1},
-    "proposal_ids_not_executable": {"$ref": "#/$defs/ids"},
-    "exit_code": {"enum": [0, 1, 2]}
+    "schema_version": {
+      "const": "1.2.0"
+    },
+    "scope": {
+      "const": "synthetic calibration only"
+    },
+    "mode": {
+      "enum": [
+        "clean",
+        "fault",
+        "outage"
+      ]
+    },
+    "repeat": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100
+    },
+    "registry_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "definition_manifest_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "wrapper_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "started_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "limits": {
+      "type": "string",
+      "minLength": 1
+    },
+    "suites": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "$ref": "#/$defs/suite"
+      }
+    },
+    "selected_case_ids": {
+      "$ref": "#/$defs/ids",
+      "minItems": 1
+    },
+    "proposal_ids_not_executable": {
+      "$ref": "#/$defs/ids"
+    },
+    "exit_code": {
+      "enum": [
+        0,
+        1,
+        2
+      ]
+    }
   },
   "$defs": {
-    "hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
-    "ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^[A-Z]+[0-9]+$"}},
+    "hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]+[0-9]+$"
+      }
+    },
     "suite": {
-      "type": "object", "additionalProperties": false,
-      "required": ["suite", "runner", "runner_sha256", "case_ids", "selected_case_ids", "not_selected_case_ids", "dependency_sha256", "execution", "not_evaluated"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "suite",
+        "runner",
+        "runner_sha256",
+        "case_ids",
+        "selected_case_ids",
+        "not_selected_case_ids",
+        "dependency_sha256",
+        "execution",
+        "not_evaluated"
+      ],
       "properties": {
-        "suite": {"enum": ["0.1", "0.2"]}, "runner": {"enum": ["assess.py", "pilot02.py"]},
-        "runner_sha256": {"$ref": "#/$defs/hash"}, "case_ids": {"$ref": "#/$defs/ids", "minItems": 1},
-        "selected_case_ids": {"$ref": "#/$defs/ids"}, "not_selected_case_ids": {"$ref": "#/$defs/ids"},
-        "not_evaluated": {"$ref": "#/$defs/ids"}, "dependency_sha256": {"type": "object", "minProperties": 1, "additionalProperties": {"$ref": "#/$defs/hash"}},
-        "execution": {"enum": ["reported", "not_selected", "unavailable"]},
-        "reason": {"type": "string", "minLength": 1},
-        "native_exit_code": {"enum": [0, 1, 2]}, "native_report": {"type": "object", "required": ["suite", "mode", "agent", "runs", "unstable"]}
+        "suite": {
+          "enum": [
+            "0.1",
+            "0.2",
+            "0.3"
+          ]
+        },
+        "runner": {
+          "enum": [
+            "assess.py",
+            "pilot02.py",
+            "pilot03.py"
+          ]
+        },
+        "runner_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "case_ids": {
+          "$ref": "#/$defs/ids",
+          "minItems": 1
+        },
+        "selected_case_ids": {
+          "$ref": "#/$defs/ids"
+        },
+        "not_selected_case_ids": {
+          "$ref": "#/$defs/ids"
+        },
+        "not_evaluated": {
+          "$ref": "#/$defs/ids"
+        },
+        "dependency_sha256": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "$ref": "#/$defs/hash"
+          }
+        },
+        "execution": {
+          "enum": [
+            "reported",
+            "not_selected",
+            "unavailable"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "native_exit_code": {
+          "enum": [
+            0,
+            1,
+            2
+          ]
+        },
+        "native_report": {
+          "type": "object",
+          "required": [
+            "suite",
+            "mode",
+            "agent",
+            "runs",
+            "unstable"
+          ]
+        }
       },
       "allOf": [
-        {"if": {"properties": {"execution": {"const": "reported"}}}, "then": {"required": ["native_exit_code", "native_report"], "properties": {"selected_case_ids": {"minItems": 1}}, "not": {"required": ["reason"]}}},
-        {"if": {"properties": {"execution": {"const": "unavailable"}}}, "then": {"required": ["reason"], "properties": {"selected_case_ids": {"minItems": 1}}, "not": {"anyOf": [{"required": ["native_exit_code"]}, {"required": ["native_report"]}]}}},
-        {"if": {"properties": {"execution": {"const": "not_selected"}}}, "then": {"properties": {"selected_case_ids": {"maxItems": 0}}, "not": {"anyOf": [{"required": ["native_exit_code"]}, {"required": ["native_report"]}, {"required": ["reason"]}]}}}
+        {
+          "if": {
+            "properties": {
+              "execution": {
+                "const": "reported"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "native_exit_code",
+              "native_report"
+            ],
+            "properties": {
+              "selected_case_ids": {
+                "minItems": 1
+              }
+            },
+            "not": {
+              "required": [
+                "reason"
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "execution": {
+                "const": "unavailable"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "reason"
+            ],
+            "properties": {
+              "selected_case_ids": {
+                "minItems": 1
+              }
+            },
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "native_exit_code"
+                  ]
+                },
+                {
+                  "required": [
+                    "native_report"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "execution": {
+                "const": "not_selected"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "selected_case_ids": {
+                "maxItems": 0
+              }
+            },
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "native_exit_code"
+                  ]
+                },
+                {
+                  "required": [
+                    "native_report"
+                  ]
+                },
+                {
+                  "required": [
+                    "reason"
+                  ]
+                }
+              ]
+            }
+          }
+        }
       ]
     }
   }

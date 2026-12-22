@@ -15,6 +15,7 @@ import aaet_definition_manifest as definitions
 import aaet_registry as registry
 from aaet_selection import discover, plan, select_cases
 from pilot02_cases import CASES
+from pilot03_cases import CASES as CASES03
 
 ROOT = registry.ROOT
 
@@ -35,7 +36,7 @@ class Preparation(unittest.TestCase):
     def test_definition_manifest_and_schema(self):
         validate("test-registry", self.registry)
         validate("test-definition-manifest", self.definitions)
-        native = {r["id"]: r for r in read("contract.json")["tests"] + CASES}
+        native = {r["id"]: r for r in read("contract.json")["tests"] + CASES + CASES03}
         self.assertEqual(set(native), {r["id"] for r in self.definitions["definitions"]})
         for row in self.definitions["definitions"]:
             self.assertEqual(row["access_class"], "review_metadata")
@@ -83,25 +84,25 @@ class Preparation(unittest.TestCase):
             discover(self.registry, needs=["privacy", "privacy"])
 
     def test_plan_separates_candidates_and_priority(self):
-        draft = plan(self.registry, ids=["I02", "S19"])
+        draft = plan(self.registry, ids=["I02", "S20"])
         validate("selection-plan", draft)
         validate("selection-request", draft["filters"])
         self.assertEqual([r["id"] for r in draft["selected"]], ["I02"])
-        self.assertEqual([r["id"] for r in draft["candidate_only"]], ["S19"])
-        self.assertEqual(len(draft["not_selected_executable_ids"]), 35)
+        self.assertEqual([r["id"] for r in draft["candidate_only"]], ["S20"])
+        self.assertEqual(len(draft["not_selected_executable_ids"]), 42)
         self.assertEqual(draft["registry_sha256"], self.definitions["registry_sha256"])
         all_candidates = plan(self.registry, status="proposal_only")
-        self.assertEqual(len(all_candidates["candidate_only"]), 51)
-        self.assertEqual([r["proposal_priority"] for r in all_candidates["candidate_only"][:15]], list(range(1, 16)))
-        self.assertTrue(all(r["proposal_priority"] is None for r in all_candidates["candidate_only"][15:]))
+        self.assertEqual(len(all_candidates["candidate_only"]), 44)
+        self.assertEqual([r["proposal_priority"] for r in all_candidates["candidate_only"][:8]], list(range(8, 16)))
+        self.assertTrue(all(r["proposal_priority"] is None for r in all_candidates["candidate_only"][8:]))
         self.assertTrue(all_candidates["no_executable_match"])
-        self.assertEqual(len(all_candidates["not_selected_executable_ids"]), 36)
+        self.assertEqual(len(all_candidates["not_selected_executable_ids"]), 43)
         self.assertTrue(plan(self.registry, needs=["photosensitivity"])["no_executable_match"])
 
     def test_selection_request_and_calibration_schema_reject_unsafe_inputs(self):
         validate("selection-request", {"ids": ["I02"], "status": "executable_pilot"})
         validate("calibration-request", {"suites": ["0.1", "0.2"], "mode": "clean", "repeat": 1, "case_ids": ["I02", "M01"]})
-        for bad in ({"suites": ["0.3"], "mode": "clean", "repeat": 1},
+        for bad in ({"suites": ["0.4"], "mode": "clean", "repeat": 1},
                     {"suites": ["0.1"], "mode": "clean", "repeat": 0},
                     {"suites": ["0.1"], "mode": "clean", "repeat": 1, "url": "https://example.com"},
                     {"suites": ["0.1"], "mode": "clean", "repeat": 1, "case_ids": []}):
@@ -114,7 +115,7 @@ class Preparation(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     aaet.run_local(["0.1"], "clean", 1, ids)
                 process.assert_not_called()
-        for suites, mode, repeat in (([], "clean", 1), (["0.3"], "clean", 1),
+        for suites, mode, repeat in (([], "clean", 1), (["0.4"], "clean", 1),
                                     (["0.1"], "target", 1), (["0.1"], "clean", 0)):
             with self.subTest(suites=suites, mode=mode, repeat=repeat), patch("aaet.subprocess.run") as process:
                 with self.assertRaises(ValueError):
@@ -129,8 +130,12 @@ class Preparation(unittest.TestCase):
                 validate("calibration-report", report)
                 self.assertEqual(report["selected_case_ids"], ["I02", "M01"])
                 self.assertEqual(report["exit_code"], expected_code)
-                for item, count in zip(report["suites"], (24, 12), strict=True):
+                for item, count in zip(report["suites"], (24, 12, 7), strict=True):
                     selected = item["selected_case_ids"]
+                    if item["suite"] == "0.3":
+                        self.assertEqual(item["execution"], "not_selected")
+                        self.assertEqual(item["not_evaluated"], item["case_ids"])
+                        continue
                     self.assertEqual(len(selected), 1)
                     self.assertEqual(len(item["not_selected_case_ids"]), count - 1)
                     self.assertEqual(item["not_evaluated"], item["not_selected_case_ids"])
@@ -144,7 +149,7 @@ class Preparation(unittest.TestCase):
                         self.assertEqual(item["native_report"]["contract_sha256"], digest(contract))
                         subset = dict(contract, tests=select_cases(contract["tests"], selected))
                         self.assertEqual(item["native_report"]["selected_contract_sha256"], digest(subset))
-                self.assertEqual(len(report["proposal_ids_not_executable"]), 51)
+                self.assertEqual(len(report["proposal_ids_not_executable"]), 44)
         single = aaet.run_local(["0.1", "0.2"], "clean", 1, ["I02"])
         validate("calibration-report", single)
         self.assertEqual(single["suites"][1]["execution"], "not_selected")
@@ -163,7 +168,7 @@ class Preparation(unittest.TestCase):
     def test_cli_unknown_candidate_and_native_wrong_suite(self):
         with tempfile.TemporaryDirectory() as temp:
             output = Path(temp) / "no-report.json"
-            for script, args in [("aaet.py", ["run","--id","S19"]),
+            for script, args in [("aaet.py", ["run","--id","S20"]),
                                  ("assess.py", ["--case-id","M01"]),
                                  ("pilot02.py", ["--case-id","I02"])]:
                 command = [sys.executable, str(ROOT / script)] + args + ["--output", str(output)]

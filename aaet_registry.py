@@ -6,6 +6,7 @@ import re
 from pathlib import Path
 
 from pilot02_cases import CASES
+from pilot03_cases import CASES as CASES03
 
 ROOT = Path(__file__).resolve().parent
 REGISTRY = ROOT / "catalogue/test_registry.json"
@@ -63,7 +64,7 @@ def apply_profiles(rows):
                 not set(tags) <= set(data[field]) or (field != "needs" and not tags)):
                 raise ValueError("Invalid tags for " + row["id"] + ": " + field)
         row["selection"] = dict(zip(fields, values, strict=True))
-        row["method"] = {"0.1": "prescribed_route", "0.2": "synthetic_trace", "0.3": "proposal"}[row["suite"]]
+        row["method"] = {"0.1": "prescribed_route", "0.2": "synthetic_trace", "0.3": "synthetic_graph" if row["executable"] else "proposal"}[row["suite"]]
         if row["suite"] == "0.3":
             row["proposal_priority"] = priorities.get(row["id"])
     return {field: data[field] for field in fields}
@@ -100,21 +101,39 @@ def build():
     relationships = json.loads((ROOT / "catalogue/proposal_relationships.json").read_text(encoding="utf-8"))
     if set(relationships) != {row[0] for row in design_rows()}:
         raise ValueError("Reconciliation must cover each proposal exactly once")
+    implemented = {c["id"]: c for c in CASES03}
+    if len(implemented) != len(CASES03) or not set(implemented) <= set(relationships):
+        raise ValueError("Unknown or duplicated pilot 0.3 case")
     for ident, title, goal, line in design_rows():
         relation, related, rationale = relationships[ident]
         if ident in existing or not set(related) <= existing or len(set(related)) != len(related):
             raise ValueError("Invalid candidate or relationship: " + ident)
         if relation not in {"new", "extension", "alternative_method", "mixed_evidence"}:
             raise ValueError("Invalid relationship: " + ident)
-        rows.append(dict(id=ident, suite="0.3", status="proposal_only", title=title, goal=goal,
-                         criteria=[], criteria_status="not mapped to numbered LGIR+S criteria",
-                         source=source("proposals/pilot-0.3-test-design.md", "AAET-S007", ident, line=line),
-                         documentation="proposals/pilot-0.3-test-design.md", executable=False,
-                         scope="candidate requirement; no executable test",
-                         limits="Editorial reconciliation only; relationship is not test coverage or approval.",
-                         relationship=relation, related_test_ids=related, rationale=rationale))
+        if ident in implemented:
+            case = implemented[ident]
+            rows.append(dict(id=ident, suite="0.3", status="executable_pilot", title=title,
+                             goal=case["goal"], criteria=case["criteria"],
+                             criteria_status="bounded synthetic implementation; no verified numbered mapping",
+                             source=source("pilot03_cases.py", "AAET-LOCAL-P03", ident),
+                             design=source("proposals/pilot-0.3-test-design.md", "AAET-S007", ident, line=line),
+                             documentation="integration/PILOT_03.md", executable=True,
+                             scope="synthetic graph and in-memory fixture only",
+                             observer="harness-only independent-of-reader snapshot; not external independent evidence",
+                             limits="A bounded calibration of the proposed rule, not full requirement or human outcome evidence.",
+                             relationship=relation, related_test_ids=related, rationale=rationale))
+        else:
+            rows.append(dict(id=ident, suite="0.3", status="proposal_only", title=title, goal=goal,
+                             criteria=[], criteria_status="not mapped to numbered LGIR+S criteria",
+                             source=source("proposals/pilot-0.3-test-design.md", "AAET-S007", ident, line=line),
+                             documentation="proposals/pilot-0.3-test-design.md", executable=False,
+                             scope="candidate requirement; no executable test",
+                             limits="Editorial reconciliation only; relationship is not test coverage or approval.",
+                             relationship=relation, related_test_ids=related, rationale=rationale))
+    if [r["id"] for r in rows if r["suite"] == "0.3" and r["executable"]] != [c["id"] for c in CASES03]:
+        raise ValueError("Pilot 0.3 native order differs from registry order")
     vocabulary = apply_profiles(rows)
-    return {"schema_version": "1.1.0", "repository": REPOSITORY,
+    return {"schema_version": "1.2.0", "repository": REPOSITORY,
             "authority": "generated discovery index; resolve and cite canonical sources",
             "review_only": True, "default_retrieval": False, "records": rows,
             "selection_authority": "Editorial discovery tags; not verified coverage, mapping or approval.",

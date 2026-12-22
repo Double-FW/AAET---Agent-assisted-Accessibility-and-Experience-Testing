@@ -1,0 +1,3821 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "provisional_review_metadata_only",
+  "sources": {
+    "lgir_s": "https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/c0e10ff7bc007a31311dbde7593ad123b4a42cbf/SPECIFICATION.md",
+    "pour_s": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/baa27a706145e443eb10b43c280fc587724f08c4/POURS_Access_Experience_and_Brand_Promise.md",
+    "eaa_section_vii": "https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng"
+  },
+  "limits": "Provisional editorial routing only. Section VII has conditions on when the functional criteria apply; check the original applicable requirements and current primary sources independently. Related topics are not direct coverage, equivalence, legal compliance, functional performance or human-outcome evidence.",
+  "functional_contexts": {
+    "a": "Operation without sight",
+    "b": "Operation with restricted sight",
+    "c": "Operation without relying on colour discrimination",
+    "d": "Operation without hearing",
+    "e": "Operation with reduced hearing",
+    "f": "Operation without vocal input",
+    "g": "Alternative operation for restricted dexterity or strength",
+    "h": "Operation with restricted reach",
+    "i": "Avoidance of seizure-triggering visual modes",
+    "j": "Support for simpler operation with cognitive needs",
+    "k": "Privacy when using accessibility features"
+  },
+  "records": [
+    {
+      "id": "L01",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Legible"
+        ],
+        "original_numbered_criteria": [
+          "1.6"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "L02",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Legible",
+          "Governable"
+        ],
+        "original_numbered_criteria": [
+          "1.7",
+          "2.6"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Operable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "k"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "privacy"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "L03",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Legible",
+          "Interpretable"
+        ],
+        "original_numbered_criteria": [
+          "1.8",
+          "3.6"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Understandable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "L04",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Legible"
+        ],
+        "original_numbered_criteria": [
+          "1.9"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "G01",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Governable"
+        ],
+        "original_numbered_criteria": [
+          "2.6"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "G02",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Governable",
+          "Legible"
+        ],
+        "original_numbered_criteria": [
+          "2.7",
+          "1.8"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "G03",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Governable",
+          "Robust"
+        ],
+        "original_numbered_criteria": [
+          "2.8",
+          "4.9"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "G04",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Governable",
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [
+          "2.9",
+          "5.9"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "step_free_route"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "I01",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Interpretable"
+        ],
+        "original_numbered_criteria": [
+          "3.6"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "I02",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Interpretable",
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [
+          "3.7",
+          "5.6"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "d",
+          "f"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "e",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "step_free_route",
+        "text_communication"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "I03",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Interpretable"
+        ],
+        "original_numbered_criteria": [
+          "3.8"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "I04",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Interpretable",
+          "Governable"
+        ],
+        "original_numbered_criteria": [
+          "3.9",
+          "2.9"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "d",
+          "f"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "e",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "text_communication"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R01",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Robust",
+          "Governable"
+        ],
+        "original_numbered_criteria": [
+          "4.6",
+          "2.6"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "k"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "step_free_route",
+        "privacy"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R02",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Robust",
+          "Governable"
+        ],
+        "original_numbered_criteria": [
+          "4.7",
+          "2.6"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R03",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Robust",
+          "Legible"
+        ],
+        "original_numbered_criteria": [
+          "4.8",
+          "1.8"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R04",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Robust",
+          "Legible"
+        ],
+        "original_numbered_criteria": [
+          "4.9",
+          "1.7"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "d",
+          "f"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "e",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "text_communication"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S01",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory",
+          "Robust"
+        ],
+        "original_numbered_criteria": [
+          "5.6",
+          "4.6"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Understandable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "d",
+          "e"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "step_free_route",
+        "captions",
+        "combined_requirements"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S02",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [
+          "5.7"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "j"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "step_free_route",
+        "paced_interaction"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S03",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [
+          "5.8"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Operable",
+          "Understandable",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "d",
+          "f"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "e",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "audio_communication",
+        "text_communication"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S04",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory",
+          "Governable"
+        ],
+        "original_numbered_criteria": [
+          "5.9",
+          "2.9"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "d",
+          "f"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "e",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "text_communication"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "X01",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Legible",
+          "Robust"
+        ],
+        "original_numbered_criteria": [
+          "1.8",
+          "4.6"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "X02",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Legible",
+          "Interpretable"
+        ],
+        "original_numbered_criteria": [
+          "1.9",
+          "3.7"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Understandable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "X03",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Legible",
+          "Robust",
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [
+          "1.7",
+          "4.6",
+          "5.9"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "k"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "step_free_route",
+        "privacy"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "X04",
+      "suite": "0.1",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Legible",
+          "Interpretable",
+          "Robust"
+        ],
+        "original_numbered_criteria": [
+          "1.8",
+          "3.7",
+          "4.8"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "d",
+          "f"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "e",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "text_communication"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "M01",
+      "suite": "0.2",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Robust",
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [
+          "4.9",
+          "5.7"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "step_free_route"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "M02",
+      "suite": "0.2",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Governable",
+          "Legible"
+        ],
+        "original_numbered_criteria": [
+          "2.7",
+          "1.8"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "M03",
+      "suite": "0.2",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Governable",
+          "Robust"
+        ],
+        "original_numbered_criteria": [
+          "2.8",
+          "4.8"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R05",
+      "suite": "0.2",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Robust",
+          "Governable"
+        ],
+        "original_numbered_criteria": [
+          "4.7",
+          "2.6"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R06",
+      "suite": "0.2",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Robust",
+          "Interpretable"
+        ],
+        "original_numbered_criteria": [
+          "4.7",
+          "3.8"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Operable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "E01",
+      "suite": "0.2",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Legible",
+          "Governable"
+        ],
+        "original_numbered_criteria": [
+          "1.7",
+          "2.6"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Operable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "E02",
+      "suite": "0.2",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Legible",
+          "Interpretable",
+          "Robust"
+        ],
+        "original_numbered_criteria": [
+          "1.8",
+          "3.7",
+          "4.8"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "d",
+          "f"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "e",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "text_communication"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "T01",
+      "suite": "0.2",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Interpretable"
+        ],
+        "original_numbered_criteria": [
+          "3.6",
+          "3.9"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Operable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "d",
+          "f"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "e",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "text_communication"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "T02",
+      "suite": "0.2",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Interpretable",
+          "Governable"
+        ],
+        "original_numbered_criteria": [
+          "3.9",
+          "2.9"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "d",
+          "f"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "e",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "text_communication"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "U01",
+      "suite": "0.2",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Legible",
+          "Interpretable"
+        ],
+        "original_numbered_criteria": [
+          "1.9",
+          "3.7"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "step_free_route"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "C01",
+      "suite": "0.2",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [
+          "5.7",
+          "5.8"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "j"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "paced_interaction"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "A01",
+      "suite": "0.2",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Legible",
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [
+          "1.8",
+          "5.6"
+        ],
+        "basis": "original_pilot_reference_unverified"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "L05",
+      "suite": "0.3",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Legible"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "access_preferences"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "L06",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Legible"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "L07",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Legible"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Operable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "L08",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Legible"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "access_preferences"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "L09",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Legible"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "L10",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Legible"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "L11",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Legible"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "G05",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Governable"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "G06",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Governable"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "G07",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Governable"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "G08",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Governable"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable",
+          "Robust"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "G09",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Governable"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "G10",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Governable"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "G11",
+      "suite": "0.3",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Governable"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "G12",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Governable"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "I05",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Interpretable"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "I06",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Interpretable"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "I07",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Interpretable"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "access_preferences"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "I08",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Interpretable"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "I09",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Interpretable"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "access_preferences"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "I10",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Interpretable"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "access_preferences"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "I11",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Interpretable"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Operable",
+          "Understandable",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "communication_preference"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "I12",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Interpretable"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "access_preferences"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R07",
+      "suite": "0.3",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Robust"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Operable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R08",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Robust"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R09",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Robust"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R10",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Robust"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "access_preferences"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R11",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Robust"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R12",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Robust"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R13",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Robust"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R14",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Robust"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R15",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Robust"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R16",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Robust"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "access_preferences"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R17",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Robust"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "access_preferences"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "R18",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Robust"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S05",
+      "suite": "0.3",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "d",
+          "e",
+          "f"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "access_preferences",
+        "step_free_route",
+        "captions",
+        "text_communication",
+        "combined_requirements"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S06",
+      "suite": "0.3",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "d",
+          "e",
+          "f"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "access_preferences",
+        "step_free_route",
+        "captions",
+        "text_communication",
+        "combined_requirements"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S07",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Operable",
+          "Understandable",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "communication_preference"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S08",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "access_preferences"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S09",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "j"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "paced_interaction"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S10",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S11",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S12",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Understandable"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "access_preferences"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S13",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "k"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "access_preferences",
+        "privacy"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S14",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Perceivable",
+          "Operable",
+          "Understandable",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "communication_preference"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S15",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S16",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S17",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "j"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "paced_interaction"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S18",
+      "suite": "0.3",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "d",
+          "e",
+          "f"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "combined_requirements",
+        "access_preferences",
+        "step_free_route",
+        "captions",
+        "text_communication"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S19",
+      "suite": "0.3",
+      "test_status": "executable_pilot",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Robust",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [
+          "d",
+          "e",
+          "f"
+        ],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "access_preferences",
+        "step_free_route",
+        "captions",
+        "text_communication",
+        "combined_requirements"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    },
+    {
+      "id": "S20",
+      "suite": "0.3",
+      "test_status": "proposal_only",
+      "lgir_s": {
+        "principles": [
+          "Satisfactory"
+        ],
+        "original_numbered_criteria": [],
+        "basis": "proposal_group_not_numbered_mapping"
+      },
+      "pour_s": {
+        "related_topics": [
+          "Operable",
+          "Understandable",
+          "Satisfactory"
+        ],
+        "basis": "editorial_task_tag_association"
+      },
+      "eaa_section_vii": {
+        "related_context_letters": [],
+        "unassociated_context_letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k"
+        ],
+        "basis": "editorial_stated_requirement_tags_not_criterion_evidence"
+      },
+      "stated_requirement_tags": [
+        "access_preferences"
+      ],
+      "mapping_status": "provisional_not_independently_reviewed",
+      "functional_coverage": "not_established",
+      "human_outcome": "not_assessed"
+    }
+  ]
+}

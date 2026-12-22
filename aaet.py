@@ -12,7 +12,7 @@ from pathlib import Path
 from aaet_registry import ROOT, REGISTRY, serialise
 from aaet_selection import discover, plan, select_cases
 
-RUNNERS = {"0.1": "assess.py", "0.2": "pilot02.py"}
+RUNNERS = {"0.1": "assess.py", "0.2": "pilot02.py", "0.3": "pilot03.py"}
 VERDICTS = {"PASS", "FAIL", "INCONCLUSIVE"}
 
 def file_hash(path):
@@ -29,8 +29,12 @@ def validate_native(report, suite, mode, repeat, ids):
     if report.get("suite") != suite or report.get("mode") != mode:
         raise ValueError("Wrong report suite or mode")
     if report.get("agent") != {"0.1": "reference-extractive-0.1",
-                               "0.2": "reference-deterministic"}[suite]:
+                               "0.2": "reference-deterministic", "0.3": "reference-graph-reader-0.3"}[suite]:
         raise ValueError("Not a reference calibration report")
+    if suite == "0.3":
+        from pilot03 import VERSION, READER
+        if report.get("schema_version") != VERSION or report.get("reader") != READER or report.get("selected_case_ids") != ids:
+            raise ValueError("Wrong pilot 0.3 reference metadata")
     if "selected_case_ids" in report and report["selected_case_ids"] != ids:
         raise ValueError("Native selected-case IDs disagree with requested scope")
     runs = report.get("runs")
@@ -43,6 +47,9 @@ def validate_native(report, suite, mode, repeat, ids):
             raise ValueError("Missing, duplicated, extra or out-of-order test IDs")
         if any(r["status"] not in VERDICTS or not r.get("reason") for r in rows):
             raise ValueError("Invalid case verdict or missing reason")
+        if suite == "0.3":
+            from pilot03 import validate_rows
+            validate_rows(rows)
         counts = collections.Counter(r["status"] for r in rows)
         if dict(counts) != run["counts"]:
             raise ValueError("Report counts disagree with result records")
@@ -67,7 +74,7 @@ def run_local(suites, mode, repeat, case_ids=None):
     executable = [r for r in registry["records"] if r["executable"] and r["suite"] in suites]
     selected = select_cases(executable, case_ids)
     selected_ids = {r["id"] for r in selected}
-    report = {"schema_version": "1.1.0", "scope": "synthetic calibration only",
+    report = {"schema_version": "1.2.0", "scope": "synthetic calibration only",
               "mode": mode, "repeat": repeat, "registry_sha256": file_hash(REGISTRY),
               "definition_manifest_sha256": file_hash(DEFINITIONS),
               "wrapper_sha256": file_hash(ROOT / "aaet.py"),
@@ -77,7 +84,7 @@ def run_local(suites, mode, repeat, case_ids=None):
     codes = []
     with tempfile.TemporaryDirectory(prefix="aaet-") as temp:
         for suite, script in RUNNERS.items():
-            all_ids = [r["id"] for r in registry["records"] if r["suite"] == suite]
+            all_ids = [r["id"] for r in registry["records"] if r["suite"] == suite and r["executable"]]
             ids = [ident for ident in all_ids if ident in selected_ids]
             excluded = [ident for ident in all_ids if ident not in selected_ids]
             item = {"suite": suite, "runner": script, "runner_sha256": file_hash(ROOT / script),
@@ -137,7 +144,7 @@ def main():
     run.add_argument("--repeat", type=int, default=1)
     run.add_argument("--id", action="append", help="exact executable case ID; repeatable")
     run.add_argument("--output", type=Path, required=True)
-    sub.add_parser("verify", help="Run both existing pilot checkers and bridge checks")
+    sub.add_parser("verify", help="Run all three pilot checkers and bridge checks")
     args = parser.parse_args()
     if args.command in ("catalogue", "plan"):
         registry = checked_registry()
@@ -167,7 +174,7 @@ def main():
         checked_registry()
         from aaet_definition_manifest import checked_definitions
         checked_definitions()
-        for script in ("verify.py", "bridges_check.py", "verify_pilot02.py"):
+        for script in ("verify.py", "bridges_check.py", "verify_pilot02.py", "verify_pilot03.py"):
             if subprocess.run([sys.executable, str(ROOT / script)], cwd=ROOT).returncode:
                 return 1
         return 0

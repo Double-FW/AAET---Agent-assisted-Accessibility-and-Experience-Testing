@@ -3,11 +3,48 @@
   "title": "AAET local deterministic calibration request",
   "type": "object",
   "additionalProperties": false,
-  "required": ["suites", "mode", "repeat"],
+  "required": [
+    "suites",
+    "mode",
+    "repeat"
+  ],
   "properties": {
-    "suites": {"type": "array", "uniqueItems": true, "minItems": 1, "maxItems": 2, "items": {"enum": ["0.1", "0.2"]}},
-    "mode": {"enum": ["clean", "fault", "outage"]},
-    "repeat": {"type": "integer", "minimum": 1, "maximum": 100},
-    "case_ids": {"type": ["array", "null"], "minItems": 1, "uniqueItems": true, "items": {"type": "string", "pattern": "^[A-Z]+[0-9]+$"}}
+    "suites": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "enum": [
+          "0.1",
+          "0.2",
+          "0.3"
+        ]
+      }
+    },
+    "mode": {
+      "enum": [
+        "clean",
+        "fault",
+        "outage"
+      ]
+    },
+    "repeat": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100
+    },
+    "case_ids": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]+[0-9]+$"
+      }
+    }
   }
 }

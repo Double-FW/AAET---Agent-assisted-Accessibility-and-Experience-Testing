@@ -3,17 +3,108 @@
   "title": "AAET draft test selection",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schema_version", "status", "scope", "registry_sha256", "filters", "selected", "candidate_only", "not_selected_executable_ids", "no_executable_match", "review_required"],
+  "required": [
+    "schema_version",
+    "status",
+    "scope",
+    "registry_sha256",
+    "filters",
+    "selected",
+    "candidate_only",
+    "not_selected_executable_ids",
+    "no_executable_match",
+    "review_required"
+  ],
   "properties": {
-    "schema_version": {"const": "1.0.0"},
-    "status": {"const": "review_required"},
-    "scope": {"type": "string", "minLength": 1},
-    "registry_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
-    "filters": {"type": "object"},
-    "selected": {"type": "array", "items": {"type": "object", "required": ["id", "suite", "status", "executable", "scope", "source"], "properties": {"status": {"const": "executable_pilot"}, "executable": {"const": true}, "suite": {"enum": ["0.1", "0.2"]}}}},
-    "candidate_only": {"type": "array", "items": {"type": "object", "required": ["id", "suite", "status", "executable", "scope", "source", "proposal_priority"], "properties": {"status": {"const": "proposal_only"}, "executable": {"const": false}, "suite": {"const": "0.3"}}}},
-    "not_selected_executable_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
-    "no_executable_match": {"type": "boolean"},
-    "review_required": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "status": {
+      "const": "review_required"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "registry_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "filters": {
+      "type": "object"
+    },
+    "selected": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "suite",
+          "status",
+          "executable",
+          "scope",
+          "source"
+        ],
+        "properties": {
+          "status": {
+            "const": "executable_pilot"
+          },
+          "executable": {
+            "const": true
+          },
+          "suite": {
+            "enum": [
+              "0.1",
+              "0.2",
+              "0.3"
+            ]
+          }
+        }
+      }
+    },
+    "candidate_only": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "suite",
+          "status",
+          "executable",
+          "scope",
+          "source",
+          "proposal_priority"
+        ],
+        "properties": {
+          "status": {
+            "const": "proposal_only"
+          },
+          "executable": {
+            "const": false
+          },
+          "suite": {
+            "const": "0.3"
+          }
+        }
+      }
+    },
+    "not_selected_executable_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "no_executable_match": {
+      "type": "boolean"
+    },
+    "review_required": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
   }
 }
