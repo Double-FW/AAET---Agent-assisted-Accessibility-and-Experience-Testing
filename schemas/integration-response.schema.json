@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Transport-independent review response",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "contract_version",
+        "status",
+        "operation",
+        "access_class",
+        "package_manifest_sha256",
+        "result"
+      ],
+      "properties": {
+        "contract_version": {
+          "const": "1.0.0"
+        },
+        "status": {
+          "const": "ok"
+        },
+        "operation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "\\S"
+        },
+        "access_class": {
+          "enum": [
+            "catalogue_review",
+            "federated_review",
+            "calibration_review",
+            "private_assessment_review"
+          ]
+        },
+        "package_manifest_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "result": {
+          "type": "object"
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "contract_version",
+        "status",
+        "code"
+      ],
+      "properties": {
+        "contract_version": {
+          "const": "1.0.0"
+        },
+        "status": {
+          "const": "error"
+        },
+        "code": {
+          "enum": [
+            "invalid_request",
+            "not_authorised",
+            "not_found_or_not_authorised",
+            "scope_unavailable",
+            "invalid_record",
+            "integrity_error",
+            "operation_failed"
+          ]
+        }
+      }
+    }
+  ]
+}

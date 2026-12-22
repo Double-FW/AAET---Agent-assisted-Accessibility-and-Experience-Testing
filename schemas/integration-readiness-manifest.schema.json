@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Checked package content fingerprints (not deployment authorisation)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "scope",
+    "server_implemented",
+    "review_only",
+    "repository",
+    "counts",
+    "files"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "scope": {
+      "const": "repository_readiness_only"
+    },
+    "server_implemented": {
+      "const": false
+    },
+    "review_only": {
+      "const": true
+    },
+    "repository": {
+      "type": "string",
+      "pattern": "^Double-FW/[A-Za-z0-9_.-]+$",
+      "maxLength": 150
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "executable",
+        "proposal_only",
+        "federated_repositories",
+        "task_routes",
+        "review_operations"
+      ],
+      "properties": {
+        "executable": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10000
+        },
+        "proposal_only": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10000
+        },
+        "federated_repositories": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "task_routes": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "review_operations": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 30
+        }
+      }
+    },
+    "files": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      }
+    }
+  }
+}

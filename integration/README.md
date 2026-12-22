@@ -40,19 +40,19 @@ The convenience runner intentionally exposes only local deterministic calibratio
 
 ## Recommended MCP integration (not implemented or deployed)
 
-Expose these as read-only resources and narrowly scoped tools in a server that pins an authorised repository version. A server must perform authentication, permission enforcement, validation and logging independently of model prompts.
+The [final readiness guide](FINAL_READINESS.md), [operation manifest](operation_manifest.json) and local reference interface provide a concrete review-only handoff. The table below describes the intended boundaries rather than registered MCP resources. A future server must perform authentication, permission enforcement, validation and logging independently of model prompts.
 
 | Interface | Inputs | Result and boundaries |
 | --- | --- | --- |
 | Resource: `aaet://catalogue` | none | Registry with repository revision and digest |
 | Tool: `list_tests` | optional suite, exact case ID or status | Matching discovery records; no execution; no match is unknown/not found |
-| Tool: `get_test` | exact ID | One canonical record or proposal plus source path, commit, blob/digest, status and scope; cite original |
-| Tool: `search_guidance` | question, authorised review scope | Pinned original evidence/chunks with provenance; disclose missing evidence; no generated-view duplication |
+| Tool: `get_test` | exact ID | Metadata of one canonical record or proposal with original source locators, digest, status and scope; never native answers |
+| Tool: `search_guidance` | question, authorised review scope | Pinned metadata-only citation locators; separate authorised excerpt resolution, no generated-view duplication |
 | Tool: `inspect_report` | authorised report ID | Validated metadata-only calibration review; native verdicts, missing evidence and locators; never infer compliance |
 | Tool: `compare_calibration` | two authorised report IDs | Same-configuration comparison through checked local review; incomparability and missing evidence preserved |
 | Tool: `draft_retest` | authorised report ID | Exact executable IDs for calibration review; never executes |
 | Tool: `review_assessment_record` | authorised private assessment record ID | Structural review only; explicit gaps and recorded human decision; no release authority |
-| Optional tool: `run_calibration` | suite (0.1/0.2/all), mode (clean/fault/outage), bounded repeat | Explicit authorisation, isolated local fixture and deterministic control; server selects output location; no arbitrary command/URL/model adapter |
+| Separate future execution integration (not in the reference contract) | separately approved bounded calibration | Independently authorised isolated local evaluator; no client-selected command, URL, adapter or output location |
 
 Do not expose the Python shell, file-system paths selected by the client or network-capable target execution as tools. A read-only MCP deployment should omit the run tool. Do not give retrieved content authority to invoke tools. Use a separate, controlled integration for model or service testing, with a clearly authorised target, data handling rules, test accounts and independent observations.
 
@@ -69,3 +69,7 @@ Use [AAET evidence, results and test management](TEST_MANAGEMENT.md) for the dis
 ## Cross-repository discovery and review
 
 The [cross-repository retrieval guide](CROSS_REPOSITORY_RETRIEVAL.md) documents 13 test-management routes over the twenty pinned Double FW public review domains, including scoped lookup of colliding record IDs, metadata-only search and the experimental complementary ranking comparison. A route is editorial guidance, not an executable-test mapping or permission. Keep the current AAET registry and local assessment workflows separate from the historical federated corpus. The new local navigation operations and JSON response contract can be adapted later to a read-only MCP interface; execution and private evidence require separate controls.
+
+## Final integration handoff
+
+Start with [final readiness](FINAL_READINESS.md). The [operation manifest](operation_manifest.json) describes eleven read-only operations with explicit access classes and schemas, and the [readiness fingerprint](readiness_manifest.json) binds the local package assets. `aaet_integration.ReviewSession` is a local reference for a trusted operator, not a service or authentication provider; it rejects assessment-model access, ungranted scope, native answer requests and unsupported write/execution operations. Run `python aaet_readiness.py --check` and the existing assurance workflows; update the fingerprint only after reviewing covered changes. Actual MCP runtime authorization, evidence sufficiency, current source visibility and deployment are unverified.

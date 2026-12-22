@@ -19,5 +19,6 @@ jobs:
           python -m pip install -r requirements-dev.txt
           python aaet_registry.py --check
           python aaet_definition_manifest.py --check
+          python aaet_readiness.py --check
           python aaet.py verify
           python -m unittest discover -s tests

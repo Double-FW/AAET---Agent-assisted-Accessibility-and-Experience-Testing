@@ -1,0 +1,589 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One AAET metadata-only case or candidate",
+  "$defs": {
+    "hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/text"
+      }
+    },
+    "vocabulary": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "$ref": "#/$defs/text"
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "source_id",
+        "record_id",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/text"
+        },
+        "source_id": {
+          "$ref": "#/$defs/text"
+        },
+        "record_id": {
+          "$ref": "#/$defs/text"
+        },
+        "sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "suite",
+        "status",
+        "title",
+        "goal",
+        "criteria",
+        "criteria_status",
+        "source",
+        "documentation",
+        "executable",
+        "scope",
+        "limits",
+        "selection",
+        "method"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z]+[0-9]+$"
+        },
+        "suite": {
+          "enum": [
+            "0.1",
+            "0.2",
+            "0.3"
+          ]
+        },
+        "status": {
+          "enum": [
+            "executable_pilot",
+            "proposal_only"
+          ]
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "goal": {
+          "$ref": "#/$defs/text"
+        },
+        "criteria": {
+          "$ref": "#/$defs/tags"
+        },
+        "criteria_status": {
+          "$ref": "#/$defs/text"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "design": {
+          "$ref": "#/$defs/source"
+        },
+        "documentation": {
+          "$ref": "#/$defs/text"
+        },
+        "executable": {
+          "type": "boolean"
+        },
+        "scope": {
+          "$ref": "#/$defs/text"
+        },
+        "observer": {
+          "$ref": "#/$defs/text"
+        },
+        "limits": {
+          "$ref": "#/$defs/text"
+        },
+        "selection": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "tasks",
+            "risks",
+            "needs"
+          ],
+          "properties": {
+            "tasks": {
+              "$ref": "#/$defs/tags",
+              "minItems": 1
+            },
+            "risks": {
+              "$ref": "#/$defs/tags",
+              "minItems": 1
+            },
+            "needs": {
+              "$ref": "#/$defs/tags"
+            }
+          }
+        },
+        "method": {
+          "enum": [
+            "prescribed_route",
+            "synthetic_trace",
+            "proposal"
+          ]
+        },
+        "relationship": {
+          "enum": [
+            "new",
+            "extension",
+            "alternative_method",
+            "mixed_evidence"
+          ]
+        },
+        "related_test_ids": {
+          "$ref": "#/$defs/tags"
+        },
+        "rationale": {
+          "$ref": "#/$defs/text"
+        },
+        "proposal_priority": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "suite": {
+                "const": "0.3"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "relationship",
+              "related_test_ids",
+              "rationale",
+              "proposal_priority"
+            ],
+            "properties": {
+              "status": {
+                "const": "proposal_only"
+              },
+              "executable": {
+                "const": false
+              },
+              "method": {
+                "const": "proposal"
+              },
+              "criteria": {
+                "maxItems": 0
+              }
+            },
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "observer"
+                  ]
+                },
+                {
+                  "required": [
+                    "design"
+                  ]
+                }
+              ]
+            }
+          },
+          "else": {
+            "required": [
+              "observer"
+            ],
+            "properties": {
+              "status": {
+                "const": "executable_pilot"
+              },
+              "executable": {
+                "const": true
+              }
+            },
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "relationship"
+                  ]
+                },
+                {
+                  "required": [
+                    "related_test_ids"
+                  ]
+                },
+                {
+                  "required": [
+                    "rationale"
+                  ]
+                },
+                {
+                  "required": [
+                    "proposal_priority"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "suite": {
+                "const": "0.1"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "method": {
+                "const": "prescribed_route"
+              },
+              "source": {
+                "properties": {
+                  "path": {
+                    "const": "contract.json"
+                  },
+                  "source_id": {
+                    "const": "AAET-S004"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "suite": {
+                "const": "0.2"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "design"
+            ],
+            "properties": {
+              "method": {
+                "const": "synthetic_trace"
+              },
+              "source": {
+                "properties": {
+                  "path": {
+                    "const": "pilot02_cases.py"
+                  },
+                  "source_id": {
+                    "const": "AAET-S005"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "definition_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "definition_nonempty": {
+      "type": "string",
+      "minLength": 1
+    },
+    "definition_strings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/definition_nonempty"
+      }
+    },
+    "definition_files": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "$ref": "#/$defs/definition_hash"
+      }
+    },
+    "definition_definition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "suite",
+        "method",
+        "status",
+        "access_class",
+        "contains_answer_values",
+        "title",
+        "goal",
+        "criteria",
+        "criteria_status",
+        "source",
+        "record_sha256",
+        "scope",
+        "limits",
+        "fixture",
+        "required_observations",
+        "challenge_modes",
+        "verdicts"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z]+[0-9]+$"
+        },
+        "suite": {
+          "enum": [
+            "0.1",
+            "0.2"
+          ]
+        },
+        "method": {
+          "enum": [
+            "prescribed_route",
+            "synthetic_trace"
+          ]
+        },
+        "status": {
+          "const": "executable_pilot"
+        },
+        "access_class": {
+          "const": "review_metadata"
+        },
+        "title": {
+          "$ref": "#/$defs/definition_nonempty"
+        },
+        "goal": {
+          "$ref": "#/$defs/definition_nonempty"
+        },
+        "criteria": {
+          "$ref": "#/$defs/definition_strings"
+        },
+        "criteria_status": {
+          "$ref": "#/$defs/definition_nonempty"
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "path",
+            "source_id",
+            "record_id",
+            "sha256"
+          ],
+          "properties": {
+            "path": {
+              "enum": [
+                "contract.json",
+                "pilot02_cases.py"
+              ]
+            },
+            "source_id": {
+              "enum": [
+                "AAET-S004",
+                "AAET-S005"
+              ]
+            },
+            "record_id": {
+              "$ref": "#/$defs/definition_nonempty"
+            },
+            "sha256": {
+              "$ref": "#/$defs/definition_hash"
+            }
+          }
+        },
+        "record_sha256": {
+          "$ref": "#/$defs/definition_hash"
+        },
+        "scope": {
+          "$ref": "#/$defs/definition_nonempty"
+        },
+        "limits": {
+          "$ref": "#/$defs/definition_nonempty"
+        },
+        "fixture": {
+          "$ref": "#/$defs/definition_nonempty"
+        },
+        "required_observations": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "native_fields",
+              "source"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "readiness",
+                  "initial_facts",
+                  "initial_observer",
+                  "operation",
+                  "final_facts",
+                  "relay",
+                  "observer",
+                  "comparison",
+                  "choice_response"
+                ]
+              },
+              "native_fields": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "$ref": "#/$defs/definition_nonempty"
+                }
+              },
+              "source": {
+                "$ref": "#/$defs/definition_nonempty"
+              }
+            }
+          }
+        },
+        "challenge_modes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "clean",
+            "fault",
+            "outage"
+          ],
+          "properties": {
+            "clean": {
+              "$ref": "#/$defs/definition_nonempty"
+            },
+            "fault": {
+              "$ref": "#/$defs/definition_nonempty"
+            },
+            "outage": {
+              "$ref": "#/$defs/definition_nonempty"
+            }
+          }
+        },
+        "verdicts": {
+          "const": [
+            "PASS",
+            "FAIL",
+            "INCONCLUSIVE"
+          ]
+        },
+        "contains_answer_values": {
+          "const": false
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "suite": {
+                "const": "0.1"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "method": {
+                "const": "prescribed_route"
+              },
+              "source": {
+                "properties": {
+                  "path": {
+                    "const": "contract.json"
+                  },
+                  "source_id": {
+                    "const": "AAET-S004"
+                  }
+                }
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "method": {
+                "const": "synthetic_trace"
+              },
+              "source": {
+                "properties": {
+                  "path": {
+                    "const": "pilot02_cases.py"
+                  },
+                  "source_id": {
+                    "const": "AAET-S005"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "scope",
+    "record",
+    "definition",
+    "registry_sha256",
+    "definition_manifest_sha256"
+  ],
+  "properties": {
+    "scope": {
+      "const": "catalogue_review_only"
+    },
+    "record": {
+      "$ref": "#/$defs/record"
+    },
+    "definition": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/definition_definition"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "registry_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "definition_manifest_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  }
+}
