@@ -4,7 +4,7 @@
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
-  "source_revision": "d50e472dd2f3efc2b8f18437ef1b06ff1d07f12d",
+  "source_revision": "5ed78f6487f92261fa6df5c0681893301f794e2e",
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
   "parameters": {
     "min_chars": 400,
@@ -12,11 +12,11 @@
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
   "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
-  "chunk_count": 115,
+  "chunk_count": 116,
   "source_count": 8,
   "char_count": {
     "min": 55,
-    "median": 734,
+    "median": 735,
     "max": 3087
   },
   "chunks_below_min": 18,
@@ -24,7 +24,7 @@
   "sources_without_frontmatter": 8,
   "frontmatter_keys_seen": [],
   "frontmatter_keys_carried_verbatim_only": [],
-  "routing_rows": 5,
+  "routing_rows": 6,
   "routing_unresolved": 0,
   "per_source": [
     {
@@ -212,7 +212,7 @@
     {
       "source_id": "AAET-S008",
       "path": "README.md",
-      "chunks": 9,
+      "chunks": 10,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",

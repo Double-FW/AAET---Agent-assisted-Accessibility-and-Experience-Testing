@@ -2,14 +2,16 @@
 
 66 authored cases: 52 development, 14 published challenge (49 and 12 with expected evidence; 3 and 2 unavailable). V1 tests remain intact. These are task-specific preliminary judgements, not independent or participant evaluations.
 
-Corpus SHA-256: 95f1f9bc27760d92e7a8f90e074443badf17a0ae3096a60c94c6910114d7948e
+Rerun on 22 December 2026 following catalogue consolidation. No change to the question sets, evidence groups or regression floors.
+
+Corpus SHA-256: 28bae1a044420908d9a9aa2c6a61fa82fb03db5c1bae4c69680fdde744f99129
 
 | Engine | Set | Hit @5 | Evidence recall @5 | Complete @5 | MRR |
 | --- | --- | ---: | ---: | ---: | ---: |
 | bm25 | development | 83.7% | 79.6% | 75.5% | 0.725 |
 | bm25 | challenge | 58.3% | 37.5% | 16.7% | 0.396 |
 | fielded_lexical | development | 55.1% | 54.1% | 53.1% | 0.406 |
-| fielded_lexical | challenge | 50.0% | 37.5% | 25.0% | 0.314 |
+| fielded_lexical | challenge | 50.0% | 37.5% | 25.0% | 0.356 |
 | lexical_fusion | development | 83.7% | 79.6% | 75.5% | 0.628 |
 | lexical_fusion | challenge | 58.3% | 37.5% | 16.7% | 0.431 |
 

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
-  "source_revision": "d50e472dd2f3efc2b8f18437ef1b06ff1d07f12d",
+  "source_revision": "5ed78f6487f92261fa6df5c0681893301f794e2e",
   "source_count": 8,
   "selection": "Generated AAET_Test_Catalogue.md is a view of contract.json; examples are synthetic reports/fixtures, runner code and MODEL_PROMPT.txt are not evidence. Python case definitions are parsed as source text, never executed by ingestion. Proposals remain proposals.",
   "sources": [
@@ -60,7 +60,7 @@
       "kind": "markdown",
       "authority": "candidate proposal",
       "selection_role": "review_only",
-      "git_blob": "6151f67b6ec4fa81a1afbf276ede180a477a85b0"
+      "git_blob": "a8d10c23a0ed31ebf61872bdb14181515a513a11"
     },
     {
       "id": "AAET-S008",
@@ -68,7 +68,7 @@
       "kind": "markdown",
       "authority": "pilot documentation or synthetic test definition",
       "selection_role": "review_only",
-      "git_blob": "e86079860cbcf0b564496d040359768538c8c291"
+      "git_blob": "a94cd0a118153fa13c7d0fe87c237eb764857c14"
     }
   ],
   "dependency_blobs": {},
