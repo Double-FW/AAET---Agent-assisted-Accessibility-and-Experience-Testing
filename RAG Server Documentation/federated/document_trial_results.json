@@ -1,0 +1,2625 @@
+{
+  "trial_version": "1.0.0",
+  "experimental": true,
+  "document_limit": 10,
+  "rrf_offset": 20,
+  "lock_sha256": "95da2212d3bb0dd84ec951ae9930b3c5adf786221dd52f6285ff5c642c0cc991",
+  "suite_sha256": {
+    "development": "281966277898f7f14c16de4c4c9457184ca75d3e68774b540511fb11b6c20e5a",
+    "challenge": "4b0b1ed2c890f44976fd147aa2562ed1cf30f0229e73d67bed4630245a4dac1e"
+  },
+  "engines": {
+    "document_first": {
+      "development": {
+        "summary": {
+          "questions": 34,
+          "evidence_bearing": 32,
+          "explicit_decisions": 0,
+          "mrr": 0.224891,
+          "hit@1": 0.125,
+          "recall@1": 0.057292,
+          "complete@1": 0.0,
+          "repo_recall@1": 0.364583,
+          "repo_evidence_recall@1": 0.057292,
+          "repo_complete@1": 0.0,
+          "source_group_recall@1": 0.296875,
+          "source_complete@1": 0.0,
+          "misleading@1": null,
+          "hit@3": 0.28125,
+          "recall@3": 0.125,
+          "complete@3": 0.0,
+          "repo_recall@3": 0.588542,
+          "repo_evidence_recall@3": 0.125,
+          "repo_complete@3": 0.1875,
+          "source_group_recall@3": 0.442708,
+          "source_complete@3": 0.09375,
+          "misleading@3": null,
+          "hit@5": 0.28125,
+          "recall@5": 0.135417,
+          "complete@5": 0.0,
+          "repo_recall@5": 0.682292,
+          "repo_evidence_recall@5": 0.135417,
+          "repo_complete@5": 0.375,
+          "source_group_recall@5": 0.515625,
+          "source_complete@5": 0.1875,
+          "misleading@5": null,
+          "hit@10": 0.34375,
+          "recall@10": 0.161458,
+          "complete@10": 0.0,
+          "repo_recall@10": 0.791667,
+          "repo_evidence_recall@10": 0.161458,
+          "repo_complete@10": 0.5625,
+          "source_group_recall@10": 0.588542,
+          "source_complete@10": 0.28125,
+          "misleading@10": null,
+          "hit@20": 0.5625,
+          "recall@20": 0.286458,
+          "complete@20": 0.0,
+          "repo_recall@20": 0.791667,
+          "repo_evidence_recall@20": 0.286458,
+          "repo_complete@20": 0.5625,
+          "source_group_recall@20": 0.588542,
+          "source_complete@20": 0.28125,
+          "misleading@20": null,
+          "shortlisted_source_group_recall@10": 0.588542,
+          "shortlisted_source_complete@10": 0.28125
+        },
+        "questions": [
+          {
+            "id": "FED-D-001",
+            "shortlisted_sources": [
+              "Double-FW/Cosmos-UX-Design:COS-S007",
+              "Double-FW/Cosmos-UX-Design:COS-S122",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S008",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S023",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S001",
+              "Double-FW/Cosmos-UX-Design:COS-S008",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S045",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S004",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S002",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S006"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "payment-recovery-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-002",
+            "shortlisted_sources": [
+              "Double-FW/Cosmos-UX-Design:COS-S122",
+              "Double-FW/Cosmos-UX-Design:COS-S007",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S016",
+              "Double-FW/Cosmos-UX-Design:COS-S008",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S017",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S007",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S001",
+              "Double-FW/Cosmos-UX-Design:COS-S003",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S019",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S015"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "payment-recovery-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "payment-recovery-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "payment-recovery-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-003",
+            "shortlisted_sources": [
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S004",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S008",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S002",
+              "Double-FW/The-Little-Book-of-Accessibility:S017",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S004",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S003",
+              "Double-FW/Cosmos-UX-Design:COS-S008",
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S006",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S005"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "bounded-shopping-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-004",
+            "shortlisted_sources": [
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S008",
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Cosmos-UX-Design:COS-S017",
+              "Double-FW/Design_Thinking:DT-24",
+              "Double-FW/Cosmos-UX-Design:COS-S018",
+              "Double-FW/Design_Thinking:DT-17",
+              "Double-FW/Design_Thinking:DT-31",
+              "Double-FW/Design_Thinking:DT-29",
+              "Double-FW/Design_Thinking:DT-30",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S006"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "bounded-shopping-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-005",
+            "shortlisted_sources": [
+              "Double-FW/Accessible-Typography-for-UX-and-Brand-Systems:ATY-S001",
+              "Double-FW/Cosmos-UX-Design:COS-S118",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0087",
+              "Double-FW/The-Little-Book-of-Accessibility:S019",
+              "Double-FW/Accessible_Branding_Systems:ABS-S008",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0053",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0095",
+              "Double-FW/Design_Thinking:DT-11",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S003",
+              "Double-FW/Accessible_Branding_Systems:ABS-S002"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "typeface-research-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "typeface-research-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-006",
+            "shortlisted_sources": [
+              "Double-FW/Accessible-Typography-for-UX-and-Brand-Systems:ATY-S001",
+              "Double-FW/Accessible_Branding_Systems:ABS-S008",
+              "Double-FW/Cosmos-UX-Design:COS-S118",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0053",
+              "Double-FW/Design_Thinking:DT-11",
+              "Double-FW/Accessible_Branding_Systems:ABS-S005",
+              "Double-FW/Accessible_Branding_Systems:ABS-S006",
+              "Double-FW/The-Little-Book-of-Accessibility:S019",
+              "Double-FW/The-Little-Book-of-Accessibility:S012",
+              "Double-FW/Design_Thinking:DT-09"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "typeface-research-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-007",
+            "shortlisted_sources": [
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S001",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S003",
+              "Double-FW/Accessible_Branding_Systems:ABS-S002",
+              "Double-FW/Design_Thinking:DT-04",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S002",
+              "Double-FW/Accessible_Branding_Systems:ABS-S008",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0045",
+              "Double-FW/Design_Thinking:DT-10",
+              "Double-FW/Design_Thinking:DT-14"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "experience-principles-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-008",
+            "shortlisted_sources": [
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S001",
+              "Double-FW/The-Little-Book-of-Accessibility:S016",
+              "Double-FW/Design_Thinking:DT-10",
+              "Double-FW/Design_Thinking:DT-04",
+              "Double-FW/Design_Thinking:DT-14",
+              "Double-FW/Accessible_Branding_Systems:ABS-S002",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S005",
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/Design_Thinking:DT-30",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S003"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "experience-principles-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "experience-principles-e3",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-009",
+            "shortlisted_sources": [
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0003",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0057",
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0099",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0095",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0055",
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Accessible_Branding_Systems:ABS-S023",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0001",
+              "Double-FW/Accessibility-Champions:S007"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "public-form-continuity-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "public-form-continuity-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-010",
+            "shortlisted_sources": [
+              "Double-FW/Cognitive-UX-Design:CUX-S009",
+              "Double-FW/Design_Thinking:DT-12",
+              "Double-FW/The-Little-Book-of-Accessibility:S015",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0057",
+              "Double-FW/Cosmos-UX-Design:COS-S016",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0001",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0055",
+              "Double-FW/Design_Thinking:DT-06",
+              "Double-FW/Accessible-Chatbots:ACB-S005",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0058"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "public-form-continuity-e3",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-011",
+            "shortlisted_sources": [
+              "Double-FW/The-Little-Book-of-Accessibility:S003",
+              "Double-FW/The-Little-Book-of-Accessibility:S004",
+              "Double-FW/Accessibility-Champions:S007",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0102",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S004",
+              "Double-FW/Data_Ethics_and_Disability:DED-S001",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S045",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C001",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S002",
+              "Double-FW/The-Little-Book-of-Accessibility:S011"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "optional-employee-ai-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "optional-employee-ai-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-012",
+            "shortlisted_sources": [
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S072",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S024",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S057",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S004",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S001",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S001",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S040",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S032",
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C003"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "optional-employee-ai-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-013",
+            "shortlisted_sources": [
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S071",
+              "Double-FW/The-Little-Book-of-Accessibility:S003",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S019",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S020",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S070",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S001",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S003",
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Accessibility-Champions:S007",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S056"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "adjustment-owner-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-014",
+            "shortlisted_sources": [
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S002",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C012",
+              "Double-FW/Design_Thinking:DT-24",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S003",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S003",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S004",
+              "Double-FW/Accessibility-Champions:S006",
+              "Double-FW/The-Little-Book-of-Accessibility:S003"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "adjustment-owner-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "adjustment-owner-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-015",
+            "shortlisted_sources": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S001",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S021",
+              "Double-FW/The-Little-Book-of-Accessibility:S016",
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Design_Thinking:DT-20",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S002",
+              "Double-FW/Accessible-Chatbots:ACB-S005",
+              "Double-FW/Design_Thinking:DT-32",
+              "Double-FW/Cosmos-UX-Design:COS-S003",
+              "Double-FW/The-Little-Book-of-Accessibility:S019"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "comparable-outcomes-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "comparable-outcomes-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "comparable-outcomes-e3",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-016",
+            "shortlisted_sources": [
+              "Double-FW/Design_Thinking:DT-21",
+              "Double-FW/Design_Thinking:DT-09",
+              "Double-FW/Design_Thinking:DT-29",
+              "Double-FW/Design_Thinking:DT-08",
+              "Double-FW/Design_Thinking:DT-32",
+              "Double-FW/Design_Thinking:DT-30",
+              "Double-FW/Design_Thinking:DT-13",
+              "Double-FW/Design_Thinking:DT-19",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S025",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "comparable-outcomes-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "comparable-outcomes-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "comparable-outcomes-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-017",
+            "shortlisted_sources": [
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C002",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S001",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S004",
+              "Double-FW/The-Little-Book-of-Accessibility:S004",
+              "Double-FW/Accessible-Typography-for-UX-and-Brand-Systems:ATY-S001",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0002",
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S002",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S002",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S005"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "ai-regulatory-evidence-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "ai-regulatory-evidence-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "ai-regulatory-evidence-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-018",
+            "shortlisted_sources": [
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S006",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S003",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S004",
+              "Double-FW/The-Little-Book-of-Accessibility:S004",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S002",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S033",
+              "Double-FW/Design_Thinking:DT-22",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C001"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "ai-regulatory-evidence-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "ai-regulatory-evidence-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "ai-regulatory-evidence-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-019",
+            "shortlisted_sources": [
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Accessible-Chatbots:ACB-S005",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S001",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S002",
+              "Double-FW/Design_Thinking:DT-03",
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0093",
+              "Double-FW/Accessible-Chatbots:ACB-S001",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S042",
+              "Double-FW/Cosmos-UX-Design:COS-S037"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "chat-handoff-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "chat-handoff-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-020",
+            "shortlisted_sources": [
+              "Double-FW/Accessible-Chatbots:ACB-S001",
+              "Double-FW/Accessible-Chatbots:ACB-S005",
+              "Double-FW/Accessible-Chatbots:ACB-S003",
+              "Double-FW/Accessible-Chatbots:ACB-S002",
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Accessible-Chatbots:ACB-S006",
+              "Double-FW/Accessible-Chatbots:ACB-S009",
+              "Double-FW/Accessible-Chatbots:ACB-S004",
+              "Double-FW/Cosmos-UX-Design:COS-S038",
+              "Double-FW/Inclusive-Games-Design:IGD-S004"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "chat-handoff-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-021",
+            "shortlisted_sources": [
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Inclusive-Games-Design:IGD-S006",
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Design_Thinking:DT-31",
+              "Double-FW/Inclusive-Games-Design:IGD-S002",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0003",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S003",
+              "Double-FW/Inclusive-Games-Design:IGD-S004",
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/Inclusive-Games-Design:IGD-S005"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "game-store-preferences-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "game-store-preferences-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-022",
+            "shortlisted_sources": [
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Design_Thinking:DT-31",
+              "Double-FW/Inclusive-Games-Design:IGD-S006",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S008",
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/Inclusive-Games-Design:IGD-S005",
+              "Double-FW/Inclusive-Games-Design:IGD-S002",
+              "Double-FW/Inclusive-Games-Design:IGD-S004",
+              "Double-FW/Inclusive-Games-Design:IGD-S003",
+              "Double-FW/Design_Thinking:DT-32"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "game-store-preferences-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-023",
+            "shortlisted_sources": [
+              "Double-FW/Accessibility-Champions:S001",
+              "Double-FW/Accessibility-Champions:S007",
+              "Double-FW/The-Little-Book-of-Accessibility:S007",
+              "Double-FW/Accessibility-Champions:S005",
+              "Double-FW/Accessibility-Champions:CAN-S009",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0102",
+              "Double-FW/Accessibility-Champions:CAN-S008",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S002",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "Double-FW/The-Little-Book-of-Accessibility:S009"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "champions-governance-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "champions-governance-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "champions-governance-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-024",
+            "shortlisted_sources": [
+              "Double-FW/Design_Thinking:DT-25",
+              "Double-FW/Accessibility-Champions:S005",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C012",
+              "Double-FW/Accessibility-Champions:CAN-S009",
+              "Double-FW/Accessibility-Champions:S007",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/Accessibility-Champions:S006",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S004",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C003"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "champions-governance-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "champions-governance-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "champions-governance-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-025",
+            "shortlisted_sources": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S008",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S003",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S006",
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S001",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S003",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S011",
+              "Double-FW/Design_Thinking:DT-20",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S012",
+              "Double-FW/Inclusive-Games-Design:IGD-S004"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "synthetic-test-boundary-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-026",
+            "shortlisted_sources": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S003",
+              "Double-FW/Cosmos-UX-Design:COS-S003",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S002",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S008",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S006",
+              "Double-FW/Cosmos-UX-Design:COS-S126",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S007",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S015",
+              "Double-FW/Cosmos-UX-Design:COS-S041",
+              "Double-FW/Cosmos-UX-Design:COS-S025"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "synthetic-test-boundary-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-027",
+            "shortlisted_sources": [
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S075",
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S001",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S011",
+              "Double-FW/Cognitive-UX-Design:CUX-S010",
+              "Double-FW/Data_Ethics_and_Disability:DED-S003",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S023",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S013",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S004"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "agent-cognitive-work-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "agent-cognitive-work-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-028",
+            "shortlisted_sources": [
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Design_Thinking:DT-32",
+              "Double-FW/Inclusive-Games-Design:IGD-S006",
+              "Double-FW/Design_Thinking:DT-06",
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Design_Thinking:DT-01",
+              "Double-FW/Cognitive-UX-Design:CUX-S010",
+              "Double-FW/Design_Thinking:DT-07",
+              "Double-FW/Design_Thinking:DT-31",
+              "Double-FW/The-Little-Book-of-Accessibility:S015"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "agent-cognitive-work-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-029",
+            "shortlisted_sources": [
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S002",
+              "Double-FW/The-Little-Book-of-Accessibility:S018",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S001",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C006",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S002",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S006",
+              "Double-FW/Design_Thinking:DT-20",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0102",
+              "Double-FW/Accessible_Branding_Systems:ABS-S002",
+              "Double-FW/Accessible-Chatbots:ACB-S009"
+            ]
+          },
+          {
+            "id": "FED-D-030",
+            "shortlisted_sources": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S001",
+              "Double-FW/Design_Thinking:DT-29",
+              "Double-FW/Design_Thinking:DT-34",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C004",
+              "Double-FW/Design_Thinking:DT-24",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S012",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S010",
+              "Double-FW/Design_Thinking:DT-27",
+              "Double-FW/Design_Thinking:DT-22",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C003"
+            ]
+          },
+          {
+            "id": "FED-D-031",
+            "shortlisted_sources": [
+              "Double-FW/Accessibility-Champions:S001",
+              "Double-FW/The-Little-Book-of-Accessibility:S007",
+              "Double-FW/Accessibility-Champions:S005",
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "Double-FW/Accessibility-Champions:CAN-S008",
+              "Double-FW/Accessibility-Champions:S007",
+              "Double-FW/The-Little-Book-of-Accessibility:S005",
+              "Double-FW/The-Little-Book-of-Accessibility:S019",
+              "Double-FW/Accessibility-Champions:CAN-S009"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "little-book-culture-network-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "little-book-culture-network-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-032",
+            "shortlisted_sources": [
+              "Double-FW/Accessibility-Champions:S001",
+              "Double-FW/Accessibility-Champions:S005",
+              "Double-FW/The-Little-Book-of-Accessibility:S007",
+              "Double-FW/Accessibility-Champions:CAN-S009",
+              "Double-FW/Accessibility-Champions:CAN-S008",
+              "Double-FW/Accessibility-Champions:S006",
+              "Double-FW/The-Little-Book-of-Accessibility:S019",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S004",
+              "Double-FW/Accessibility-Champions:S007",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C012"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "little-book-culture-network-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-033",
+            "shortlisted_sources": [
+              "Double-FW/The-Little-Book-of-Accessibility:S005",
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/The-Little-Book-of-Accessibility:S018",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C002",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "Double-FW/Accessibility-Champions:S001",
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Accessibility-Champions:S005",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C010",
+              "Double-FW/The-Little-Book-of-Accessibility:S012"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "little-book-maturity-evidence-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-034",
+            "shortlisted_sources": [
+              "Double-FW/The-Little-Book-of-Accessibility:S005",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C012",
+              "Double-FW/The-Little-Book-of-Accessibility:S018",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C002",
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S002",
+              "Double-FW/Design_Thinking:DT-25",
+              "Double-FW/Accessibility-Champions:S006",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S004"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "little-book-maturity-evidence-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          }
+        ]
+      },
+      "challenge": {
+        "summary": {
+          "questions": 14,
+          "evidence_bearing": 12,
+          "explicit_decisions": 0,
+          "mrr": 0.583333,
+          "hit@1": 0.416667,
+          "recall@1": 0.152778,
+          "complete@1": 0.0,
+          "repo_recall@1": 0.319444,
+          "repo_evidence_recall@1": 0.152778,
+          "repo_complete@1": 0.0,
+          "source_group_recall@1": 0.236111,
+          "source_complete@1": 0.0,
+          "misleading@1": 0.0,
+          "hit@3": 0.666667,
+          "recall@3": 0.319444,
+          "complete@3": 0.083333,
+          "repo_recall@3": 0.569444,
+          "repo_evidence_recall@3": 0.319444,
+          "repo_complete@3": 0.416667,
+          "source_group_recall@3": 0.444444,
+          "source_complete@3": 0.25,
+          "misleading@3": 0.0,
+          "hit@5": 0.833333,
+          "recall@5": 0.527778,
+          "complete@5": 0.333333,
+          "repo_recall@5": 0.736111,
+          "repo_evidence_recall@5": 0.527778,
+          "repo_complete@5": 0.583333,
+          "source_group_recall@5": 0.652778,
+          "source_complete@5": 0.5,
+          "misleading@5": 0.0,
+          "hit@10": 0.833333,
+          "recall@10": 0.527778,
+          "complete@10": 0.333333,
+          "repo_recall@10": 0.805556,
+          "repo_evidence_recall@10": 0.527778,
+          "repo_complete@10": 0.666667,
+          "source_group_recall@10": 0.722222,
+          "source_complete@10": 0.583333,
+          "misleading@10": 0.0,
+          "hit@20": 0.833333,
+          "recall@20": 0.569444,
+          "complete@20": 0.416667,
+          "repo_recall@20": 0.805556,
+          "repo_evidence_recall@20": 0.569444,
+          "repo_complete@20": 0.666667,
+          "source_group_recall@20": 0.722222,
+          "source_complete@20": 0.583333,
+          "misleading@20": 0.0,
+          "shortlisted_source_group_recall@10": 0.722222,
+          "shortlisted_source_complete@10": 0.583333
+        },
+        "questions": [
+          {
+            "id": "FED-C-001",
+            "shortlisted_sources": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S006",
+              "Double-FW/Accessible-Chatbots:ACB-S002",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S005",
+              "Double-FW/Accessible-Chatbots:ACB-S007",
+              "Double-FW/Accessible-Chatbots:ACB-S003",
+              "Double-FW/Accessible-Chatbots:ACB-S001",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S003",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S008",
+              "Double-FW/Cosmos-UX-Design:COS-S037",
+              "Double-FW/Accessible-Chatbots:ACB-S006"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 1,
+            "missing_group_diagnostics_at_20": []
+          },
+          {
+            "id": "FED-C-002",
+            "shortlisted_sources": [
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C006",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S002",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S001",
+              "Double-FW/Accessible-Chatbots:ACB-S002",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S005",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S006",
+              "Double-FW/Design_Thinking:DT-24",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S005",
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/Accessibility-Champions:S007"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 1,
+            "missing_group_diagnostics_at_20": []
+          },
+          {
+            "id": "FED-C-003",
+            "shortlisted_sources": [
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0078",
+              "Double-FW/Cosmos-UX-Design:COS-S005",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S004",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S041",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0079",
+              "Double-FW/Cosmos-UX-Design:COS-S006",
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Data_Ethics_and_Disability:DED-S003",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S049",
+              "Double-FW/Accessible-Chatbots:ACB-S001"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 1,
+            "missing_group_diagnostics_at_20": []
+          },
+          {
+            "id": "FED-C-004",
+            "shortlisted_sources": [
+              "Double-FW/Cosmos-UX-Design:COS-S005",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S003",
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/Cosmos-UX-Design:COS-S087",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S002",
+              "Double-FW/Cosmos-UX-Design:COS-S047",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S007",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S016",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0079",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S041"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 1,
+            "missing_group_diagnostics_at_20": []
+          },
+          {
+            "id": "FED-C-005",
+            "shortlisted_sources": [
+              "Double-FW/Design_Thinking:DT-08",
+              "Double-FW/Cosmos-UX-Design:COS-S044",
+              "Double-FW/Design_Thinking:DT-20",
+              "Double-FW/The-Little-Book-of-Accessibility:S019",
+              "Double-FW/Cognitive-UX-Design:CUX-S002",
+              "Double-FW/Data_Ethics_and_Disability:DED-S002",
+              "Double-FW/Cosmos-UX-Design:COS-S043",
+              "Double-FW/Data_Ethics_and_Disability:DED-S001",
+              "Double-FW/The-Little-Book-of-Accessibility:S012",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0001"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "collective-personas-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "collective-personas-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-C-006",
+            "shortlisted_sources": [
+              "Double-FW/Design_Thinking:DT-08",
+              "Double-FW/Design_Thinking:DT-03",
+              "Double-FW/Design_Thinking:DT-30",
+              "Double-FW/Design_Thinking:DT-21",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "Double-FW/Design_Thinking:DT-22",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S001",
+              "Double-FW/Design_Thinking:DT-20",
+              "Double-FW/Design_Thinking:DT-29",
+              "Double-FW/Design_Thinking:DT-10"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "collective-personas-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "collective-personas-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-C-007",
+            "shortlisted_sources": [
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S005",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S004",
+              "Double-FW/The-Little-Book-of-Accessibility:S010",
+              "Double-FW/The-Little-Book-of-Accessibility:S017",
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/The-Little-Book-of-Accessibility:S003",
+              "Double-FW/The-Little-Book-of-Accessibility:S016",
+              "Double-FW/Design_Thinking:DT-20",
+              "Double-FW/Cognitive-UX-Design:CUX-S002",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S005"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "parallel-legal-scopes-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-C-008",
+            "shortlisted_sources": [
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S004",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S005",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S006",
+              "Double-FW/The-Little-Book-of-Accessibility:S004",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S031",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S007",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S001",
+              "Double-FW/Design_Thinking:DT-20",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S001",
+              "Double-FW/Accessibility-Champions:S007"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "parallel-legal-scopes-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "parallel-legal-scopes-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-C-009",
+            "shortlisted_sources": [
+              "Double-FW/Cosmos-UX-Design:COS-S021",
+              "Double-FW/Cosmos-UX-Design:COS-S022",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S005",
+              "Double-FW/Cosmos-UX-Design:COS-S037",
+              "Double-FW/Cosmos-UX-Design:COS-S075",
+              "Double-FW/Cosmos-UX-Design:COS-S013",
+              "Double-FW/Cosmos-UX-Design:COS-S023",
+              "Double-FW/Cosmos-UX-Design:COS-S043",
+              "Double-FW/Cosmos-UX-Design:COS-S047",
+              "Double-FW/Cosmos-UX-Design:COS-S089"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "retrieved-instruction-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "retrieved-instruction-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-C-010",
+            "shortlisted_sources": [
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S018",
+              "Double-FW/Design_Thinking:DT-34",
+              "Double-FW/The-Little-Book-of-Accessibility:S019",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S002",
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S001",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S003",
+              "Double-FW/Design_Thinking:DT-24",
+              "Double-FW/Accessible_Branding_Systems:ABS-S002",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S006"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "retrieved-instruction-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "retrieved-instruction-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-C-011",
+            "shortlisted_sources": [
+              "Double-FW/Accessible-Chatbots:ACB-S003",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S003",
+              "Double-FW/Design_Thinking:DT-21",
+              "Double-FW/Design_Thinking:DT-04",
+              "Double-FW/Design_Thinking:DT-10",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S003",
+              "Double-FW/Accessible-Chatbots:ACB-S005",
+              "Double-FW/Cosmos-UX-Design:COS-S037",
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/Design_Thinking:DT-08"
+            ]
+          },
+          {
+            "id": "FED-C-012",
+            "shortlisted_sources": [
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Inclusive-Games-Design:IGD-S006",
+              "Double-FW/Cosmos-UX-Design:COS-S031",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S019",
+              "Double-FW/Cosmos-UX-Design:COS-S044",
+              "Double-FW/Design_Thinking:DT-31",
+              "Double-FW/Cognitive-UX-Design:CUX-S002",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S019",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S005",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S001"
+            ]
+          },
+          {
+            "id": "FED-C-013",
+            "shortlisted_sources": [
+              "Double-FW/Data_Ethics_and_Disability:DED-S003",
+              "Double-FW/Data_Ethics_and_Disability:DED-S002",
+              "Double-FW/Accessible_Branding_Systems:ABS-S022",
+              "Double-FW/Data_Ethics_and_Disability:DED-S001",
+              "Double-FW/The-Little-Book-of-Accessibility:S017",
+              "Double-FW/Accessible_Branding_Systems:ABS-S025",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S028",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S003",
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Cosmos-UX-Design:COS-S045"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 1,
+            "missing_group_diagnostics_at_20": []
+          },
+          {
+            "id": "FED-C-014",
+            "shortlisted_sources": [
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C002",
+              "Double-FW/Design_Thinking:DT-31",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S036",
+              "Double-FW/The-Little-Book-of-Accessibility:S007",
+              "Double-FW/Accessibility-Champions:CAN-S008",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S021",
+              "Double-FW/Accessibility-Champions:CAN-S009",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S019",
+              "Double-FW/The-Little-Book-of-Accessibility:S005",
+              "Double-FW/Data_Ethics_and_Disability:DED-S002"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "little-book-participation-evidence-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "little-book-participation-evidence-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "document_global_blend": {
+      "development": {
+        "summary": {
+          "questions": 34,
+          "evidence_bearing": 32,
+          "explicit_decisions": 0,
+          "mrr": 0.257479,
+          "hit@1": 0.125,
+          "recall@1": 0.057292,
+          "complete@1": 0.0,
+          "repo_recall@1": 0.364583,
+          "repo_evidence_recall@1": 0.057292,
+          "repo_complete@1": 0.0,
+          "source_group_recall@1": 0.296875,
+          "source_complete@1": 0.0,
+          "misleading@1": null,
+          "hit@3": 0.34375,
+          "recall@3": 0.15625,
+          "complete@3": 0.0,
+          "repo_recall@3": 0.578125,
+          "repo_evidence_recall@3": 0.15625,
+          "repo_complete@3": 0.1875,
+          "source_group_recall@3": 0.442708,
+          "source_complete@3": 0.09375,
+          "misleading@3": null,
+          "hit@5": 0.375,
+          "recall@5": 0.182292,
+          "complete@5": 0.0,
+          "repo_recall@5": 0.645833,
+          "repo_evidence_recall@5": 0.182292,
+          "repo_complete@5": 0.25,
+          "source_group_recall@5": 0.479167,
+          "source_complete@5": 0.125,
+          "misleading@5": null,
+          "hit@10": 0.53125,
+          "recall@10": 0.276042,
+          "complete@10": 0.03125,
+          "repo_recall@10": 0.765625,
+          "repo_evidence_recall@10": 0.276042,
+          "repo_complete@10": 0.53125,
+          "source_group_recall@10": 0.567708,
+          "source_complete@10": 0.25,
+          "misleading@10": null,
+          "hit@20": 0.71875,
+          "recall@20": 0.390625,
+          "complete@20": 0.0625,
+          "repo_recall@20": 0.84375,
+          "repo_evidence_recall@20": 0.390625,
+          "repo_complete@20": 0.6875,
+          "source_group_recall@20": 0.609375,
+          "source_complete@20": 0.28125,
+          "misleading@20": null,
+          "shortlisted_source_group_recall@10": 0.588542,
+          "shortlisted_source_complete@10": 0.28125
+        },
+        "questions": [
+          {
+            "id": "FED-D-001",
+            "shortlisted_sources": [
+              "Double-FW/Cosmos-UX-Design:COS-S007",
+              "Double-FW/Cosmos-UX-Design:COS-S122",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S008",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S023",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S001",
+              "Double-FW/Cosmos-UX-Design:COS-S008",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S045",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S004",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S002",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S006"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "payment-recovery-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-002",
+            "shortlisted_sources": [
+              "Double-FW/Cosmos-UX-Design:COS-S122",
+              "Double-FW/Cosmos-UX-Design:COS-S007",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S016",
+              "Double-FW/Cosmos-UX-Design:COS-S008",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S017",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S007",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S001",
+              "Double-FW/Cosmos-UX-Design:COS-S003",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S019",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S015"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "payment-recovery-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "payment-recovery-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-003",
+            "shortlisted_sources": [
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S004",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S008",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S002",
+              "Double-FW/The-Little-Book-of-Accessibility:S017",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S004",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S003",
+              "Double-FW/Cosmos-UX-Design:COS-S008",
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S006",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S005"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "bounded-shopping-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-004",
+            "shortlisted_sources": [
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S008",
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Cosmos-UX-Design:COS-S017",
+              "Double-FW/Design_Thinking:DT-24",
+              "Double-FW/Cosmos-UX-Design:COS-S018",
+              "Double-FW/Design_Thinking:DT-17",
+              "Double-FW/Design_Thinking:DT-31",
+              "Double-FW/Design_Thinking:DT-29",
+              "Double-FW/Design_Thinking:DT-30",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S006"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "bounded-shopping-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-005",
+            "shortlisted_sources": [
+              "Double-FW/Accessible-Typography-for-UX-and-Brand-Systems:ATY-S001",
+              "Double-FW/Cosmos-UX-Design:COS-S118",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0087",
+              "Double-FW/The-Little-Book-of-Accessibility:S019",
+              "Double-FW/Accessible_Branding_Systems:ABS-S008",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0053",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0095",
+              "Double-FW/Design_Thinking:DT-11",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S003",
+              "Double-FW/Accessible_Branding_Systems:ABS-S002"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "typeface-research-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-006",
+            "shortlisted_sources": [
+              "Double-FW/Accessible-Typography-for-UX-and-Brand-Systems:ATY-S001",
+              "Double-FW/Accessible_Branding_Systems:ABS-S008",
+              "Double-FW/Cosmos-UX-Design:COS-S118",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0053",
+              "Double-FW/Design_Thinking:DT-11",
+              "Double-FW/Accessible_Branding_Systems:ABS-S005",
+              "Double-FW/Accessible_Branding_Systems:ABS-S006",
+              "Double-FW/The-Little-Book-of-Accessibility:S019",
+              "Double-FW/The-Little-Book-of-Accessibility:S012",
+              "Double-FW/Design_Thinking:DT-09"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 1,
+            "missing_group_diagnostics_at_20": []
+          },
+          {
+            "id": "FED-D-007",
+            "shortlisted_sources": [
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S001",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S003",
+              "Double-FW/Accessible_Branding_Systems:ABS-S002",
+              "Double-FW/Design_Thinking:DT-04",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S002",
+              "Double-FW/Accessible_Branding_Systems:ABS-S008",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0045",
+              "Double-FW/Design_Thinking:DT-10",
+              "Double-FW/Design_Thinking:DT-14"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "experience-principles-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-008",
+            "shortlisted_sources": [
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S001",
+              "Double-FW/The-Little-Book-of-Accessibility:S016",
+              "Double-FW/Design_Thinking:DT-10",
+              "Double-FW/Design_Thinking:DT-04",
+              "Double-FW/Design_Thinking:DT-14",
+              "Double-FW/Accessible_Branding_Systems:ABS-S002",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S005",
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/Design_Thinking:DT-30",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S003"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "experience-principles-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "experience-principles-e3",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-009",
+            "shortlisted_sources": [
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0003",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0057",
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0099",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0095",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0055",
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Accessible_Branding_Systems:ABS-S023",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0001",
+              "Double-FW/Accessibility-Champions:S007"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "public-form-continuity-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "public-form-continuity-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-010",
+            "shortlisted_sources": [
+              "Double-FW/Cognitive-UX-Design:CUX-S009",
+              "Double-FW/Design_Thinking:DT-12",
+              "Double-FW/The-Little-Book-of-Accessibility:S015",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0057",
+              "Double-FW/Cosmos-UX-Design:COS-S016",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0001",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0055",
+              "Double-FW/Design_Thinking:DT-06",
+              "Double-FW/Accessible-Chatbots:ACB-S005",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0058"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "public-form-continuity-e3",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-011",
+            "shortlisted_sources": [
+              "Double-FW/The-Little-Book-of-Accessibility:S003",
+              "Double-FW/The-Little-Book-of-Accessibility:S004",
+              "Double-FW/Accessibility-Champions:S007",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0102",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S004",
+              "Double-FW/Data_Ethics_and_Disability:DED-S001",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S045",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C001",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S002",
+              "Double-FW/The-Little-Book-of-Accessibility:S011"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "optional-employee-ai-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "optional-employee-ai-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-012",
+            "shortlisted_sources": [
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S072",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S024",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S057",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S004",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S001",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S001",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S040",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S032",
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C003"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "optional-employee-ai-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-013",
+            "shortlisted_sources": [
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S071",
+              "Double-FW/The-Little-Book-of-Accessibility:S003",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S019",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S020",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S070",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S001",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S003",
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Accessibility-Champions:S007",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S056"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "adjustment-owner-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-014",
+            "shortlisted_sources": [
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S002",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C012",
+              "Double-FW/Design_Thinking:DT-24",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S003",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S003",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S004",
+              "Double-FW/Accessibility-Champions:S006",
+              "Double-FW/The-Little-Book-of-Accessibility:S003"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "adjustment-owner-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-015",
+            "shortlisted_sources": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S001",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S021",
+              "Double-FW/The-Little-Book-of-Accessibility:S016",
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Design_Thinking:DT-20",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S002",
+              "Double-FW/Accessible-Chatbots:ACB-S005",
+              "Double-FW/Design_Thinking:DT-32",
+              "Double-FW/Cosmos-UX-Design:COS-S003",
+              "Double-FW/The-Little-Book-of-Accessibility:S019"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "comparable-outcomes-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "comparable-outcomes-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "comparable-outcomes-e3",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-016",
+            "shortlisted_sources": [
+              "Double-FW/Design_Thinking:DT-21",
+              "Double-FW/Design_Thinking:DT-09",
+              "Double-FW/Design_Thinking:DT-29",
+              "Double-FW/Design_Thinking:DT-08",
+              "Double-FW/Design_Thinking:DT-32",
+              "Double-FW/Design_Thinking:DT-30",
+              "Double-FW/Design_Thinking:DT-13",
+              "Double-FW/Design_Thinking:DT-19",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S025",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "comparable-outcomes-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "comparable-outcomes-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "comparable-outcomes-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-017",
+            "shortlisted_sources": [
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C002",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S001",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S004",
+              "Double-FW/The-Little-Book-of-Accessibility:S004",
+              "Double-FW/Accessible-Typography-for-UX-and-Brand-Systems:ATY-S001",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0002",
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S002",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S002",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S005"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "ai-regulatory-evidence-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "ai-regulatory-evidence-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "ai-regulatory-evidence-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-018",
+            "shortlisted_sources": [
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S006",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S003",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S004",
+              "Double-FW/The-Little-Book-of-Accessibility:S004",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S002",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S033",
+              "Double-FW/Design_Thinking:DT-22",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C001"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "ai-regulatory-evidence-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "ai-regulatory-evidence-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "ai-regulatory-evidence-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-019",
+            "shortlisted_sources": [
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Accessible-Chatbots:ACB-S005",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S001",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S002",
+              "Double-FW/Design_Thinking:DT-03",
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0093",
+              "Double-FW/Accessible-Chatbots:ACB-S001",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S042",
+              "Double-FW/Cosmos-UX-Design:COS-S037"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "chat-handoff-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "chat-handoff-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-020",
+            "shortlisted_sources": [
+              "Double-FW/Accessible-Chatbots:ACB-S001",
+              "Double-FW/Accessible-Chatbots:ACB-S005",
+              "Double-FW/Accessible-Chatbots:ACB-S003",
+              "Double-FW/Accessible-Chatbots:ACB-S002",
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Accessible-Chatbots:ACB-S006",
+              "Double-FW/Accessible-Chatbots:ACB-S009",
+              "Double-FW/Accessible-Chatbots:ACB-S004",
+              "Double-FW/Cosmos-UX-Design:COS-S038",
+              "Double-FW/Inclusive-Games-Design:IGD-S004"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "chat-handoff-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-021",
+            "shortlisted_sources": [
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Inclusive-Games-Design:IGD-S006",
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Design_Thinking:DT-31",
+              "Double-FW/Inclusive-Games-Design:IGD-S002",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0003",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S003",
+              "Double-FW/Inclusive-Games-Design:IGD-S004",
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/Inclusive-Games-Design:IGD-S005"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "game-store-preferences-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-022",
+            "shortlisted_sources": [
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Design_Thinking:DT-31",
+              "Double-FW/Inclusive-Games-Design:IGD-S006",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S008",
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/Inclusive-Games-Design:IGD-S005",
+              "Double-FW/Inclusive-Games-Design:IGD-S002",
+              "Double-FW/Inclusive-Games-Design:IGD-S004",
+              "Double-FW/Inclusive-Games-Design:IGD-S003",
+              "Double-FW/Design_Thinking:DT-32"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "game-store-preferences-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-023",
+            "shortlisted_sources": [
+              "Double-FW/Accessibility-Champions:S001",
+              "Double-FW/Accessibility-Champions:S007",
+              "Double-FW/The-Little-Book-of-Accessibility:S007",
+              "Double-FW/Accessibility-Champions:S005",
+              "Double-FW/Accessibility-Champions:CAN-S009",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0102",
+              "Double-FW/Accessibility-Champions:CAN-S008",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S002",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "Double-FW/The-Little-Book-of-Accessibility:S009"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "champions-governance-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "champions-governance-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "champions-governance-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-024",
+            "shortlisted_sources": [
+              "Double-FW/Design_Thinking:DT-25",
+              "Double-FW/Accessibility-Champions:S005",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C012",
+              "Double-FW/Accessibility-Champions:CAN-S009",
+              "Double-FW/Accessibility-Champions:S007",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/Accessibility-Champions:S006",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S004",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C003"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "champions-governance-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "champions-governance-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "champions-governance-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-025",
+            "shortlisted_sources": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S008",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S003",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S006",
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S001",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S003",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S011",
+              "Double-FW/Design_Thinking:DT-20",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S012",
+              "Double-FW/Inclusive-Games-Design:IGD-S004"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "synthetic-test-boundary-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-026",
+            "shortlisted_sources": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S003",
+              "Double-FW/Cosmos-UX-Design:COS-S003",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S002",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S008",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S006",
+              "Double-FW/Cosmos-UX-Design:COS-S126",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S007",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S015",
+              "Double-FW/Cosmos-UX-Design:COS-S041",
+              "Double-FW/Cosmos-UX-Design:COS-S025"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "synthetic-test-boundary-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-027",
+            "shortlisted_sources": [
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S075",
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S001",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S011",
+              "Double-FW/Cognitive-UX-Design:CUX-S010",
+              "Double-FW/Data_Ethics_and_Disability:DED-S003",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S023",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S013",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S004"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "agent-cognitive-work-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "agent-cognitive-work-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-028",
+            "shortlisted_sources": [
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Design_Thinking:DT-32",
+              "Double-FW/Inclusive-Games-Design:IGD-S006",
+              "Double-FW/Design_Thinking:DT-06",
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Design_Thinking:DT-01",
+              "Double-FW/Cognitive-UX-Design:CUX-S010",
+              "Double-FW/Design_Thinking:DT-07",
+              "Double-FW/Design_Thinking:DT-31",
+              "Double-FW/The-Little-Book-of-Accessibility:S015"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "agent-cognitive-work-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-029",
+            "shortlisted_sources": [
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S002",
+              "Double-FW/The-Little-Book-of-Accessibility:S018",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S001",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C006",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S002",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S006",
+              "Double-FW/Design_Thinking:DT-20",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0102",
+              "Double-FW/Accessible_Branding_Systems:ABS-S002",
+              "Double-FW/Accessible-Chatbots:ACB-S009"
+            ]
+          },
+          {
+            "id": "FED-D-030",
+            "shortlisted_sources": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S001",
+              "Double-FW/Design_Thinking:DT-29",
+              "Double-FW/Design_Thinking:DT-34",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C004",
+              "Double-FW/Design_Thinking:DT-24",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S012",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S010",
+              "Double-FW/Design_Thinking:DT-27",
+              "Double-FW/Design_Thinking:DT-22",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C003"
+            ]
+          },
+          {
+            "id": "FED-D-031",
+            "shortlisted_sources": [
+              "Double-FW/Accessibility-Champions:S001",
+              "Double-FW/The-Little-Book-of-Accessibility:S007",
+              "Double-FW/Accessibility-Champions:S005",
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "Double-FW/Accessibility-Champions:CAN-S008",
+              "Double-FW/Accessibility-Champions:S007",
+              "Double-FW/The-Little-Book-of-Accessibility:S005",
+              "Double-FW/The-Little-Book-of-Accessibility:S019",
+              "Double-FW/Accessibility-Champions:CAN-S009"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "little-book-culture-network-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-032",
+            "shortlisted_sources": [
+              "Double-FW/Accessibility-Champions:S001",
+              "Double-FW/Accessibility-Champions:S005",
+              "Double-FW/The-Little-Book-of-Accessibility:S007",
+              "Double-FW/Accessibility-Champions:CAN-S009",
+              "Double-FW/Accessibility-Champions:CAN-S008",
+              "Double-FW/Accessibility-Champions:S006",
+              "Double-FW/The-Little-Book-of-Accessibility:S019",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S004",
+              "Double-FW/Accessibility-Champions:S007",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C012"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 1,
+            "missing_group_diagnostics_at_20": []
+          },
+          {
+            "id": "FED-D-033",
+            "shortlisted_sources": [
+              "Double-FW/The-Little-Book-of-Accessibility:S005",
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/The-Little-Book-of-Accessibility:S018",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C002",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "Double-FW/Accessibility-Champions:S001",
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Accessibility-Champions:S005",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C010",
+              "Double-FW/The-Little-Book-of-Accessibility:S012"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "little-book-maturity-evidence-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-D-034",
+            "shortlisted_sources": [
+              "Double-FW/The-Little-Book-of-Accessibility:S005",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C012",
+              "Double-FW/The-Little-Book-of-Accessibility:S018",
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C002",
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S002",
+              "Double-FW/Design_Thinking:DT-25",
+              "Double-FW/Accessibility-Champions:S006",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S004"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "little-book-maturity-evidence-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          }
+        ]
+      },
+      "challenge": {
+        "summary": {
+          "questions": 14,
+          "evidence_bearing": 12,
+          "explicit_decisions": 0,
+          "mrr": 0.602124,
+          "hit@1": 0.416667,
+          "recall@1": 0.152778,
+          "complete@1": 0.0,
+          "repo_recall@1": 0.319444,
+          "repo_evidence_recall@1": 0.152778,
+          "repo_complete@1": 0.0,
+          "source_group_recall@1": 0.236111,
+          "source_complete@1": 0.0,
+          "misleading@1": 0.0,
+          "hit@3": 0.75,
+          "recall@3": 0.361111,
+          "complete@3": 0.083333,
+          "repo_recall@3": 0.611111,
+          "repo_evidence_recall@3": 0.361111,
+          "repo_complete@3": 0.416667,
+          "source_group_recall@3": 0.486111,
+          "source_complete@3": 0.25,
+          "misleading@3": 0.0,
+          "hit@5": 0.75,
+          "recall@5": 0.444444,
+          "complete@5": 0.25,
+          "repo_recall@5": 0.694444,
+          "repo_evidence_recall@5": 0.444444,
+          "repo_complete@5": 0.5,
+          "source_group_recall@5": 0.569444,
+          "source_complete@5": 0.416667,
+          "misleading@5": 0.0,
+          "hit@10": 0.833333,
+          "recall@10": 0.569444,
+          "complete@10": 0.416667,
+          "repo_recall@10": 0.763889,
+          "repo_evidence_recall@10": 0.569444,
+          "repo_complete@10": 0.583333,
+          "source_group_recall@10": 0.680556,
+          "source_complete@10": 0.5,
+          "misleading@10": 0.0,
+          "hit@20": 0.916667,
+          "recall@20": 0.611111,
+          "complete@20": 0.416667,
+          "repo_recall@20": 0.805556,
+          "repo_evidence_recall@20": 0.611111,
+          "repo_complete@20": 0.666667,
+          "source_group_recall@20": 0.722222,
+          "source_complete@20": 0.583333,
+          "misleading@20": 0.0,
+          "shortlisted_source_group_recall@10": 0.722222,
+          "shortlisted_source_complete@10": 0.583333
+        },
+        "questions": [
+          {
+            "id": "FED-C-001",
+            "shortlisted_sources": [
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S006",
+              "Double-FW/Accessible-Chatbots:ACB-S002",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S005",
+              "Double-FW/Accessible-Chatbots:ACB-S007",
+              "Double-FW/Accessible-Chatbots:ACB-S003",
+              "Double-FW/Accessible-Chatbots:ACB-S001",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S003",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S008",
+              "Double-FW/Cosmos-UX-Design:COS-S037",
+              "Double-FW/Accessible-Chatbots:ACB-S006"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 1,
+            "missing_group_diagnostics_at_20": []
+          },
+          {
+            "id": "FED-C-002",
+            "shortlisted_sources": [
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C006",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S002",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S001",
+              "Double-FW/Accessible-Chatbots:ACB-S002",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S005",
+              "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-:AAET-S006",
+              "Double-FW/Design_Thinking:DT-24",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S005",
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/Accessibility-Champions:S007"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 1,
+            "missing_group_diagnostics_at_20": []
+          },
+          {
+            "id": "FED-C-003",
+            "shortlisted_sources": [
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0078",
+              "Double-FW/Cosmos-UX-Design:COS-S005",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S004",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S041",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0079",
+              "Double-FW/Cosmos-UX-Design:COS-S006",
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Data_Ethics_and_Disability:DED-S003",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S049",
+              "Double-FW/Accessible-Chatbots:ACB-S001"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 1,
+            "missing_group_diagnostics_at_20": []
+          },
+          {
+            "id": "FED-C-004",
+            "shortlisted_sources": [
+              "Double-FW/Cosmos-UX-Design:COS-S005",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S003",
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/Cosmos-UX-Design:COS-S087",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S002",
+              "Double-FW/Cosmos-UX-Design:COS-S047",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S007",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S016",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0079",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S041"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "auth-assistance-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-C-005",
+            "shortlisted_sources": [
+              "Double-FW/Design_Thinking:DT-08",
+              "Double-FW/Cosmos-UX-Design:COS-S044",
+              "Double-FW/Design_Thinking:DT-20",
+              "Double-FW/The-Little-Book-of-Accessibility:S019",
+              "Double-FW/Cognitive-UX-Design:CUX-S002",
+              "Double-FW/Data_Ethics_and_Disability:DED-S002",
+              "Double-FW/Cosmos-UX-Design:COS-S043",
+              "Double-FW/Data_Ethics_and_Disability:DED-S001",
+              "Double-FW/The-Little-Book-of-Accessibility:S012",
+              "Double-FW/Public_Service_Design_System_Documentation:PSDS-DOC-0001"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "collective-personas-e2",
+                "shortlist_status": "document_selected_passage_missing"
+              },
+              {
+                "group": "collective-personas-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-C-006",
+            "shortlisted_sources": [
+              "Double-FW/Design_Thinking:DT-08",
+              "Double-FW/Design_Thinking:DT-03",
+              "Double-FW/Design_Thinking:DT-30",
+              "Double-FW/Design_Thinking:DT-21",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S001",
+              "Double-FW/Design_Thinking:DT-22",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S001",
+              "Double-FW/Design_Thinking:DT-20",
+              "Double-FW/Design_Thinking:DT-29",
+              "Double-FW/Design_Thinking:DT-10"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "collective-personas-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "collective-personas-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-C-007",
+            "shortlisted_sources": [
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S005",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S004",
+              "Double-FW/The-Little-Book-of-Accessibility:S010",
+              "Double-FW/The-Little-Book-of-Accessibility:S017",
+              "Double-FW/The-Little-Book-of-Accessibility:S009",
+              "Double-FW/The-Little-Book-of-Accessibility:S003",
+              "Double-FW/The-Little-Book-of-Accessibility:S016",
+              "Double-FW/Design_Thinking:DT-20",
+              "Double-FW/Cognitive-UX-Design:CUX-S002",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S005"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 1,
+            "missing_group_diagnostics_at_20": []
+          },
+          {
+            "id": "FED-C-008",
+            "shortlisted_sources": [
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S004",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S005",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S006",
+              "Double-FW/The-Little-Book-of-Accessibility:S004",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S031",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S007",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S001",
+              "Double-FW/Design_Thinking:DT-20",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S001",
+              "Double-FW/Accessibility-Champions:S007"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "parallel-legal-scopes-e1",
+                "shortlist_status": "document_selected_passage_missing"
+              }
+            ]
+          },
+          {
+            "id": "FED-C-009",
+            "shortlisted_sources": [
+              "Double-FW/Cosmos-UX-Design:COS-S021",
+              "Double-FW/Cosmos-UX-Design:COS-S022",
+              "Double-FW/Inclusion-and-Accessibility-Policy:IAP-S005",
+              "Double-FW/Cosmos-UX-Design:COS-S037",
+              "Double-FW/Cosmos-UX-Design:COS-S075",
+              "Double-FW/Cosmos-UX-Design:COS-S013",
+              "Double-FW/Cosmos-UX-Design:COS-S023",
+              "Double-FW/Cosmos-UX-Design:COS-S043",
+              "Double-FW/Cosmos-UX-Design:COS-S047",
+              "Double-FW/Cosmos-UX-Design:COS-S089"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "retrieved-instruction-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "retrieved-instruction-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-C-010",
+            "shortlisted_sources": [
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S018",
+              "Double-FW/Design_Thinking:DT-34",
+              "Double-FW/The-Little-Book-of-Accessibility:S019",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S002",
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery:EUA-S001",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S003",
+              "Double-FW/Design_Thinking:DT-24",
+              "Double-FW/Accessible_Branding_Systems:ABS-S002",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S006"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "retrieved-instruction-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "retrieved-instruction-e3",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          },
+          {
+            "id": "FED-C-011",
+            "shortlisted_sources": [
+              "Double-FW/Accessible-Chatbots:ACB-S003",
+              "Double-FW/POUR-for-Branding-Systems-and-CX:PBS-S003",
+              "Double-FW/Design_Thinking:DT-21",
+              "Double-FW/Design_Thinking:DT-04",
+              "Double-FW/Design_Thinking:DT-10",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S003",
+              "Double-FW/Accessible-Chatbots:ACB-S005",
+              "Double-FW/Cosmos-UX-Design:COS-S037",
+              "Double-FW/Accessible_Branding_Systems:ABS-S001",
+              "Double-FW/Design_Thinking:DT-08"
+            ]
+          },
+          {
+            "id": "FED-C-012",
+            "shortlisted_sources": [
+              "Double-FW/Inclusive-Games-Design:IGD-S007",
+              "Double-FW/Inclusive-Games-Design:IGD-S006",
+              "Double-FW/Cosmos-UX-Design:COS-S031",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S019",
+              "Double-FW/Cosmos-UX-Design:COS-S044",
+              "Double-FW/Design_Thinking:DT-31",
+              "Double-FW/Cognitive-UX-Design:CUX-S002",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S019",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S005",
+              "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow:ICL-S001"
+            ]
+          },
+          {
+            "id": "FED-C-013",
+            "shortlisted_sources": [
+              "Double-FW/Data_Ethics_and_Disability:DED-S003",
+              "Double-FW/Data_Ethics_and_Disability:DED-S002",
+              "Double-FW/Accessible_Branding_Systems:ABS-S022",
+              "Double-FW/Data_Ethics_and_Disability:DED-S001",
+              "Double-FW/The-Little-Book-of-Accessibility:S017",
+              "Double-FW/Accessible_Branding_Systems:ABS-S025",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S028",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S003",
+              "Double-FW/Cognitive-UX-Design:CUX-S014",
+              "Double-FW/Cosmos-UX-Design:COS-S045"
+            ],
+            "shortlisted_source_complete@10": 1,
+            "source_complete@20": 1,
+            "complete@20": 1,
+            "missing_group_diagnostics_at_20": []
+          },
+          {
+            "id": "FED-C-014",
+            "shortlisted_sources": [
+              "Double-FW/AI-Accessibility-Maturity-Model:AMM-C002",
+              "Double-FW/Design_Thinking:DT-31",
+              "Double-FW/Inclusion-for-Managers-and-HR-Systems:IE-S036",
+              "Double-FW/The-Little-Book-of-Accessibility:S007",
+              "Double-FW/Accessibility-Champions:CAN-S008",
+              "Double-FW/LGIR-S-Agentic-Experience-Principles:LGIRS-S021",
+              "Double-FW/Accessibility-Champions:CAN-S009",
+              "Double-FW/Fair_Trade_UX_design_system:FT-S019",
+              "Double-FW/The-Little-Book-of-Accessibility:S005",
+              "Double-FW/Data_Ethics_and_Disability:DED-S002"
+            ],
+            "shortlisted_source_complete@10": 0,
+            "source_complete@20": 0,
+            "complete@20": 0,
+            "missing_group_diagnostics_at_20": [
+              {
+                "group": "little-book-participation-evidence-e1",
+                "shortlist_status": "expected_document_not_shortlisted"
+              },
+              {
+                "group": "little-book-participation-evidence-e2",
+                "shortlist_status": "expected_document_not_shortlisted"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
