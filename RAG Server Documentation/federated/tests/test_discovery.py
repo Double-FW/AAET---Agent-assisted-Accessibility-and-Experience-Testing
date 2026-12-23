@@ -11,6 +11,7 @@ from jsonschema import Draft202012Validator
 P = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(P))
 import discovery as d
+from aaet_repository import CURRENT, HISTORICAL
 import complementary as c
 from test_federated import record
 
@@ -62,6 +63,26 @@ class Discovery(unittest.TestCase):
         self.assertEqual(len(routes["routes"]), 13)
         with self.assertRaises(ValueError):
             d.route_plan("unrecognised_action", lock, sha, routes)
+
+    def test_renamed_domain_preserves_locked_identity(self):
+        row = record(HISTORICAL, "S1", "one", "accessibility test evidence")
+        row.update(original_source_id="S1", source_id=HISTORICAL + ":S1",
+                   canonical_record_id="M01", source_map=None)
+        lock = {"repositories": [{"repository": HISTORICAL, "source_revision": "a"*40,
+                                  "export_revision": "c"*40}]}
+        index = d.Discovery([row], lock, "d"*64, {HISTORICAL: "accessibility test"})
+        old = self.check(index.lookup("record_id", "M01", HISTORICAL))
+        new = self.check(index.lookup("record_id", "M01", CURRENT))
+        self.assertEqual(old, new)
+        self.assertEqual(new["hits"][0]["repository"], HISTORICAL)
+        self.assertEqual(new["hits"][0]["chunk_id"], row["chunk_id"])
+        self.assertTrue(new["hits"][0]["permalink"].startswith("https://github.com/" + CURRENT + "/blob/"))
+        self.assertEqual(index.search("accessibility test", repositories=[CURRENT]),
+                         index.search("accessibility test", repositories=[HISTORICAL]))
+        with self.assertRaises(ValueError):
+            index.search("accessibility test", repositories=[CURRENT, HISTORICAL])
+        with self.assertRaises(ValueError):
+            self.discovery.lookup("record_id", "M01", CURRENT)
 
     def test_invalid_route_changes(self):
         lock, sha, routes = d.load_metadata()

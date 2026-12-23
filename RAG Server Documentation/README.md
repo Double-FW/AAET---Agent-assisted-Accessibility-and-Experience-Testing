@@ -8,6 +8,8 @@ Use the [current guidance-only source manifest](../release/rag-review.json) and 
 
 ## Frozen historical benchmarks — evaluator review only
 
+The 23 December 2026 repository rename does not change these source bytes or pinned identifiers. Use the new repository URL without the trailing hyphen for current navigation; keep the historical source identity for verification.
+
 The earlier eight-source [selection](source_selection.json), [inventory](Source_Inventory.json), [chunks](chunks.jsonl), [chunk manifest](chunk_manifest.json) and historical routes are retained byte-for-byte for reproducing the existing evaluations. They contain synthetic test definitions and historical status, and are not a current distribution or ingestion allowlist. Do not give them to an agent under assessment. The source labelled AAET-S008 is the earlier README at the pinned Git revision, not the current root README. Existing historical source paths, case IDs, chunks, benchmark queries and floors remain unchanged. Do not silently regenerate the historical corpus to match the current root.
 
 Read the [ingestion contract](RAG_Ingestion_Specification.md), [metadata](Source_Metadata_Specification.md), [answer governance](RAG_Answer_Governance.md), [deployment](RAG_Deployment_Guide.md), [evaluation](RAG_Evaluation_Framework.md) and [task prompts](Task_Prompts.md) as historical review guidance; the current release handoff takes precedence for source selection and asset boundaries. Prompts are examples, not permission.

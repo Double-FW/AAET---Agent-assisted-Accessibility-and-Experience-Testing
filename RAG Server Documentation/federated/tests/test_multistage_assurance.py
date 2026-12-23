@@ -5,6 +5,7 @@ import unittest
 
 from evidence_assurance import CandidatePlanner, ExtractiveReview, locator
 from multistage import MultiStage, METHODS, parts
+from aaet_repository import CURRENT, HISTORICAL
 
 A, B, C = "Double-FW/Synthetic-A", "Double-FW/Synthetic-B", "Double-FW/Synthetic-C"
 
@@ -32,6 +33,21 @@ def claim(group, row):
 
 
 class RetrievalControls(unittest.TestCase):
+    def test_renamed_domain_grants_keep_exact_passage_identity(self):
+        row = chunk(HISTORICAL, "s", 1, "The test requires an observation.", "Evidence")
+        profiles = {HISTORICAL: "test evidence"}
+        old = CandidatePlanner([row], profiles, [HISTORICAL], "conservative_clause")
+        new = CandidatePlanner([row], profiles, [CURRENT], "conservative_clause")
+        self.assertEqual(old.plan({"R1": "test observation"}), new.plan({"R1": "test observation"}))
+        with self.assertRaises(ValueError):
+            CandidatePlanner([row], profiles, [CURRENT, HISTORICAL], "conservative_clause")
+        control = ExtractiveReview([row], [CURRENT], {"R1": [row["chunk_id"]]})
+        good = claim("R1", row)
+        self.assertTrue(control.check({"decision": "complete", "claims": [good]})["decision_consistent"])
+        wrong = copy.deepcopy(good)
+        wrong["citation"]["repository"] = CURRENT
+        self.assertFalse(control.check({"decision": "complete", "claims": [wrong]})["decision_consistent"])
+
     def test_parts_keep_full_question_separate_and_bound_fragments(self):
         q = "Compare indirect sunlight and sample herb water, while measuring rainfall"
         self.assertEqual(parts(q), ["Compare indirect sunlight", "sample herb water", "measuring rainfall"])

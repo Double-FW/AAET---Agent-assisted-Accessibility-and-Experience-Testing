@@ -24,12 +24,12 @@
     {
       "asset_class": "review_metadata",
       "path": "catalogue/test_definition_manifest.json",
-      "sha256": "b1c79811b1f0998f8ba2589fbf23577b94bcbfc7d49f64faeb62693a2a0cf56c"
+      "sha256": "4c6d36042f16c2a04dadbb77ae13eb518ac5a576f955e31030fd0b4b156d7435"
     },
     {
       "asset_class": "review_metadata",
       "path": "catalogue/test_registry.json",
-      "sha256": "4ab6f41d21e21d5f508229d91a92bf148d008148bedae1a0cdfdfb63ff99346e"
+      "sha256": "384e30ef41bc5ccc5b75772031f9579750b7831b214fa891f0b7aac6a351044e"
     },
     {
       "asset_class": "operational_guidance",
@@ -39,7 +39,7 @@
     {
       "asset_class": "operational_guidance",
       "path": "integration/CROSS_REPOSITORY_RETRIEVAL.md",
-      "sha256": "0123b163d3f9c005260178ab832cbb69dd1157db4635ccb97e64535d4e7e9422"
+      "sha256": "60e481bc61ad8113bcab314b41a62bea6214922fd73b976bcac8189b96a7af32"
     },
     {
       "asset_class": "operational_guidance",
@@ -190,7 +190,7 @@
   "audience": "authorised_test_manager",
   "default_retrieval": false,
   "ingestion_candidates": false,
-  "package_version": "1.0.0-review.3",
+  "package_version": "1.0.0-review.4",
   "production_approved": false,
   "profile": "test-manager",
   "purpose": "routing_and_read_only_review",

@@ -6,6 +6,7 @@ import unittest
 from unittest.mock import patch
 
 import aaet
+from aaet_repository import CURRENT, HISTORICAL
 import aaet_integration as api
 import aaet_readiness as readiness
 
@@ -140,6 +141,21 @@ class IntegrationReadiness(unittest.TestCase):
         self.refusal(s,"lookup_record",{"kind":"record_id","identifier":"M01","repository":"Double-FW/Accessible-Chatbots"},"not_authorised")
         self.refusal(s,"search_guidance",{"query":"x"},"scope_unavailable")
         self.assertIsNone(s.index)
+
+    def test_renamed_repository_scope(self):
+        self.assertEqual(aaet.checked_registry()["repository"], CURRENT)
+        s = reviewer("federated_review", allowed_repositories=[CURRENT])
+        result = self.success(s, "route_task", {"task": "test_management"})
+        self.assertEqual([r["repository"] for r in result["primary"]], [HISTORICAL])
+        self.refusal(s, "search_guidance", {"query": "test", "repositories": [CURRENT, HISTORICAL]},
+                     "invalid_request")
+        self.refusal(s, "search_guidance", {"query": "test", "repositories": [CURRENT]}, "scope_unavailable")
+        denied = reviewer("federated_review", allowed_repositories=["Double-FW/Accessible-Chatbots"])
+        for repo in (CURRENT, HISTORICAL):
+            self.refusal(denied, "lookup_record",
+                         {"kind": "record_id", "identifier": "M01", "repository": repo}, "not_authorised")
+        with self.assertRaises(ValueError):
+            reviewer("federated_review", allowed_repositories=[CURRENT, HISTORICAL])
 
     def test_existing_report_review_no_native_payloads(self):
         clean = copy.deepcopy(self.clean)

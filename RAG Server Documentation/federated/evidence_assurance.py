@@ -9,6 +9,7 @@ from collections.abc import Mapping
 import re
 
 from multistage import MultiStage, METHODS
+from aaet_repository import locked_scope
 
 MAX_REQUIREMENTS = 16
 MAX_CLAIMS = 32
@@ -29,7 +30,7 @@ def scoped_rows(chunks, permitted_repositories):
             and bool(permitted_repositories)
             and all(isinstance(r, str) for r in permitted_repositories),
             "Invalid operator grant")
-    require(len(set(permitted_repositories)) == len(permitted_repositories), "Duplicate grant")
+    permitted_repositories = locked_scope(permitted_repositories)
     domains = {c["source_repository"] for c in chunks}
     require(set(permitted_repositories) <= domains, "Unknown granted domain")
     rows = [c for c in chunks if c["source_repository"] in permitted_repositories]
@@ -61,7 +62,7 @@ class CandidatePlanner:
     def __init__(self, chunks, profiles, permitted_repositories, method):
         require(method in METHODS, "Unknown experimental method")
         rows = scoped_rows(chunks, permitted_repositories)
-        self.engine = MultiStage(rows, {r: profiles[r] for r in permitted_repositories})
+        self.engine = MultiStage(rows, {r: profiles[r] for r in sorted({c["source_repository"] for c in rows})})
         self.method = method
 
     def plan(self, requirements, limit=5):

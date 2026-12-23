@@ -131,7 +131,7 @@ class ReleaseHandoff(unittest.TestCase):
 
     def test_upstream_read_only_monitor_distinguishes_changed_and_unavailable(self):
         lock = release.read(release.RAG / "federated/corpus_lock.json")
-        pins = {r["repository"]: r["export_revision"] for r in lock["repositories"]}
+        pins = {release.current_repository(r["repository"]): r["export_revision"] for r in lock["repositories"]}
         names = list(pins)
         def run(cmd, **kwargs):
             self.assertEqual(cmd[:3], ["git", "ls-remote", "--exit-code"])
@@ -172,7 +172,7 @@ class ReleaseHandoff(unittest.TestCase):
                     self.assertTrue(target.exists())
 
     def test_archived_outputs_are_not_current_package_assets(self):
-        base = ("https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-"
+        base = ("https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing"
                 "/blob/24e789da453f989afc69708eca96621b0942b930/")
         changelog = (release.RELEASE / "CHANGELOG.md").read_text(encoding="utf-8")
         profile_paths = {asset["path"] for profile in self.profiles.values()

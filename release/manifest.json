@@ -11,7 +11,7 @@
     "executable": 43,
     "operations": 11,
     "proposal_only": 44,
-    "readiness_assets": 117
+    "readiness_assets": 119
   },
   "historical_benchmarks": {
     "expected_current_drift": [
@@ -30,34 +30,34 @@
     "source_count": 8,
     "source_revision": "5ed78f6487f92261fa6df5c0681893301f794e2e"
   },
-  "package_version": "1.0.0-review.3",
+  "package_version": "1.0.0-review.4",
   "production_approved": false,
   "profiles": {
     "agent-assistance": {
       "asset_count": 3,
       "path": "release/agent-assistance.json",
-      "sha256": "49b1a48d8e6d691ba88012b5ceb84bd779ca192b421e2a78f5307495f2adb413"
+      "sha256": "71187b765a6fd45383311c6b37fab52baf20130f3b7bf8f032c6c8fe7db529e4"
     },
     "evaluator": {
-      "asset_count": 72,
+      "asset_count": 73,
       "path": "release/evaluator.json",
-      "sha256": "75f94d0afcdb20535eb279ca5adeaa31d25d4e91a6d4b07462d6b77c9b2b562c"
+      "sha256": "2431d08f5e0b171cf5265cd4590a3421b0c97dd48be80338a08274dc5c4628ea"
     },
     "rag-review": {
       "asset_count": 2,
       "path": "release/rag-review.json",
-      "sha256": "720882d2f02de7d9c402fae1e5144b81c822b558f6f24d097aeb92ecf1334d81"
+      "sha256": "a081ecc1b85d1934572a290ef292fcdae419e4cbc9d490f3e10f88ddb4ff1789"
     },
     "test-manager": {
       "asset_count": 37,
       "path": "release/test-manager.json",
-      "sha256": "187d6b7c16e770382465ae006ee5fec2bdb5d04557e1720400ce92b4b7aac831"
+      "sha256": "63cdb707bf30278139ba4c8f92fe287d1dab4162a125ede09c5cd9abdce608ad"
     }
   },
-  "readiness_sha256": "70ec0e4e9a09a86b29d811ccfc6867d14a0e21ffff0caab0bde362fb31f27a7d",
+  "readiness_sha256": "8607db54a2339f0d71b829acbbdf6e7237a464ac8159fb3010f47bb998f3f5d6",
   "revision_binding": "consumer_must_pin_trusted_git_revision",
   "schema_version": "1.0.0",
   "server_implemented": false,
   "status": "review_candidate",
-  "version_config_sha256": "d58c5bea5b4f446f3c7df430c9efbc57265c5ac52254b8a0e252ca063806caf3"
+  "version_config_sha256": "b06d3c2b57671cd2493067ac4b03f153145157ba5ae8734eb42a8010388ce8bf"
 }

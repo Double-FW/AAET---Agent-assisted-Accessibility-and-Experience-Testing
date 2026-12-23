@@ -12,6 +12,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
+sys.path.insert(0, str(HERE.parents[1]))
+from aaet_repository import CURRENT, HISTORICAL, current_repository
 import eval_v2 as v2
 from eval_retrieval import BM25, norm
 
@@ -135,12 +137,23 @@ def validate_records(entry, inv, manifest, chunks, source_lines):
     return out
 
 
+def clone_path(root, repository):
+    """Accept the renamed checkout or the old directory, but never both."""
+    legacy = root / repository.split("/")[1]
+    if repository != HISTORICAL:
+        return legacy
+    canonical = root / CURRENT.split("/")[1]
+    if legacy.exists() and canonical.exists():
+        raise ValueError("Ambiguous AAET clone: supply one verified checkout")
+    return legacy if legacy.exists() else canonical
+
+
 def load_corpus(lock, root):
     validate_lock(lock)
     result = []
     for entry in lock["repositories"]:
         name = entry["repository"].split("/")[1]
-        repo = root / name
+        repo = clone_path(root, entry["repository"])
         if not repo.is_dir():
             raise ValueError("Required repository clone missing: " + name)
         inv, manifest, chunks, files, corpus_hash = snapshot_files(repo, entry)
@@ -178,9 +191,9 @@ def local_clones(lock, root):
     validate_lock(lock)
     root.mkdir(parents=True, exist_ok=True)
     for x in lock["repositories"]:
-        repo = root / x["repository"].split("/")[1]
+        repo = clone_path(root, x["repository"])
         if not repo.exists():
-            subprocess.run(["git","clone","--no-checkout","https://github.com/"+x["repository"]+".git",str(repo)],check=True)
+            subprocess.run(["git","clone","--no-checkout","https://github.com/"+current_repository(x["repository"])+".git",str(repo)],check=True)
         # An existing clone is never updated silently; fetch manually if necessary.
         git(repo, "cat-file", "-e", x["export_revision"] + "^{commit}")
 

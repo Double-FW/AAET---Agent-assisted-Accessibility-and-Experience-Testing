@@ -13,6 +13,7 @@ import re
 from jsonschema import Draft202012Validator
 
 import aaet
+from aaet_repository import locked_repository, locked_scope
 from aaet_definition_manifest import checked_definitions
 from aaet_selection import discover, plan
 import aaet_review as review
@@ -78,7 +79,7 @@ class ReviewSession:
                for k, v in self.records.items()):
             raise ValueError("Invalid operator-supplied record grants")
         self.root = Path(federated_root) if federated_root is not None else None
-        self.allowed = frozenset(allowed_repositories)
+        self.allowed = frozenset(locked_scope(allowed_repositories))
         self.package = None
         self.index = None
         self.registry = None
@@ -223,10 +224,16 @@ class ReviewSession:
         if operation in ("search_guidance", "lookup_record", "check_citations"):
             # Validate explicit scope before loading anything or looking up records.
             requested = args.get("repositories")
-            require(requested is None or set(requested) <= self.allowed, "not_authorised")
-            require("repository" not in args or args["repository"] in self.allowed, "not_authorised")
+            try:
+                scoped = None if requested is None else locked_scope(requested)
+            except ValueError:
+                raise Refusal("invalid_request") from None
+            require(scoped is None or set(scoped) <= self.allowed, "not_authorised")
+            require("repository" not in args or locked_repository(args["repository"]) in self.allowed,
+                    "not_authorised")
             if operation == "check_citations":
-                require(all(c["repository"] in self.allowed for c in args["citations"]), "not_authorised")
+                require(all(locked_repository(c["repository"]) in self.allowed
+                            for c in args["citations"]), "not_authorised")
             _, _, lock_sha, _ = self.federated(need_index=True)
             try:
                 if operation == "search_guidance":

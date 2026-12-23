@@ -1,8 +1,8 @@
 {
   "scope": "editorial_navigation_not_rag_source_or_assessment_evidence",
   "reviewed_source_sha256": {
-    "catalogue/test_registry.json": "4ab6f41d21e21d5f508229d91a92bf148d008148bedae1a0cdfdfb63ff99346e",
-    "catalogue/test_definition_manifest.json": "b1c79811b1f0998f8ba2589fbf23577b94bcbfc7d49f64faeb62693a2a0cf56c",
+    "catalogue/test_registry.json": "384e30ef41bc5ccc5b75772031f9579750b7831b214fa891f0b7aac6a351044e",
+    "catalogue/test_definition_manifest.json": "4c6d36042f16c2a04dadbb77ae13eb518ac5a576f955e31030fd0b4b156d7435",
     "catalogue/requirements_mapping.json": "07aca3f6d9fb7e3a8651aba613981a65953e6765250db45b929d0c84a5bcae70",
     "integration/operation_manifest.json": "e7dd8ad58f5dcc74e348d2913888c1498f8a80f57eada02a67660791d6241b98"
   },

@@ -12,6 +12,7 @@ import sys
 from urllib.parse import quote
 
 import federated as f
+from aaet_repository import current_repository, locked_repository, locked_scope
 from complementary import ComplementaryLexical
 from multistage import MultiStage
 from eval_retrieval import tokens
@@ -134,7 +135,7 @@ class Discovery:
             "structured_pointer": c["structured_pointer"], "source_map": c.get("source_map"),
             "authority": c["authority"], "status": c["status"], "approval_status": c["approval_status"],
             "licence": c["licence"], "selection_role": c["selection_role"],
-            "permalink": f"https://github.com/{repo}/blob/{rev}/{quote(path, safe='/')}#L{a}-L{b}",
+            "permalink": f"https://github.com/{current_repository(repo)}/blob/{rev}/{quote(path, safe='/')}#L{a}-L{b}",
         }
 
     def search(self, query, k=10, repositories=None, method="fielded_lexical"):
@@ -143,9 +144,10 @@ class Discovery:
         require(type(k) is int and 1 <= k <= 20, "Search limit must be 1 to 20")
         require(method in ("fielded_lexical", "complementary_lexical", "conservative_clause"), "Unsupported search method")
         repos = sorted(self.entries) if repositories is None else repositories
-        require(isinstance(repos, list) and bool(repos) and all(isinstance(r, str) for r in repos)
-                and len(set(repos)) == len(repos) and set(repos) <= self.entries.keys(),
+        require(isinstance(repos, list) and bool(repos),
                 "Only unique approved repositories may be selected")
+        repos = list(locked_scope(repos))
+        require(set(repos) <= self.entries.keys(), "Only unique approved repositories may be selected")
         rows = [c for c in self.chunks if c["source_repository"] in repos]
         profiles = {r: self.profiles[r] for r in repos}
         # No task profile silently filters the corpus. Narrowing is explicit.
@@ -171,6 +173,7 @@ class Discovery:
         require(kind in ("source_id", "record_id"), "Use an exact source or canonical record ID")
         require(isinstance(identifier, str) and 0 < len(identifier) <= 200
                 and identifier.strip() == identifier, "Invalid identifier")
+        repository = locked_repository(repository)
         require(repository is None or isinstance(repository, str) and repository in self.entries,
                 "Unknown repository")
         require(source_id is None or (kind == "record_id" and repository is not None

@@ -5,13 +5,13 @@ import json
 import re
 from pathlib import Path
 
+from aaet_repository import CURRENT as REPOSITORY
 from pilot02_cases import CASES
 from pilot03_cases import CASES as CASES03
 
 ROOT = Path(__file__).resolve().parent
 REGISTRY = ROOT / "catalogue/test_registry.json"
 PROFILES = ROOT / "catalogue/selection_profiles.json"
-REPOSITORY = "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-"
 
 def source(path, source_id, ident, *, line=None):
     content = (ROOT / path).read_bytes()

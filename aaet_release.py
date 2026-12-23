@@ -12,6 +12,7 @@ import subprocess
 from pathlib import Path
 
 from jsonschema import Draft202012Validator
+from aaet_repository import current_repository
 
 ROOT = Path(__file__).resolve().parent
 RELEASE = ROOT / "release"
@@ -53,7 +54,7 @@ MANAGER_GUIDANCE = (
 EVALUATOR_ONLY = (
     "contract.json", "pilot02_cases.py", "pilot03_cases.py", "pilot03_service.py",
     "assess.py", "drivers.py", "quay.py", "pilot02.py", "pilot03.py",
-    "aaet.py", "aaet_selection.py", "aaet_registry.py", "aaet_definition_manifest.py",
+    "aaet.py", "aaet_selection.py", "aaet_registry.py", "aaet_definition_manifest.py", "aaet_repository.py",
     "aaet_requirements.py", "aaet_review.py", "aaet_integration.py", "site_driver.py",
     "model_bridge.py", "MODEL_PROMPT.txt", "verify.py", "verify_pilot02.py",
     "verify_pilot03.py", "bridges_check.py", "browser_assurance.py",
@@ -350,7 +351,7 @@ def upstream_rows(lock, run=subprocess.run):
                 and SHA_RE.fullmatch(pin), "Invalid public lock entry")
         state = "unavailable"
         try:
-            response = run(["git", "ls-remote", "--exit-code", "https://github.com/" + name + ".git", "HEAD"],
+            response = run(["git", "ls-remote", "--exit-code", "https://github.com/" + current_repository(name) + ".git", "HEAD"],
                            timeout=15, check=True, capture_output=True, text=True,
                            env=dict(os.environ, GIT_TERMINAL_PROMPT="0"))
             fields = response.stdout.strip().split()
