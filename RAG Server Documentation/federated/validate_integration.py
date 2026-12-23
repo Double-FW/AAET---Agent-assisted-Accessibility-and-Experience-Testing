@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from aaet_integration import ReviewSession, error
 from aaet_readiness import validate
+from aaet_repository import CURRENT, HISTORICAL
 
 
 def call(session, name, args):
@@ -25,16 +26,21 @@ def result(session, name, args):
 
 
 def check(root):
-    aaet = "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-"
+    aaet = HISTORICAL
     chatbots = "Double-FW/Accessible-Chatbots"
     session = ReviewSession(audience="authorised_reviewer",capabilities=["federated_review"],
-                            allowed_repositories=[aaet,chatbots],federated_root=root)
+                            allowed_repositories=[CURRENT,chatbots],federated_root=root)
     ambiguous = result(session,"lookup_record",{"kind":"record_id","identifier":"M01"})
     if not (ambiguous["lookup_status"] == "scope_required" and not ambiguous["hits"]):
         raise ValueError("Pinned integration acceptance check failed")
     if not (set(ambiguous["candidate_repositories"]) == {aaet,chatbots}):
         raise ValueError("Pinned integration acceptance check failed")
     hit = result(session,"lookup_record",{"kind":"record_id","identifier":"M01","repository":aaet})["hits"][0]
+    renamed = result(session,"lookup_record",{"kind":"record_id","identifier":"M01","repository":CURRENT})["hits"][0]
+    if renamed != hit or not hit["permalink"].startswith("https://github.com/" + CURRENT + "/blob/"):
+        raise ValueError("Renamed domain must preserve the frozen locator and use the canonical URL")
+    if call(session,"search_guidance",{"query":"test", "repositories":[CURRENT,aaet]}) != error("invalid_request"):
+        raise ValueError("Duplicate rename aliases incorrectly accepted")
     keys = ("chunk_id","repository","source_revision","source_blob","line_start","line_end","source_id")
     locator = {k:hit[k] for k in keys}
     checked = result(session,"check_citations",{"citations":[locator]})
@@ -42,6 +48,8 @@ def check(root):
         raise ValueError("Pinned integration acceptance check failed")
     if not (checked["answer_decision"] is None):
         raise ValueError("Pinned integration acceptance check failed")
+    if call(session,"check_citations",{"citations":[dict(locator,repository=CURRENT)]}) != error("invalid_record"):
+        raise ValueError("Rename must not rewrite frozen citation identity")
     for key, value in (("source_blob","0"*40),("source_revision","0"*40),("line_start",hit["line_start"]+1)):
         if not (call(session,"check_citations",{"citations":[dict(locator,**{key:value})]}) == error("invalid_record")):
             raise ValueError("Pinned integration acceptance check failed")

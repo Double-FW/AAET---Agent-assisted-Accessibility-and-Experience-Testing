@@ -32,7 +32,7 @@
   "audience": "authorised_assisting_agent",
   "default_retrieval": false,
   "ingestion_candidates": false,
-  "package_version": "1.0.0-review.3",
+  "package_version": "1.0.0-review.4",
   "production_approved": false,
   "profile": "agent-assistance",
   "purpose": "planning_guidance_only",

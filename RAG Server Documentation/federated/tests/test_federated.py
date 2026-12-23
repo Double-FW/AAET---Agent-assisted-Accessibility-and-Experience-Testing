@@ -28,6 +28,28 @@ def case():
     return {"id":"D1","family":"f","category":"multi_evidence","perspective":"person","question":"Example text","response":"complete","lenses":["Legible"],"groups":[{"id":"a","alternatives":[anchor("Double-FW/A")]},{"id":"b","alternatives":[anchor("Double-FW/B")]}],"misleading":[],"must":["Preserve scope"]}
 
 class Federated(unittest.TestCase):
+    def test_renamed_clone_directory_and_fetch_destination(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            canonical = root / f.CURRENT.split("/")[1]
+            legacy = root / f.HISTORICAL.split("/")[1]
+            self.assertEqual(f.clone_path(root, f.HISTORICAL), canonical)
+            legacy.mkdir()
+            self.assertEqual(f.clone_path(root, f.HISTORICAL), legacy)
+            canonical.mkdir()
+            with self.assertRaises(ValueError):
+                f.clone_path(root, f.HISTORICAL)
+            legacy.rmdir()
+            self.assertEqual(f.clone_path(root, f.HISTORICAL), canonical)
+            canonical.rmdir()
+            lock = json.loads((P/"corpus_lock.json").read_text())
+            lock["repositories"] = [r for r in lock["repositories"] if r["repository"] == f.HISTORICAL]
+            with patch.object(f.subprocess, "run") as clone, patch.object(f, "git"):
+                f.local_clones(lock, root)
+            clone.assert_called_once_with(["git", "clone", "--no-checkout",
+                                          "https://github.com/" + f.CURRENT + ".git",
+                                          str(canonical)], check=True)
+
     def test_provenance_scope_and_namespacing(self):
         res=f.validate_records(*fixture())
         self.assertEqual(res[0]["source_id"],"Double-FW/A:S1")

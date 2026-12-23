@@ -99,7 +99,7 @@ def federated_modules():
 def asset_paths():
     # Digest metadata only. Original evaluator contents and answer values are not exported.
     paths = [
-        "aaet.py", "aaet_registry.py", "aaet_selection.py", "aaet_requirements.py",
+        "aaet.py", "aaet_registry.py", "aaet_selection.py", "aaet_requirements.py", "aaet_repository.py",
         "pilot03.py", "pilot03_cases.py", "pilot03_service.py", "verify_pilot03.py",
         "browser_assurance.py", "browser_assurance_fixture.py", "requirements-browser.txt",
         "integration/BROWSER_ASSURANCE.md", "tests/test_browser_assurance.py",
@@ -142,6 +142,7 @@ def asset_paths():
         "RAG Server Documentation/federated/requirements-latent.txt",
         "RAG Server Documentation/federated/tests/test_multistage_assurance.py",
         "RAG Server Documentation/federated/tests/test_discovery.py",
+        "RAG Server Documentation/federated/tests/test_federated.py",
         "RAG Server Documentation/federated/README.md", "RAG Server Documentation/federated/validate_integration.py",
         "RAG Server Documentation/federated/document_trial.py", "RAG Server Documentation/federated/document_trial_results.json",
         "RAG Server Documentation/federated/complementary_results.json", "RAG Server Documentation/federated/complementary_floors.json",

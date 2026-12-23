@@ -1,11 +1,11 @@
 {
   "schema_version": "1.1.0",
-  "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-",
+  "repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing",
   "authority": "Generated definition manifest; resolve original native records only in the trusted evaluator.",
   "contains_answer_values": false,
   "review_only": true,
   "default_retrieval": false,
-  "registry_sha256": "4ab6f41d21e21d5f508229d91a92bf148d008148bedae1a0cdfdfb63ff99346e",
+  "registry_sha256": "384e30ef41bc5ccc5b75772031f9579750b7831b214fa891f0b7aac6a351044e",
   "dependencies": {
     "0.1": {
       "assess.py": "db4122c298138e67a7fad37b02c11f6016d4a49746d3c6f679bece6a35831f48",

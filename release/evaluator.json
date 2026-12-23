@@ -34,12 +34,17 @@
     {
       "asset_class": "evaluator_only",
       "path": "aaet_integration.py",
-      "sha256": "af6af91f48295fb13db65ded53fcd2c8729ab8c3eca9b4510705771079b665b3"
+      "sha256": "de6df935bfc29298d2dd878d5f0d7ff44eb16122993132ab6dcc699fbf5b353b"
     },
     {
       "asset_class": "evaluator_only",
       "path": "aaet_registry.py",
-      "sha256": "8658897f7dda7414cab9f56c2daa013a36d673194cc0226c675e72d5033fbf80"
+      "sha256": "1e4a5f60c32f9fc384ad1abd3016aa4b6e47ac354dee001057f8648892109812"
+    },
+    {
+      "asset_class": "evaluator_only",
+      "path": "aaet_repository.py",
+      "sha256": "ef1bd15dfb20df86772df3596fd12019778a1af5dc50b1f8f5725fb8901ac127"
     },
     {
       "asset_class": "evaluator_only",
@@ -104,12 +109,12 @@
     {
       "asset_class": "review_metadata",
       "path": "catalogue/test_definition_manifest.json",
-      "sha256": "b1c79811b1f0998f8ba2589fbf23577b94bcbfc7d49f64faeb62693a2a0cf56c"
+      "sha256": "4c6d36042f16c2a04dadbb77ae13eb518ac5a576f955e31030fd0b4b156d7435"
     },
     {
       "asset_class": "review_metadata",
       "path": "catalogue/test_registry.json",
-      "sha256": "4ab6f41d21e21d5f508229d91a92bf148d008148bedae1a0cdfdfb63ff99346e"
+      "sha256": "384e30ef41bc5ccc5b75772031f9579750b7831b214fa891f0b7aac6a351044e"
     },
     {
       "asset_class": "evaluator_only",
@@ -319,7 +324,7 @@
     {
       "asset_class": "evaluator_only",
       "path": "tests/test_integration_readiness.py",
-      "sha256": "5a43230af1b945a018d440015bf43d66bcaa1e47395a0740fe86391b7217323e"
+      "sha256": "0e66511e56739e8d6d2a7cf7eef61a937143d59ea488cae8b97efc4022be0bb7"
     },
     {
       "asset_class": "evaluator_only",
@@ -329,7 +334,7 @@
     {
       "asset_class": "evaluator_only",
       "path": "tests/test_release_handoff.py",
-      "sha256": "d39b04135d22a955155e05393d51e9b769b48d57a1cf98c925d5076317a0c350"
+      "sha256": "344fdd31aa3cdfb124a67a4d31b8f2e46113083842a35cb2275805b91ad434ca"
     },
     {
       "asset_class": "evaluator_only",
@@ -365,7 +370,7 @@
   "audience": "trusted_isolated_evaluator",
   "default_retrieval": false,
   "ingestion_candidates": false,
-  "package_version": "1.0.0-review.3",
+  "package_version": "1.0.0-review.4",
   "production_approved": false,
   "profile": "evaluator",
   "purpose": "local_controlled_evaluation",

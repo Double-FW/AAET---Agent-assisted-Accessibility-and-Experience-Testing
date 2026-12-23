@@ -28,6 +28,8 @@ Use the route's required context and limitations, not just its repository names.
 
 ## Keep identifiers scoped
 
+On 23 December 2026 AAET was renamed to [Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing). New catalogue metadata uses the canonical name. Frozen federated locks, route/domain records, scoped IDs and evaluation judgements retain the original trailing-hyphen identity. Both exact names select the same locked domain, including in operator grants; providing both in one scope is rejected. No alias grants access to an unapproved repository. Returned historical citation fields retain the locked identity, while permalinks use the current GitHub name at the original revision. Submit citation fields unchanged; a renamed or rewritten evidence ID is not proof of identity.
+
 Use the owning repository + original source ID for a source. Use the owning repository + canonical record ID for a test, criterion or scenario, and original source ID if the same record ID occurs in more than one source. Do not assume all repositories use AAET's ID syntax or semantics. For example, M01 occurs in both AAET and Accessible Chatbots in the pinned exports. They are different records, not interchangeable tests.
 
 The local AAET catalogue is the authority for what the current AAET runner accepts. In particular, 44 of the 51 original 0.3 proposals remain non-executable; seven have bounded synthetic implementations. A foreign scenario ID is never passed automatically into AAET execution. Use the owning repository's definitions and methods. Do not invent cross-repository test equivalences or coverage mappings from similar words.
@@ -59,7 +61,7 @@ python "RAG Server Documentation/federated/discovery.py" lookup \
   --repos /path/to/pinned-public-clones --kind record_id --id M01
 python "RAG Server Documentation/federated/discovery.py" lookup \
   --repos /path/to/pinned-public-clones --kind record_id --id M01 \
-  --repository Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-
+  --repository Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing
 ```
 
 The first request returns `scope_required` and candidate owning repositories, with no hits. The second resolves only within AAET. If the ID is duplicated across sources within a repository, `source_scope_required` lists candidate source IDs without returning hits until one is chosen with `--source-id`. Use `--kind source_id` for exact source lookup. Match identifiers exactly, including case. `not_found` means no exact match in the selected pinned scope, not that a test passed or a requirement is absent. Search is not identity resolution.

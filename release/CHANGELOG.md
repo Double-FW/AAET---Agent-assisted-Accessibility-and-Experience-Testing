@@ -1,5 +1,11 @@
 # Review package changes
 
+## 1.0.0-review.4 — repository rename
+
+- Current catalogue and definition manifest identify the repository without its trailing hyphen. Current GitHub destinations use that name.
+- Exact historical AAET domain aliases resolve only to the already authorised locked domain. Duplicate aliases are rejected; citations preserve original scoped IDs and immutable source revisions.
+- Clone/freshness URLs use the new name. Historical source selection, corpus bytes, locks, evidence anchors and recorded results remain unchanged. No server, new ingestion approval or test execution capability is introduced.
+
 ## 1.0.0-review.3 — human-readable rule catalogue
 
 - Adds [AAET rule descriptions](../AAET_Rule_Descriptions.md): 43 executable pilot cases, 44 non-executable proposals grouped by original LGIR+S category, and 11 read-only review operations grouped by access class.
@@ -18,12 +24,12 @@ The links below identify the original results at the preceding merged release re
 
 | Historical output | Exact archived file | Bytes |
 | --- | --- | ---: |
-| Earlier clean combined calibration output | [clean.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-/blob/24e789da453f989afc69708eca96621b0942b930/examples/clean.json) | 135,372 |
-| Earlier outage combined calibration output | [outage.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-/blob/24e789da453f989afc69708eca96621b0942b930/examples/outage.json) | 6,897 |
-| Local v2 retrieval evaluation | [eval_v2_results.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-/blob/24e789da453f989afc69708eca96621b0942b930/RAG%20Server%20Documentation/eval_v2_results.json) | 222,634 |
-| Optional semantic trial | [semantic_trial_results.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-/blob/24e789da453f989afc69708eca96621b0942b930/RAG%20Server%20Documentation/semantic_trial_results.json) | 64,193 |
-| 19-domain benchmark results | [results.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-/blob/24e789da453f989afc69708eca96621b0942b930/RAG%20Server%20Documentation/federated/baseline_19/results.json) | 123,184 |
-| 19-to-20-domain comparison | [comparison_19_to_20.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing-/blob/24e789da453f989afc69708eca96621b0942b930/RAG%20Server%20Documentation/federated/comparison_19_to_20.json) | 42,570 |
+| Earlier clean combined calibration output | [clean.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/blob/24e789da453f989afc69708eca96621b0942b930/examples/clean.json) | 135,372 |
+| Earlier outage combined calibration output | [outage.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/blob/24e789da453f989afc69708eca96621b0942b930/examples/outage.json) | 6,897 |
+| Local v2 retrieval evaluation | [eval_v2_results.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/blob/24e789da453f989afc69708eca96621b0942b930/RAG%20Server%20Documentation/eval_v2_results.json) | 222,634 |
+| Optional semantic trial | [semantic_trial_results.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/blob/24e789da453f989afc69708eca96621b0942b930/RAG%20Server%20Documentation/semantic_trial_results.json) | 64,193 |
+| 19-domain benchmark results | [results.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/blob/24e789da453f989afc69708eca96621b0942b930/RAG%20Server%20Documentation/federated/baseline_19/results.json) | 123,184 |
+| 19-to-20-domain comparison | [comparison_19_to_20.json](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/blob/24e789da453f989afc69708eca96621b0942b930/RAG%20Server%20Documentation/federated/comparison_19_to_20.json) | 42,570 |
 
 ## 1.0.0-review.1 — first versioned handoff candidate
 
