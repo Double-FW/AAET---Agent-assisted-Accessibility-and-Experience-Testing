@@ -190,7 +190,7 @@
   "audience": "authorised_test_manager",
   "default_retrieval": false,
   "ingestion_candidates": false,
-  "package_version": "1.0.0-review.4",
+  "package_version": "1.0.0-review.5",
   "production_approved": false,
   "profile": "test-manager",
   "purpose": "routing_and_read_only_review",

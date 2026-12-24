@@ -30,34 +30,34 @@
     "source_count": 8,
     "source_revision": "5ed78f6487f92261fa6df5c0681893301f794e2e"
   },
-  "package_version": "1.0.0-review.4",
+  "package_version": "1.0.0-review.5",
   "production_approved": false,
   "profiles": {
     "agent-assistance": {
       "asset_count": 3,
       "path": "release/agent-assistance.json",
-      "sha256": "71187b765a6fd45383311c6b37fab52baf20130f3b7bf8f032c6c8fe7db529e4"
+      "sha256": "f3ac58327149b2f7fe9a11b17dad4dccd8a5b982acf8d6a263b9b66cdd6b6ec4"
     },
     "evaluator": {
       "asset_count": 73,
       "path": "release/evaluator.json",
-      "sha256": "2431d08f5e0b171cf5265cd4590a3421b0c97dd48be80338a08274dc5c4628ea"
+      "sha256": "0fb6e678bac9b3530a99926beb4e274ad6938323059a6c528ac5d2613f7fdbb2"
     },
     "rag-review": {
       "asset_count": 2,
       "path": "release/rag-review.json",
-      "sha256": "a081ecc1b85d1934572a290ef292fcdae419e4cbc9d490f3e10f88ddb4ff1789"
+      "sha256": "9a65f43c64ea70596466517b874a2e1b5457ef73ef8a7a958659a6d0cec82630"
     },
     "test-manager": {
       "asset_count": 37,
       "path": "release/test-manager.json",
-      "sha256": "63cdb707bf30278139ba4c8f92fe287d1dab4162a125ede09c5cd9abdce608ad"
+      "sha256": "16ca8a7a70a745619702e04ddf32482a49c895041072b4d61bfc50d2dcb2cd8a"
     }
   },
-  "readiness_sha256": "8607db54a2339f0d71b829acbbdf6e7237a464ac8159fb3010f47bb998f3f5d6",
+  "readiness_sha256": "c7722a86c0a911b98196d0317fd0fe65afb3505bdf1b8e7fb476f7e02b409bae",
   "revision_binding": "consumer_must_pin_trusted_git_revision",
   "schema_version": "1.0.0",
   "server_implemented": false,
   "status": "review_candidate",
-  "version_config_sha256": "b06d3c2b57671cd2493067ac4b03f153145157ba5ae8734eb42a8010388ce8bf"
+  "version_config_sha256": "3bbbe043b705bd0fff8b9c3650e12289faf0e476a8fe4519e09a11492e546202"
 }

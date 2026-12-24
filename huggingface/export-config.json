@@ -1,0 +1,11 @@
+{
+  "source_repository": "Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing",
+  "destination_dataset": "GarethFW/AAET_Agent_assisted_Accessibility_and_Experience_Testing",
+  "dataset_version": "1.0.0",
+  "mode": "review",
+  "source_profile": "release/rag-review.json",
+  "sources": {
+    "AAET-S001": "AAET_User_Evidence_Guide.md",
+    "AAET-G001": "guidance/Testing_and_Evidence.md"
+  }
+}

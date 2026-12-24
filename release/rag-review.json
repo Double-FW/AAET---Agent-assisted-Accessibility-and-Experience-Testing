@@ -23,7 +23,7 @@
   "audience": "authorised_guidance_reviewer",
   "default_retrieval": false,
   "ingestion_candidates": true,
-  "package_version": "1.0.0-review.4",
+  "package_version": "1.0.0-review.5",
   "production_approved": false,
   "profile": "rag-review",
   "purpose": "current_guidance_source_candidates",
