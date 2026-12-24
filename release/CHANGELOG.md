@@ -1,5 +1,11 @@
 # Review package changes
 
+## 1.0.0-review.5 — guidance-only Hugging Face sync
+
+- Adds owner-requested weekly/manual publication of the two current review-profile guidance sources to the dedicated Hugging Face dataset. The exporter verifies committed profile membership and hashes and keeps review, authority and assessment-model exclusions with every record.
+- Native definitions, answer keys, evaluator assets, historical benchmarks, test-manager records and private reports are excluded from the dataset. No production approval, assessment-model permission, new test or MCP deployment is introduced.
+- Refreshes generated readiness and release fingerprints after the current README changed at commit 8a3dc0efe3d6e526bc555ea9e7407ceee0872944. The unchanged baseline failed its readiness check because of that README digest; the frozen compatibility and historical baselines are preserved.
+
 ## 1.0.0-review.4 — repository rename
 
 - Current catalogue and definition manifest identify the repository without its trailing hyphen. Current GitHub destinations use that name.
